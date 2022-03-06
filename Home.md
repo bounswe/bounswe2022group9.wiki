@@ -8,18 +8,15 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ### :couple: Team Members
 ![team](https://www.linkpicture.com/q/WhatsApp-Image-2022-03-06-at-21.53.30.jpeg)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
-* [Lorem Ipsum](link-for-personal-wiki-page)
+* [Berkant Koç](link-for-personal-wiki-page)
+* [Cem Sarpkaya](link-for-personal-wiki-page)
+* [Furkan Özdemir](link-for-personal-wiki-page)
+* [Ömer Faruk Şişman](link-for-personal-wiki-page)
+* [Ömer Ferit Aktan](link-for-personal-wiki-page)
+* [Kutay Saran](link-for-personal-wiki-page)
+* [Can Bora Uğur](link-for-personal-wiki-page)
+* [Berke Çalışkan - Communicator](link-for-personal-wiki-page)
+* [Sena Özpınar](link-for-personal-wiki-page)
 
 ## Meetings
-* [Lorem Ipsum](link-for-meeting-documentation)
-* [Lorem Ipsum](link-for-meeting-documentation)
-* [Lorem Ipsum](link-for-meeting-documentation)
-* [Lorem Ipsum](link-for-meeting-documentation)
+* [Meeting 1](link-for-meeting-documentation)
