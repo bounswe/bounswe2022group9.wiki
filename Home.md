@@ -7,7 +7,7 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. [communication plan](lin-for-communication-plan-page)
 
 ### :couple: Team Members
-![team](https://www.heiditoivonen.com/wp-content/uploads/2020/07/4-tips-voor-het-aansturen-van-een-team-1652-w768.jpg)
+![team](https://www.linkpicture.com/view.php?img=LPic622512292f0de1863179998)
 * [Lorem Ipsum](link-for-personal-wiki-page)
 * [Lorem Ipsum](link-for-personal-wiki-page)
 * [Lorem Ipsum](link-for-personal-wiki-page)
