@@ -1,7 +1,7 @@
 Welcome to the bounswe2022group9 wiki!
 
 ### :information_source: About
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+We are 9 super excited Boğaziçi University students currently taking Cmpe352 course. This is the wiki page of our joint github repository. This page consists of our introductive informations, personal wiki pages, weekly meeting notes, and useful resources. **Okay, let's move on!**
 
 ### :telephone_receiver: Communication Plan
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. [communication plan](lin-for-communication-plan-page)
@@ -18,5 +18,5 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 * [Berke Çalışkan - Communicator](link-for-personal-wiki-page)
 * [Sena Özpınar](link-for-personal-wiki-page)
 
-## Meetings
-* [Meeting 1](link-for-meeting-documentation)
+## Meeting Notes
+* [Meeting #1](link-for-meeting-documentation) 
