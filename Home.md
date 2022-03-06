@@ -19,4 +19,4 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 * [Sena Özpınar](link-for-personal-wiki-page)
 
 ## Meeting Notes
-* [Meeting #1](link-for-meeting-documentation) 06.03.2022
+* [Meeting #1](link-for-meeting-documentation) - 06.03.2022
