@@ -16,7 +16,7 @@
 * [Sena Özpınar](https://github.com/bounswe/bounswe2022group9/wiki/Sena-%C3%96zp%C4%B1nar)
 
 :telephone_receiver: **Communication Plan**
-* [Communication Plan]()
+* [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
 
 :calendar: **Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231)
