@@ -79,6 +79,7 @@ This repository lists links to beginner-level issues in some repositories catego
 
 * Data structures and algorithms are the fundemantal tools for computer science. This repo consists of learning resources for competitive programmers.
 * This repo also contains lots of algorithm problems which you can practice
+* I am using this repo to prepare myself for interviews in big companies such as Google, Meta, and Amazon.
 
 > **Member7**
 
