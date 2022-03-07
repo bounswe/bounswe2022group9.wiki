@@ -4,7 +4,7 @@
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/5)
 
-2. Did research about Github repositories and decided my favaourite one. This is the repository that I use mostly in general.
+2. Did research about Github repositories and decided my favourite one. This is the repository that I use mostly in general.
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/15)
 
