@@ -26,7 +26,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
   |1|Watching Git and GitHub for beginners video|Research|~1.5 hours|
-  |2|Creating [personal Wiki page](https://github.com/bounswe/bounswe2022group9/wiki/Berke-Çalışkan),[issue](https://github.com/bounswe/bounswe2022group9/issues/4)|Wiki|~15 minutes|
+  |2|Creating [personal Wiki page](https://github.com/bounswe/bounswe2022group9/wiki/Berke-Çalışkan), [issue](https://github.com/bounswe/bounswe2022group9/issues/4)|Wiki|~15 minutes|
   |3|Researching online for git repositories|Research|~1 hour|
   |4|Writing the description for my [favorite git repository](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories), [issue](https://github.com/bounswe/bounswe2022group9/issues/12)|Research|~15 minutes|
   |5|Attending group meeting|Meeting|~1.5 hour|
