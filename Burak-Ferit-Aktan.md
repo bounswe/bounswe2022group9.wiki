@@ -21,6 +21,9 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 ## 🖊️ My Weekly Personal Efforts
 
 ### Week 1 (01 March 2022 - 07 March 2022)
+
+* Attended the first group meeting. (1.5 hours)
+
 * Added some general information, link to Wiki page, names and links to wiki pages of group members to Readme page. (30 minutes)
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/2)
