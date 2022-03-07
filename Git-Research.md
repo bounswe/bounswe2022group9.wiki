@@ -14,9 +14,19 @@ According to the official web site, "Git is a free and open source distributed v
 
 ### Some Basic Git Commands
 
+#### Creating a New Repository
+
+* **init:** Initialize the git repository on local machine.
+
+      git init
+
+#### Checking Out A Repository
+
 * **clone:** Bring the repository hosted on the GitHub into your local machine. For cloning our repository, you can simply write to the terminal
 
       git clone https://github.com/bounswe/bounswe2022group9.git
+
+#### Adding & Committing
 
 * **add:** Track the files and changes in git. For example, after modifying README.md file in the local machine you can write to the terminal
 
@@ -26,6 +36,8 @@ According to the official web site, "Git is a free and open source distributed v
 
       git commit -m "Updated README.md file" 
 
+#### Pushing & Pulling Changes
+
 * **push:** Upload git commits to GitHub. You can simply write
 
       git push
@@ -34,11 +46,34 @@ According to the official web site, "Git is a free and open source distributed v
 
       git pull
 
-* **init:** Initialize the git repository on local machine.
+#### Branching
 
-      git init
+* **branch:** Create a new branch named "your_branch_name"
 
+      git branch your_branch_name
+
+* **checkout:** Switch to branch "your_branch_name" using this command
+
+      git checkout your_branch_name
+
+* **checkout -b:** Use this command to create branch "your_branch_name" and switch to it
+
+      git checkout -b your_branch_name
+
+* **branch -d:** Delete branch "your_branch_name" with this command
+
+      git branch -d your_branch_name
+
+#### Merging
+
+* **merge:** To merge branch "your_branch_name" to your active branch, you can write
+
+      git merge your_branch_name
 
 ## GitHub
 
-The definition written in the official GitHub documentation page is "GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere." GitHub makes a perfect visualization of git version control system. It is one of the most common development platform to host and review code, to manage large-scaled projects and to build software among many programmers.   
+The definition written in the official GitHub documentation page is "GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere." GitHub makes a perfect visualization of git version control system. It is one of the most common development platform to host and review code, to manage large-scaled projects and to build software among many programmers.
+
+## Additional Resources
+
+* [A Simple Guide to Git](https://rogerdudler.github.io/git-guide/) 
