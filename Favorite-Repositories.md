@@ -81,7 +81,7 @@ This repository lists links to beginner-level issues in some repositories catego
 * This repo also contains lots of algorithm problems which you can practice
 * I am using this repo to prepare myself for interviews in big companies such as Google, Meta, and Amazon.
 
-> **Member7**
+> **Berkant Koç**
 
 
 ***
