@@ -8,7 +8,7 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 
 ### :couple: Team Members
 ![team](https://www.linkpicture.com/q/WhatsApp-Image-2022-03-06-at-21.53.30.jpeg)
-* [Berkant Koç]()
+* [Berkant Koç](https://github.com/bounswe/bounswe2022group9/wiki/Berkant-Ko%C3%A7)
 * [Cem Sarpkaya]()
 * [Furkan Özdemir](https://github.com/bounswe/bounswe2022group9/wiki/Furkan-%C3%96zdemir)
 * [Ömer Faruk Şişman]()
