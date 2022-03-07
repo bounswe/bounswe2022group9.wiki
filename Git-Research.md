@@ -8,6 +8,8 @@ Resources that are used to prepare this research are given below.
 
 So let's dive into it.
 
+![](https://miro.medium.com/max/1400/1*tlP5Ec6K9hK5wl7B2d7cXw.png)
+
 ## Git
 
 According to the official web site, "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency". It is the most widely used version control system in development today. Most of the programmers use this system in their business life. By using git, we can track code changes in our projects. Saving initial and updated versions of our code into git can help us to look back all changes that we made over time. Therefore, we can figure out what we did in our code throughout time.
@@ -77,3 +79,4 @@ The definition written in the official GitHub documentation page is "GitHub is a
 ## Additional Resources
 
 * [A Simple Guide to Git](https://rogerdudler.github.io/git-guide/) 
+* [A Visualization Tool/Playground For Git](https://git-school.github.io/visualizing-git/)
