@@ -87,13 +87,14 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [hooks - react-native-community](https://github.com/react-native-community/hooks)
 
-* Explanation
-* Explanation
-* Explanation
+* Hooks are a new addition in React 16.8. They let you use state and other React features without writing a class. 
+* Hooks are backwards-compatible. 
+* Hooks make React so much better because you have simpler code that implements similar functionalities faster and more effectively.
+* This repository has a simple and clear README file and it contains some useful APIs for react-hooks enthusiast.
 
-> **Member8**
+> **Kutay Saran**
 
 
 ***
