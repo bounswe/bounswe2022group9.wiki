@@ -26,7 +26,7 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
   |1|Watching Git and GitHub for Beginners Video|Research|~1.5 hours|
-  |2|Creating a demo repository to try Git and GitHub|~30 minutes|
+  |2|Creating a demo repository to try Git and GitHub|Research|~30 minutes|
   |3|Reading markdown documentation for GitHub|Research|~1 hour|
   |4|Creating Personal Wiki Page|Wiki|~1 hour|
   |5|Creating a template for Favorite Repositories Page|Wiki|~1 hour|
