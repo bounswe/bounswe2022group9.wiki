@@ -9,14 +9,14 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 ### :couple: Team Members
 ![team](https://www.linkpicture.com/q/WhatsApp-Image-2022-03-06-at-21.53.30.jpeg)
 * [Berkant Koç]()
-* [Cem Sarpkaya](link-for-personal-wiki-page)
-* [Furkan Özdemir](link-for-personal-wiki-page)
-* [Ömer Faruk Şişman](link-for-personal-wiki-page)
-* [Burak Ferit Aktan](link-for-personal-wiki-page)
-* [Kutay Saran](link-for-personal-wiki-page)
-* [Can Bora Uğur](link-for-personal-wiki-page)
-* [Berke Çalışkan - Communicator](link-for-personal-wiki-page)
-* [Sena Özpınar](link-for-personal-wiki-page)
+* [Cem Sarpkaya]()
+* [Furkan Özdemir]()
+* [Ömer Faruk Şişman]()
+* [Burak Ferit Aktan]()
+* [Kutay Saran]()
+* [Can Bora Uğur]()
+* [Berke Çalışkan - Communicator]()
+* [Sena Özpınar]()
 
 ## Meeting Notes
 * [Meeting #1](link-for-meeting-documentation) - 06.03.2022
