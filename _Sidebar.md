@@ -7,7 +7,7 @@
 :house: **Team Members**
 * [Berkant Koç]()
 * [Cem Sarpkaya]()
-* [Furkan Özdemir]()
+* [Furkan Özdemir](https://github.com/bounswe/bounswe2022group9/wiki/Furkan-%C3%96zdemir)
 * [Ömer Faruk Şişman](https://github.com/bounswe/bounswe2022group9/wiki/%C3%96mer-Faruk-%C5%9Ei%C5%9Fman)
 * [Burak Ferit Aktan](https://github.com/bounswe/bounswe2022group9/wiki/Burak-Ferit-Aktan)
 * [Kutay Saran]()
