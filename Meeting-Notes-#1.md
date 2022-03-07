@@ -24,14 +24,16 @@
 * **2.3** Examining the first homework
 * **2.4** Deciding wiki page templates
 * **2.5** Everyone creating their own personal wikipage
-* **2.6** Distribution of tasks to the team members
+* **2.6** Distribution of tasks to the team members and setting their deadlines
+* **2.7** Discussion of our communication plan
 
 ## 3. Discussions
 *  **3.1** What the tags will be
    * Priority tags, bug, feature, research, documentation
-*  **3.2** Distribution of tasks
+*  **3.2** Distribution of tasks and setting their deadlines
 *  **3.3** The time and place of the weekly meetings
    * Tuesdays on 20.00, on Zoom
+*  **3.4** We decided on our [Communication Plan]()
 
 ## 4. Actions
 
