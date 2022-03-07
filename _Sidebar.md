@@ -22,8 +22,8 @@
 * [Meeting Notes #1]()
 
 :scroll: **Assignments**
-* [Assignment 0]()
-* [Assignment 1]()
+* [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
+* [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
 :pencil: **Research**
 * [Favorite Repositories]()
