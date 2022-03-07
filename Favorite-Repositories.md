@@ -11,6 +11,9 @@ In this page you can find favorite GitHub repositories of our group members. For
 > **Furkan Özdemir**
 
 
+***
+
+
 ## [Repository Name - Creator](Link for repository)
 
 * Explanation
@@ -19,6 +22,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 
 > **Member2**
 
+
+***
 
 
 ## [Repository Name - Creator](Link for repository)
@@ -30,6 +35,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 > **Member3**
 
 
+***
+
 
 ## [Repository Name - Creator](Link for repository)
 
@@ -39,6 +46,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 
 > **Member4**
 
+
+***
 
 
 ## [Repository Name - Creator](Link for repository)
@@ -50,6 +59,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 > **Member5**
 
 
+***
+
 
 ## [Repository Name - Creator](Link for repository)
 
@@ -59,6 +70,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 
 > **Member6**
 
+
+***
 
 
 ## [Repository Name - Creator](Link for repository)
@@ -70,6 +83,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 > **Member7**
 
 
+***
+
 
 ## [Repository Name - Creator](Link for repository)
 
@@ -79,6 +94,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 
 > **Member8**
 
+
+***
 
 
 ## [Repository Name - Creator](Link for repository)
