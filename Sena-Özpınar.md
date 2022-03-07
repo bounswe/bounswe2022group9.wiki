@@ -39,7 +39,7 @@ I am a third year student in the Computer Engineering Department of Bogazici Uni
   
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
-  |1|Watching Git Videos and Reading Documentations|Research|~1 hour|
+  |1|Watching Git Videos and Reading Documentations|Research|1-1.5 hours|
   |2|Taking notes during group meeting and editing meeting documentation page|Documentation|~45 minutes|
   |3|Creating Personal Wiki Page|Documentation|~30 minutes|
   |4|Creating a template for Favorite Repositories Page|Documentation|~1 hour|
