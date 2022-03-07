@@ -14,7 +14,7 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
 
 ### :phone: Contact
 * [Github](https://github.com/ozdemirfurkan)
-* [Linkedin](www.linkedin.com/in/ozdemir-furkan)
+* [Linkedin](https://www.linkedin.com/in/ozdemir-furkan/)
 * furkan.ozdemir3@outlook.com
 
 ***
