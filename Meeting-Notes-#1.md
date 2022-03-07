@@ -43,8 +43,8 @@
 | 4 | Sena Özpınar, <br> Can Bora Uğur | Fill in the meeting notes | 07.03.22 <br> Monday @23.59 |
 | 5 | Kutay Saran | Create the communication plan | 07.03.22 <br> Monday @23.59 |
 | 6 | Burak Ferit, <br> Cem Sarpkaya | Modify README | 07.03.22 <br> Monday @22.00 |
-| 6 | Berke Çalışkan | Create tags | 07.03.22 <br> Monday @23.59 |
-| 6 | Furkan Özdemir | Create the page for favourite repos | 07.03.22 <br> Monday @23.59 |
-| 6 | Everyone | Meet on Zoom | 08.03.22 <br> Tuesday @20.00 |
-| 6 | Everyone | Create a personal wiki page | 07.03.22 <br> Monday @23.59 |
-| 6 | Everyone | Add favourite repos | 07.03.22 <br> Monday @23.59 |
+| 7 | Berke Çalışkan | Create tags | 07.03.22 <br> Monday @23.59 |
+| 8 | Furkan Özdemir | Create the page for favourite repos | 07.03.22 <br> Monday @23.59 |
+| 9 | Everyone | Meet on Zoom | 08.03.22 <br> Tuesday @20.00 |
+| 10 | Everyone | Create a personal wiki page | 07.03.22 <br> Monday @23.59 |
+| 11 | Everyone | Add favourite repos | 07.03.22 <br> Monday @23.59 |
