@@ -24,4 +24,5 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 * Added some general information, link to Wiki page, names and links to wiki pages of group members to Readme page.
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/2)
 * Created my personal wiki page and filled it with general information about me, my interests, programming languages and frameworks I know and my communication information.
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/6)
 * Did research about Github repositories and decided my favaourite one. Write a short description about it for Homework 1.
