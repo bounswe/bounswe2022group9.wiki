@@ -51,13 +51,13 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [json-server - typicode](https://github.com/typicode/json-server)
 
-* Explanation
-* Explanation
-* Explanation
+* It is rare that one develops a strictly Frontend Application. Oftentimes applications need both Frontend and Backend development. However, a Frontend developer such as myself may not always know much about Backend, at least not enough to develop a backend server and create APIs. Even if one's focus is only on Frontend, Backend data is still required to test your Frontend application. This is where this repository comes into use. By using JSON Server, you can generate an entirely fake, zero code API within 30 seconds.
+* As useful as the API itself is, its repository is also very easy it is to navigate. The documentation is very clear and easy to understand. It guides you from the start of your setup and shows how to use each endpoint clearly. I think, documentations often can get very complicated but usage of this API can be understood from even its read.me. They even include videos and additional links for articles presenting extra information.
+* The repository is kept very up to date. It currently has 70 contributors, over 500 open issues and almost 60k stars. It is also open to outside contribution.
 
-> **Member5**
+> **Ümmü Sena Özpınar**
 
 
 ***
