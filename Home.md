@@ -12,7 +12,7 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 * [Cem Sarpkaya]()
 * [Furkan Özdemir]()
 * [Ömer Faruk Şişman]()
-* [Burak Ferit Aktan]()
+* [Burak Ferit Aktan](https://github.com/bounswe/bounswe2022group9/wiki/Burak-Ferit-Aktan)
 * [Kutay Saran]()
 * [Can Bora Uğur]()
 * [Berke Çalışkan - Communicator]()
