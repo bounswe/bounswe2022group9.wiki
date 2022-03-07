@@ -63,13 +63,13 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [big-list-of-naughty-strings - minimaxir](https://github.com/minimaxir/big-list-of-naughty-strings)
 
-* Explanation
-* Explanation
-* Explanation
+* This repository contains several versions of a list of strings that can create issues in programs and several scripts to make automated testing easier.
+* It may help programmers find issues and vulnerabilities related to input strings but isn't enough for security by itself.
+* The repository uses the MIT license which allows anyone to use the list and more.
 
-> **Member6**
+> **Can Bora Uğur**
 
 
 ***
