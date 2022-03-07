@@ -1,48 +1,50 @@
 ## 1. Meeting Details
-📅 Date: DD/MM/YYYY
+📅 Date: 06/03/2022
 
 📍 Location: Zoom 
 
-🕐 Duration: 00.00 - 00.00
+🕐 Duration: 20.00 - 21.00
 
-📝 Note Taker: note taker
+📝 Note Taker: Sena Özpınar
 
 ### Attendies
-- [x] team member 1
-- [x] team member 2
-- [x] team member 3
-- [ ] team member 4
-- [x] team member 5
-- [x] team member 6
-- [ ] team member 7
-- [x] team member 8
-- [x] team member 9
+- [x] Berkant Koç
+- [x] Cem Sarpkaya
+- [x] Furkan Özdemir
+- [x] Ömer Faruk Şişman
+- [x] Burak Ferit Aktan
+- [x] Kutay Saran
+- [x] Can Bora Uğur
+- [x] Berke Çalışkan
+- [x] Sena Özpınar
 
 ## 2. Agenda
-* **2.1** agenda topic
-* **2.2** agenda topic
-* **2.3** agenda topic
-* **2.4** agenda topic
-* **2.5** agenda topic
+* **2.1** Determination of the time of the weekly meetings
+* **2.2** Getting to know each other
+* **2.3** Examining the first homework
+* **2.4** Deciding wiki page templates
+* **2.5** Everyone creating their own personal wikipage
+* **2.6** Distribution of tasks to the team members
 
 ## 3. Discussions
-*  **3.1** discussion topic
-*  **3.2** discussion topic
-*  **3.3** discussion topic
-*  **3.4** discussion topic
-*  **3.5** discussion topic
-*  **3.6** discussion topic
-*  **3.7** discussion topic
-*  **3.8** discussion topic
-*  **3.9** discussion topic
+*  **3.1** What the tags will be
+   * Priority tags, bug, feature, research, documentation
+*  **3.2** Distribution of tasks
+*  **3.3** The time and place of the weekly meetings
+   * Tuesdays on 20.00, on Zoom
 
 ## 4. Actions
 
 |Act.No|Person|Action|Deadline|
 |:----:|:----:|:----:|:------:|
-| 1 | Team member 1, <br> Team member 2 | Modify README.md | 15.02.19 <br> Friday @23.59 |
-| 2 | Team member 3, <br> Team member 4 | Modify README.md | 15.02.19 <br> Friday @23.59 |
-| 3 | Team member 5, <br> Team member 6 | Modify README.md | 15.02.19 <br> Friday @23.59 |
-| 4 | Team member 6, <br> Team member 8 | Modify README.md | 15.02.19 <br> Friday @23.59 |
-| 5 | Team member 4, <br> Team member 8 | Modify README.md | 15.02.19 <br> Friday @23.59 |
-| 6 | Team member 3, <br> Team member 5 | Modify README.md | 15.02.19 <br> Friday @23.59 |
+| 1 | Ömer Faruk Şişman | Create a template for the wiki homepage| 07.03.22 <br> Monday @23.59 |
+| 2 | Berkant Koç | Fill in the wiki homepage | 07.03.22 <br> Monday @23.59 |
+| 3 | Ömer Faruk Şişman | Create a template for the meeting notes | 07.03.22 <br> Monday @23.59 |
+| 4 | Sena Özpınar, <br> Can Bora Uğur | Fill in the meeting notes | 07.03.22 <br> Monday @23.59 |
+| 5 | Kutay Saran | Create the communication plan | 07.03.22 <br> Monday @23.59 |
+| 6 | Burak Ferit, <br> Cem Sarpkaya | Modify README | 07.03.22 <br> Monday @22.00 |
+| 6 | Berke Çalışkan | Create tags | 07.03.22 <br> Monday @23.59 |
+| 6 | Furkan Özdemir | Create the page for favourite repos | 07.03.22 <br> Monday @23.59 |
+| 6 | Everyone | Meet on Zoom | 08.03.22 <br> Tuesday @20.00 |
+| 6 | Everyone | Create a personal wiki page | 07.03.22 <br> Monday @23.59 |
+| 6 | Everyone | Add favourite repos | 07.03.22 <br> Monday @23.59 |
