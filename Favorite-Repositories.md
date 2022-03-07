@@ -39,13 +39,13 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [wtfjs - denysdovhan](https://github.com/denysdovhan/wtfjs)
 
-* Explanation
-* Explanation
-* Explanation
+* This repository is about tricky and funny parts of widely known and used language, JavaScript. 
+* Original idea of this repository belongs to Brian Leroux and this repository is inspired by his talk in dotJS 2012.
+* I think this is a great repository because it helps programmers to understand how things work behind the scenes. Sometimes it makes sense, other times it is just annoying but I think it is fun and surprising to navigate through this list and see different cases. It inspires me to go and play with the language which I am currently working on and see its limits.
 
-> **Member4**
+> **Berke Çalışkan**
 
 
 ***
