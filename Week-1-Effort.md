@@ -6,9 +6,11 @@
 
 2. Did research about Github repositories and decided my favourite one. This is the repository that I use mostly in general.
 
+[My favourite repository link](https://github.com/inzva/Algorithm-Program/tree/master/bundles)
+
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/15)
 
-3. Created my personal wiki page. If you want to know more about me, you can look at here.
+3. Created my personal wiki page.
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/14)
 
