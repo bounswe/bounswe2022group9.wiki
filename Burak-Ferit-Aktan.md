@@ -21,6 +21,7 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 ## 🖊️ My Weekly Personal Efforts
 
 ### Week 1 (01 March 2022 - 07 March 2022)
-* Added some general information to Readme page
-* Created my personal wiki page
+* Added some general information, link to Wiki page, names and links to wiki pages of group members to Readme page.
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/2)
+* Created my personal wiki page and filled it with general information about me, my interests, programming languages and frameworks I know and my communication information.
 * Did research about Github repositories and decided my favaourite one. Write a short description about it for Homework 1.
