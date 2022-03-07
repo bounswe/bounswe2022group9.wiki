@@ -31,6 +31,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |4|Writing the description for my [favorite git repository](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories), [issue](https://github.com/bounswe/bounswe2022group9/issues/12)|Research|~15 minutes|
   |5|Attending group meeting|Meeting|~1.5 hour|
   |6|Searching for label ideas and creating custom labels for the issue system, [issue](https://github.com/bounswe/bounswe2022group9/issues/9)|Research&Wiki|~1 hour|
+  |7|Searching for visualization tools and images to better understand git and making additions to documentation, [issue](https://github.com/bounswe/bounswe2022group9/issues/20)|Research&Wiki|~30 mins|
 
   
 </details>
