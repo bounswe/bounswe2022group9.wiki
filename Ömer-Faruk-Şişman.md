@@ -18,5 +18,3 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 * [Linkedin](https://www.linkedin.com/in/omerfaruksisman/)
 * ofsisman99@gmail.com
 
-***
-### :watch: Weekly Effort Tracking
