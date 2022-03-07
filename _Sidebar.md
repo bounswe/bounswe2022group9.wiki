@@ -10,7 +10,7 @@
 * [Furkan Özdemir](https://github.com/bounswe/bounswe2022group9/wiki/Furkan-%C3%96zdemir)
 * [Ömer Faruk Şişman](https://github.com/bounswe/bounswe2022group9/wiki/%C3%96mer-Faruk-%C5%9Ei%C5%9Fman)
 * [Burak Ferit Aktan](https://github.com/bounswe/bounswe2022group9/wiki/Burak-Ferit-Aktan)
-* [Kutay Saran]()
+* [Kutay Saran](https://github.com/bounswe/bounswe2022group9/wiki/Kutay-Saran)
 * [Can Bora Uğur](https://github.com/bounswe/bounswe2022group9/wiki/Can-Bora-U%C4%9Fur)
 * [Berke Çalışkan](https://github.com/bounswe/bounswe2022group9/wiki/Berke-%C3%87al%C4%B1%C5%9Fkan) _(Communicator)_
 * [Sena Özpınar](https://github.com/bounswe/bounswe2022group9/wiki/Sena-%C3%96zp%C4%B1nar)
