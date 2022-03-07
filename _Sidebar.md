@@ -13,7 +13,7 @@
 * [Kutay Saran]()
 * [Can Bora Uğur]()
 * [Berke Çalışkan]() _(Communicator)_
-* [Sena Özpınar]()
+* [Sena Özpınar](https://github.com/bounswe/bounswe2022group9/wiki/Sena-%C3%96zp%C4%B1nar)
 
 :telephone_receiver: **Communication Plan**
 * [Communication Plan]()
