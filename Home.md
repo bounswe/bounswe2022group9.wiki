@@ -4,7 +4,7 @@ Welcome to the bounswe2022group9 wiki!
 We are 9 super excited Boğaziçi University students currently taking Cmpe352 course. This is the wiki page of our joint github repository. This page consists of our introductive informations, personal wiki pages, weekly meeting notes, and useful resources. **Okay, let's move on!**
 
 ### :telephone_receiver: Communication Plan
-Cmpe352 is the most collaborative course in computer engineering department of Boğaziçi University. Therefore, we need some communication infrastructures. This page shows the channels that we use to communicate with each other. [Communication Plan]()
+Cmpe352 is the most collaborative course in computer engineering department of Boğaziçi University. Therefore, we need some communication infrastructures. This page shows the channels that we use to communicate with each other. [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
 
 ### :couple: Team Members
 ![team](https://www.linkpicture.com/q/WhatsApp-Image-2022-03-06-at-21.53.30.jpeg)
