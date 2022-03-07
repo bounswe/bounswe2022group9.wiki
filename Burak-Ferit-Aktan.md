@@ -1,4 +1,4 @@
-#Burak Ferit Aktan
+# Burak Ferit Aktan
 
 ## Personal Information
 I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering Department.
