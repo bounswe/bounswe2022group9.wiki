@@ -14,13 +14,13 @@ In this page you can find favorite GitHub repositories of our group members. For
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [gopher-reading-list - enocom](https://github.com/enocom/gopher-reading-list)
 
-* Explanation
-* Explanation
-* Explanation
+* Go is growing fast and so are the number of blog posts about it.
+* It aspires to include only the most useful and relevant material that anyone writing Go should eventually read.
+* Rather than being comprehensive, the list is a curated selection fixed at 200 entries.
 
-> **Member2**
+> **Ömer Faruk Şişman**
 
 
 ***
