@@ -11,5 +11,5 @@ My name is Kutay Saran and I am a fourth year Computer Engineering student in Bo
 
 ## Contact
  * [Github](https://github.com/kutaysaran)
-   kutay22525@gmail.com
+ * [kutay22525@gmail.com] 
  * [Linkedin](https://www.linkedin.com/in/kutay-saran-084406217/)
