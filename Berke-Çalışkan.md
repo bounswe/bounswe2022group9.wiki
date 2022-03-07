@@ -25,4 +25,4 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
 * Created my personal wiki page
 * Did some research on Git and found great git repositories, wrote a description for my favorite one
 * Created different labels for the issue system
-Total Duration: 2 hours
+* Total Duration: 2 hours
