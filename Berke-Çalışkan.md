@@ -26,12 +26,11 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
   |1|Watching Git and GitHub for beginners video|Research|~1.5 hours|
-  |2|Reading markdown documentation for GitHub|Research|~1 hour|
-  |3|Creating personal Wiki page|Wiki|~15 minutes|
-  |4|Researching online for git repositories|Research|~1 hour|
-  |5|Writing the description for my favorite git repository|Research|~15 minutes|
-  |6|Attending group meeting|Meeting|~1.5 hour|
-  |7|Searched for label ideas and created custom labels for the issue system|~1 hour|
+  |2|Creating personal Wiki page|Wiki|~15 minutes|
+  |3|Researching online for git repositories|Research|~1 hour|
+  |4|Writing the description for my favorite git repository|Research|~15 minutes|
+  |5|Attending group meeting|Meeting|~1.5 hour|
+  |6|Searching for label ideas and creating custom labels for the issue system|Research&Wiki|~1 hour|
 
   
 </details>
