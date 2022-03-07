@@ -75,11 +75,10 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [Algorithm-Program - INZVA](https://github.com/inzva/Algorithm-Program)
 
-* Explanation
-* Explanation
-* Explanation
+* Data structures and algorithms are the fundemantal tools for computer science. This repo consists of learning resources for competitive programmers.
+* This repo also contains lots of algorithm problems which you can practice
 
 > **Member7**
 
