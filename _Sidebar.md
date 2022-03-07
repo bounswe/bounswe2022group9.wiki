@@ -26,5 +26,5 @@
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
 :pencil: **Research**
-* [Favorite Repositories]()
+* [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
 
