@@ -27,6 +27,7 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 * Added some general information, link to Wiki page, names and links to wiki pages of group members to Readme page. (30 minutes)
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/2)
+[Link to Readme.md](https://github.com/bounswe/bounswe2022group9/blob/master/README.md)
 
 * Created my personal wiki page and filled it with general information about me, my interests, programming languages and frameworks I know and my communication information. (30 minutes)
 
