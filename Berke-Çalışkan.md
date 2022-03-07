@@ -19,7 +19,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
 
 ***
 
-## 🖊️ My Weekly Personal Efforts
+## :notebook: My Weekly Personal Efforts
 
 ### Week 1 (01 March 2022 - 07 March 2022)
 * Created my personal wiki page
