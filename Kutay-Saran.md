@@ -9,7 +9,7 @@ My name is Kutay Saran and I am a fourth year Computer Engineering student in Bo
  * Python
  
 ## Interests
- * Front-end Web Development
+ * Frontend Web Development
  * Data Science
 
 ## Contact
