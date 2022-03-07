@@ -33,7 +33,7 @@
 *  **3.2** Distribution of tasks and setting their deadlines
 *  **3.3** The time and place of the weekly meetings
    * Tuesdays on 20.00, on Zoom
-*  **3.4** We decided on our [Communication Plan]()
+*  **3.4** We decided on our [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
 
 ## 4. Actions
 
