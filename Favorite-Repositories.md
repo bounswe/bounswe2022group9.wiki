@@ -29,7 +29,8 @@ In this page you can find favorite GitHub repositories of our group members. For
 ## [awesome-for-beginners - MunGell](https://github.com/MunGell/awesome-for-beginners)
 
 * Most of the beginner programmers who decided to make some open source contributions have some trouble choosing the correct Github repository to contribute.  A beginner-friendly Github repository should have a good number of issues having labels like "good first issue", "Easy", "junior job" etc. Also it's very good if programming language(s) used in the repository are known by the programmer.
-This repository lists links to beginner-level issues in some repositories categorized by programming languages. As a result, this repository makes choosing a repository to contribute easier.
+This repository lists links to beginner-level issues in some repositories categorized by programming languages. As a result, this repository makes choosing a repository to contribute easier for beginners.
+* There are lots of contributors of this repository (267 contributors as March 7, 2022). As the number of contributors increase, the list is containing more and more different repositories.
 * In addition, this repository is open to contribution according to rules given in the "Contributing.md" file.
 
 > **Burak Ferit Aktan**
