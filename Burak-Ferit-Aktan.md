@@ -32,6 +32,6 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/6)
 
-* Did research about Github repositories and decided my favaourite one. Write a short description about it for Homework 1. (1 hour)
+* Did research about Github repositories and decided my favaourite one. Write a short description about it. (1 hour)
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/17)
