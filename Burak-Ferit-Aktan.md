@@ -37,3 +37,4 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 * Did research about Github repositories and decided my favaourite one. Write a short description about it. (1 hour)
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/17)
+[Burak Ferit Aktan written part of this link](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
