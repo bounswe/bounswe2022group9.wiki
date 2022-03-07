@@ -27,5 +27,4 @@
 
 :pencil: **Research**
 * [Favorite Repositories]()
-* [Git as a version management system]()
 
