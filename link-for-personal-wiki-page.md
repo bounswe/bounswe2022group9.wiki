@@ -1,1 +1,1 @@
-[Burak Ferit Aktan](https://github.com/bounswe/bounswe2022group9/wiki/Burak-Ferit-Aktan)
+.
