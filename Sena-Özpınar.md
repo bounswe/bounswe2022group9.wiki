@@ -44,7 +44,8 @@ I am a third year student in the Computer Engineering Department of Bogazici Uni
   |3|Creating Personal Wiki Page|Documentation|~30 minutes|
   |4|Creating a template for Favorite Repositories Page|Documentation|~1 hour|
   |5|Additions to Git Research Wiki Page|Documentation|~30 minutes|
-  |6|Finding a favorite repository and editing the Git Repositories Page|Research|~40 minutes|
-  |7|Attending group meeting|Meeting|~1.5 hour|
+  |6|Finding a favorite repository|Research|~15 minutes|
+  |7|Editing the Git Repositories Page with my Favorite Repository|Documentation|~20 minutes|
+  |8|Attending group meeting|Meeting|~1.5 hour|
   
 </details>
