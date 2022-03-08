@@ -32,7 +32,7 @@
   |4|Creating my [Personal Wiki Page](https://github.com/bounswe/bounswe2022group9/wiki/Kutay-Saran)|Wiki|~45 minutes|
   |5|Creating a template for [Communication Page](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan) and filling it|Documentation|~1 hour|
   |6|Researching on github repositories i am interested in|Research|~30 minutes|
-  |7|reviewing previous years' projects |Research|~30 minutes|
+  |7|Reviewing previous years' projects |Research|~30 minutes|
   
   
 </details>
