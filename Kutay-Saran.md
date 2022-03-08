@@ -36,3 +36,9 @@
   
   
 </details>
+
+####  Created Issues by me: 
+-[issue for personal wiki page](https://github.com/bounswe/bounswe2022group9/issues/13) <br> </br>
+[-issue for communication plan template](https://github.com/bounswe/bounswe2022group9/issues/11)
+#### Research Items:
+-[Source of Repository Research](https://github.com/react-native-community/hooks)                
