@@ -23,7 +23,7 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
 <details>
   <summary>Week 1 (March 1 2022 - March 8 2022)</summary>
   
-  |#|Task Description|Type|Time Spent|
+  |#|Task Description|Type|Duration|
   |-|----------------|----|----------|
   |1|Watching Git and GitHub for Beginners Video|Research|~1.5 hours|
   |2|Creating a demo repository to try Git and GitHub|Research|~30 minutes|
@@ -33,6 +33,33 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
   |6|Creating Git Research Wiki Page|Wiki|~1.5 hour|
   |7|Finding and writing a favorite repository|Research|~15 minutes|
   |8|Attending group meeting|Meeting|~1.5 hour|
+
+  Issues created:
+
+  Issue 1:
+
+    https://github.com/bounswe/bounswe2022group9/issues/12
+
+  Issue 2:
+
+    https://github.com/bounswe/bounswe2022group9/issues/16
+
+  Issues commented:
+
+  Issue 1:
+    
+    https://github.com/bounswe/bounswe2022group9/issues/4
+
+  Issue 2:
+
+    https://github.com/bounswe/bounswe2022group9/issues/10
+
+  Researches:
+
+* [Git and GitHub for Beginners - Youtube Video](https://www.youtube.com/watch?v=RGOj5yH7evk)
+* [Git Official Documentation](https://git-scm.com/doc) 
+* [GitHub Official Documentation](https://docs.github.com/en)
+* [Markdown Guide](https://www.markdownguide.org/)
   
 </details>
 
