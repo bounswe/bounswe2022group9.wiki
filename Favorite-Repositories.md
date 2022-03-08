@@ -100,11 +100,9 @@ This repository lists links to beginner-level issues in some repositories catego
 ***
 
 
-## [Repository Name - Creator](Link for repository)
+## [BrowserQuest - browserquest](https://github.com/browserquest/BrowserQuest)
 
-* Explanation
-* Explanation
-* Explanation
+* This is a cute little browser game created with HTML5 to showcase its abilities. It has a very clean and understandable codebase and it is well documented!
 
-> **Member9**  
+> **Cem Sarpkaya**  
 
