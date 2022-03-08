@@ -12,6 +12,7 @@
 ### :large_orange_diamond: Interests
  * Frontend Web Development
  * Data Science
+ * Artificial intelligence
  ***
 
 ### :telephone: Contact
