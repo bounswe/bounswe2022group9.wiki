@@ -62,7 +62,7 @@ Hi! I am Türker, born in 23 June 1999 in Ordu. I am a senior CMPE student in Bo
 | ---  | --- | --- | --- |
 | Meet with the group | 1h 30m | Meeting | [Meeting #2](url) |
 | Get familiar with and be a contributor of our GitHub repo | 1h | Organization | [Repo](https://github.com/bounswe/bounswe2022group9) |
-| Add personal wiki page | 2h | Document | [Personal Wiki Page](url) |
+| Add personal wiki page | 2h | Document | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group9/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem) |
 
 </details>
 
