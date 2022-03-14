@@ -15,7 +15,7 @@ In this page, you can find some examples of online art community platforms. For 
 ***
 
 
-## [Name of the Website](Link)
+## [Name of the Website](Website Link)
 
 * Info
 * Info
@@ -25,7 +25,7 @@ In this page, you can find some examples of online art community platforms. For 
 
 ***
 
-## [Name of the Website](Link)
+## [Name of the Website](Website Link)
 
 * Info
 * Info
@@ -35,7 +35,7 @@ In this page, you can find some examples of online art community platforms. For 
 
 ***
 
-## [Name of the Website](Link)
+## [Name of the Website](Website Link)
 
 * Info
 * Info
@@ -45,7 +45,7 @@ In this page, you can find some examples of online art community platforms. For 
 
 ***
 
-## [Name of the Website](Link)
+## [Name of the Website](Website Link)
 
 * Info
 * Info
@@ -55,7 +55,7 @@ In this page, you can find some examples of online art community platforms. For 
 
 ***
 
-## [Name of the Website](Link)
+## [Name of the Website](Website Link)
 
 * Info
 * Info
