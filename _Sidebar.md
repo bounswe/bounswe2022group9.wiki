@@ -31,4 +31,5 @@
 :pencil: **Research**
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
 * [Git Research](https://github.com/bounswe/bounswe2022group9/wiki/Git-Research)
+* [Art Community Platforms](https://github.com/bounswe/bounswe2022group9/wiki/Art-Community-Platforms)
 
