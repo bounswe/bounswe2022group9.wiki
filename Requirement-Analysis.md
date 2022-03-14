@@ -71,10 +71,13 @@
 * 1.2.3.1. item
 
 ##### 1.2.4. Notification
-* 1.2.4.1. item
-* 1.2.4.1. item
-* 1.2.4.1. item
-* 1.2.4.1. item
+* When a user is followed by another user, the followed user should be notified.
+* When level of a user is changed (level of users change by their interaction with the platform and popularity), the user should be notified
+* When account of a user is verified, user should be notified.
+* When a user adds a new art to the platform or open an exhibition (either online or physical), all of the user's followers should be notified.
+* When any user makes a comment about an art, owner of that art should be notified.
+* Users should be notified when one of their comments is liked.
+* When a physical event is organized, all users have an appropriate geotag history should be notified (as a special part of recommendation)
 
 ##### 1.2.5. Project/Issue Management System
 * 1.2.5.1. item
