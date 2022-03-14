@@ -21,6 +21,9 @@
 :calendar: **Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231)
 
+:ballot_box_with_check: **Requirements**
+* [Requirement Analysis]()
+
 :scroll: **Assignments**
 * [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
