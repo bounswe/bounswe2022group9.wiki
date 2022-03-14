@@ -65,10 +65,10 @@
 * 1.2.2.1. item
 
 ##### 1.2.3. Recommendation
-* 1.2.3.1. item
-* 1.2.3.1. item
-* 1.2.3.1. item
-* 1.2.3.1. item
+* User's arts should be recommended to it's followers.
+* User's events should be recommended to it's followers.
+* When a physical event is organized, it should be recommended to all users have an appropriate geotag history.
+* The most liked arts that have the same tags as users some other likes, should be recommended.
 
 ##### 1.2.4. Notification
 * When a user is followed by another user, the followed user should be notified.
