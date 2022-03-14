@@ -91,34 +91,38 @@
 ### 2. Non-Functional Requirements
 
 #### 2.1. Performance & Reliability
-* 2.1.1. item
-* 2.1.2. item
-* 2.1.3. item
-* 2.1.4. item
+* 2.1.1. Any page should take less than 3 seconds to load.
+* 2.1.2. The server should have over 90% uptime.
+* 2.1.3. The server should be able to handle 500 concurrent visitors.
 
 #### 2.2. Security
-* 2.2.1. item
-* 2.2.2. item
-* 2.2.3. item
-* 2.2.4. item
+* 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
+* 2.2.2. Emails should be verified through a verification email to make automated account creation harder. 
+* 2.2.3. User data shall be kept safe from possible attacks.
 
 #### 2.3. Portability
-* 2.3.1. item
-* 2.3.2. item
-* 2.3.3. item
-* 2.3.4. item
+* 2.3.1. The program shall have an API for frontend applications to use.
+* 2.3.2. The API shall be available to a native Android application.
+* 2.3.3. The website and the Android application shall have the same functionalities.
+* 2.3.4. The Android application should make design choices that makes mobile browsing easier.
+* 2.3.5. Should the Android application be released on an application store, any additional requirement of that store shall be satisfied.
 
 #### 2.4. Ethical Issues and Legal Constraints
-* 2.4.1. item
-* 2.4.2. item
-* 2.4.3. item
-* 2.4.4. item
+* 2.4.1. The rules defined by GDPR/KVKK shall be obeyed when dealing with personal data. Personal data includes:
+  * 2.4.1.1 Personal information that the user provides as part of their profile
+  * 2.4.1.2 Billing information that is used during payments
+  * 2.4.1.3 User location data obtained from the user's geotag history
+* 2.4.2. User preferences should be taken into account when displaying user data. Data to consider includes:
+  * 2.4.2.1 Any contribution to the forums including artworks, annotations, comments and likes
+  * 2.4.2.2 User activity that is stored to personalize later recommendations
+* 2.4.3. User data shall be kept private to others.
+* 2.4.4. The platform shall respect copyright and licenses of included artwork.
+* 2.4.5. The platform shall take action when a breach of copyright or license happens.
+* 2.4.6. Unlawful content and hyperlinks to unethical or unlawful sites shall be removed.
 
 #### 2.5. Implementation
-* 2.5.1. item
-* 2.5.2. item
-* 2.5.3. item
-* 2.5.4. item
+2.5.1. Annotations shall comply with the W3C Web Annotation Data Model.
+2.5.2. Annotations shall follow W3C standards.
 
 ***
 
