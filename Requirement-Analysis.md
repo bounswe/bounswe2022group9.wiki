@@ -53,16 +53,14 @@
 #### 1.2. System Requirements
 
 ##### 1.2.1. System
-* 1.2.1.1. item
-* 1.2.1.1. item
-* 1.2.1.1. item
-* 1.2.1.1. item
+* The system shall enable a payment system which enables users to sell their works or to buy from other users.
+* The system shall have a search engine which has specific properties given in the 1.2.2.
+* The system shall have a verification mechanism that enables artists to prove their real identity.
 
 ##### 1.2.2. Search Engine
-* 1.2.2.1. item
-* 1.2.2.1. item
-* 1.2.2.1. item
-* 1.2.2.1. item
+* In discussion forums, text used in titles and the body of the entries shall be searchable semantically.
+* Users shall make semantic search which provides any semantically related context based on the provided semantic tags.
+* The search engine shall match the arts and artists with given tags.
 
 ##### 1.2.3. Recommendation
 * User's arts should be recommended to it's followers.
