@@ -22,7 +22,7 @@
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231)
 
 :ballot_box_with_check: **Requirements**
-* [Requirement Analysis]()
+* [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
 
 :scroll: **Assignments**
 * [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
