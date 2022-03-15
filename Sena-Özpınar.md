@@ -49,3 +49,15 @@ I am a third year student in the Computer Engineering Department of Bogazici Uni
   |8|Attending group meeting|Meeting|~1.5 hour|
   
 </details>
+
+<details>
+  <summary>Week 2 (March 8 2022 - March 15 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Elicitation of user requirements|Research|~1 hours|
+  |2|Documenting the user requirements on the |~30 minutes|
+  |3|Finding and writing about an art community platform|Research|~1 hour|
+  |4|Attending group meeting|Meeting|~1.5 hour|
+  
+</details>
