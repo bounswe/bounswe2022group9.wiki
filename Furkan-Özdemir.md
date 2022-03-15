@@ -63,3 +63,30 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
   
 </details>
 
+<details>
+  <summary>Week 2 (March 8 2022 - March 15 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Elicitation of system requirements|Research|~1 hours|
+  |2|Creating Art Community Platform Wiki Page|Wiki|~30 minutes|
+  |3|Finding and writing about an art community platform|Research|~1 hour|
+  |4|Attending group meeting|Meeting|~1.5 hour|
+
+  Issues created:
+
+  Issue 1:
+
+    https://github.com/bounswe/bounswe2022group9/issues/24
+
+  Issue 2:
+
+    https://github.com/bounswe/bounswe2022group9/issues/32
+
+
+  Researches:
+
+* [DeviantArt - Art Community Platform](https://www.deviantart.com/)
+  
+</details>
+
