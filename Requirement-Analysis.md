@@ -102,10 +102,9 @@
 
 #### 2.3. Portability
 * 2.3.1. The program shall have an API for frontend applications to use.
-* 2.3.2. The API shall be available to a native Android application.
-* 2.3.3. The website and the Android application shall have the same functionalities.
-* 2.3.4. The Android application should make design choices that makes mobile browsing easier.
-* 2.3.5. Should the Android application be released on an application store, any additional requirement of that store shall be satisfied.
+* 2.3.2. There shall be a native Android application with the same functionalities as the website.
+* 2.3.3. The Android application should make design choices that makes mobile browsing easier.
+* 2.3.4. Should the Android application be released on an application store, any additional requirement of that store shall be satisfied.
 
 #### 2.4. Ethical Issues and Legal Constraints
 * 2.4.1. The rules defined by GDPR/KVKK shall be obeyed when dealing with personal data. Personal data includes:
