@@ -107,12 +107,13 @@ This repository lists links to beginner-level issues in some repositories catego
 > **Cem Sarpkaya**  
 
 
+***
 
-https://github.com/OpenRA/OpenRA
+
 ## [OpenRA - OpenRA](https://github.com/OpenRA/OpenRA)
 
 * First of all, I like nostalgia a little bit. So here is an open source version of a very old video game series "Command & Conquer: Red Alert" from Westwood Studios. This open source version can be easily installed on Linux Ubuntu. If you know this game series and cannot download or play that older version of the game, this OpenRA feels similar to the original one.
-* This repo still has been actively updated since 2007. 
+* This repo has been actively updated since 2007. 
 * There are 1.5 thousand issues, 28.5 thousands commits, 303 contributors. This repo can be investigated in order to see&learn how to manage such large projects with a team of 300 people.
 
 > **Hüseyin Türker Erdem**  
