@@ -76,17 +76,12 @@
 * Users should be notified when one of their comments is liked.
 * When a physical event is organized, all users have an appropriate geotag history should be notified (as a special part of recommendation)
 
-##### 1.2.5. Project/Issue Management System
-* 1.2.5.1. item
-* 1.2.5.1. item
-* 1.2.5.1. item
-* 1.2.5.1. item
+##### 1.2.5. Payment
+* 1.2.5.1. System shall ask all credit card information before any trade if no credit card information is given or no card has already been saved. The information shall contain proper card number with 16 characters, expiration date and CVV.
 
-##### 1.2.6. Profile Page
-* 1.2.6.1. item
-* 1.2.6.1. item
-* 1.2.6.1. item
-* 1.2.6.1. item
+##### 1.2.6. Transaction
+* 1.2.6.1. The system shall support transactions from customers’ banking account to the sellers’ account.
+* 1.2.6.1. The system shall provide a security conditions for the transaction.
 
 ### 2. Non-Functional Requirements
 
