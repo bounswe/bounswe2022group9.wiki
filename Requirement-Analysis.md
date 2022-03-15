@@ -99,6 +99,8 @@
 * 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
 * 2.2.2. Emails should be verified through a verification email to make automated account creation harder. 
 * 2.2.3. User data shall be kept safe from possible attacks.
+* 2.2.4. User passwords shall contain at least one uppercase letter, one lowercase letter, and one number in order to prevent hacking attack.
+* 2.2.5. User passwords shall contain at least eight characters.
 
 #### 2.3. Portability
 * 2.3.1. The program shall have an API for frontend applications to use.
