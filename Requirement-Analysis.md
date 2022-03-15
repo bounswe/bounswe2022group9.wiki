@@ -122,6 +122,7 @@
 #### 2.5. Implementation
 * 2.5.1. Annotations shall comply with the W3C Web Annotation Data Model.
 * 2.5.2. Annotations shall follow W3C standards.
+* 2.5.3  Technologies that will be used for backend and frontend must be compatible. Designers shall select compatible frameworks for implementation.
 
 ***
 
