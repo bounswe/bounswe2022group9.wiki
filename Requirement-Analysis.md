@@ -4,7 +4,6 @@
 <br>**3. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
 <br>**4. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
 <br>**5. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
-<br>**6. Geotag:**  
  
 
 ***
