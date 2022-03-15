@@ -60,9 +60,12 @@ Hi! I am Türker, born in 23 June 1999 in Ordu. I am a senior CMPE student in Bo
 
 | Task Description | Duration | Type of Work | Link |
 | ---  | --- | --- | --- |
-| Meet with the group | 1h 30m | Meeting | [Meeting #2](url) |
-| Get familiar with and be a contributor of our GitHub repo | 1h | Organization | [Repo](https://github.com/bounswe/bounswe2022group9) |
+| Meet with the group | 1h 30m | Meeting | [Meeting #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232) |
+| Get familiar with and be a contributor of our GitHub repo | 1h | Organization | [Group 9 Repo](https://github.com/bounswe/bounswe2022group9) |
 | Add personal wiki page | 2h | Document | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group9/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem) |
+| Add favorite GitHub repo on the favorite repositories wiki page | 20m | Documentation | [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories) |
+| Update the communication plan | 5m | Documentation | [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan) |
+| Detect the non-functional requirements | 1h 30m | Documentation, Research | [Non-functional requirements](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis#2-non-functional-requirements) |
 
 </details>
 
