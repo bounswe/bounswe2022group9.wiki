@@ -49,7 +49,7 @@
   |#|Task Description|Type|Duration|
   |-|----------------|----|----------|
   |1|Elicitation of system requirements|Research|~1.5 hours|
-  |2|taking notes during the meeting||~45 minutes|
+  |2|taking notes during the meeting|Documentation|~45 minutes|
   |3|documenting meeting notes to [Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232)|Documentation|~1.5 hour|
   |4|Attending group meeting|Meeting|~1.5 hour|
 
