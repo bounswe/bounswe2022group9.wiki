@@ -10,13 +10,13 @@
 
 ```
 
-**Q3. Question content?**
+**Q3. Should the Android application also use the API?**
 ```
  Answer from customer
 
 ```
 
-**Q4. Question content?**
+**Q4. Are we responsible for publishing the Android application or any front-end?**
 ```
  Answer from customer
 
