@@ -39,3 +39,10 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/17)
 
 [Burak Ferit Aktan written part of this link](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
+
+### Week 2 (08 March 2022 - 14 March 2022)
+
+* Attended the weekly group meeting. (nearly 1.5 hours)
+
+* Elicitation of "recommendation and notification" parts of "System Requirements" (60 minutes)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/29)
