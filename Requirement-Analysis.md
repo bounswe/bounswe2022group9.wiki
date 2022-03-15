@@ -91,11 +91,11 @@
 ### 2. Non-Functional Requirements
 
 #### 2.1. Performance & Reliability
-* 2.1.1. Any page should take less than 3 seconds to load, even though the result are consists of photos or videos..
-* 2.1.2. The server should have over 99.5% uptime, which means up to 7 minutes of downtime is accepted for a single day.
+* 2.1.1. Any page should take less than 3 seconds to load, even though the results consist of photos or videos..
+* 2.1.2. The server should have over 99.5% uptime, which means up to 7 minutes of downtime is acceptable in a single day.
 * 2.1.3. The server is expected to be unavailable no longer than 3 minutes (shorter downtime periods with higher frequency is acceptable).
 * 2.1.4. The server should be able to handle 500 concurrent visitors.
-* 2.1.5. DoS response plan should be created, so the system can differentiate bots from actual users. The tendency to the specific contents in the system should be considered.
+* 2.1.5. DoS response plan should be created, so the system can differentiate bots from actual users. Increased request frequency of any content should be investigated by DoS response plan, because the reason may be a tendency to the specific contents.
 
 #### 2.2. Security
 * 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
