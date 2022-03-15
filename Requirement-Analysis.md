@@ -91,22 +91,24 @@
 ### 2. Non-Functional Requirements
 
 #### 2.1. Performance & Reliability
-* 2.1.1. Any page should take less than 3 seconds to load.
-* 2.1.2. The server should have over 90% uptime.
-* 2.1.3. The server should be able to handle 500 concurrent visitors.
+* 2.1.1. Any page should take less than 3 seconds to load, even though the result are consists of photos or videos..
+* 2.1.2. The server should have over 99.5% uptime, which means up to 7 minutes of downtime is accepted for a single day.
+* 2.1.3. The server is expected to be unavailable no longer than 3 minutes (shorter downtime periods with higher frequency is acceptable).
+* 2.1.4. The server should be able to handle 500 concurrent visitors.
+* 2.1.5. DoS response plan should be created, so the system can differentiate bots from actual users. The tendency to the specific contents in the system should be considered.
 
 #### 2.2. Security
 * 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
 * 2.2.2. Emails should be verified through a verification email to make automated account creation harder. 
-* 2.2.3. User data shall be kept safe from possible attacks.
-* 2.2.4. User passwords shall contain at least one uppercase letter, one lowercase letter, and one number in order to prevent hacking attack.
+* 2.2.3. User data shall be kept safe from possible attacks via encryption algorithms such as AES-256.
+* 2.2.4. User passwords shall contain at least one uppercase letter, one lowercase letter, and one number in order to make brute force algorithms harder to succeed.
 * 2.2.5. User passwords shall contain at least eight characters.
 
 #### 2.3. Portability
 * 2.3.1. The program shall have an API for frontend applications to use.
 * 2.3.2. There shall be a native Android application with the same functionalities as the website.
-* 2.3.3. The Android application should make design choices that makes mobile browsing easier.
-* 2.3.4. Should the Android application be released on an application store, any additional requirement of that store shall be satisfied.
+* 2.3.3. The mobile application should make design choices that makes mobile browsing easier.
+* 2.3.4. The mobile applications is expected to be released on application stores, any additional requirements of these stores shall be satisfied.
 
 #### 2.4. Ethical Issues and Legal Constraints
 * 2.4.1. The rules defined by GDPR/KVKK shall be obeyed when dealing with personal data. Personal data includes:
@@ -124,10 +126,11 @@
 #### 2.5. Implementation
 * 2.5.1. Annotations shall comply with the W3C Web Annotation Data Model.
 * 2.5.2. Annotations shall follow W3C standards.
-* 2.5.3  Technologies that will be used for backend and frontend must be compatible. Designers shall select compatible frameworks for implementation.
+* 2.5.3. Technologies that will be used for backend and frontend must be compatible. Designers shall select compatible frameworks for implementation.
+* 2.5.4. Test and production environments are expected to be divided, so that the changes in the test environment does not affect customers.
 
 ***
 
 ### References
-* reference
+* "IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984 , vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205.
 * reference
