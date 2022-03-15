@@ -1,10 +1,18 @@
 ## Glossary
-**1. item:** description  
-**2. item:** description  
-**3. item:** description  
-**4. item:** description  
-**5. item:** description  
-**6. item:** description  
+<br>**AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
+<br>**Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
+<br>**Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
+<br>**DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
+<br>**Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
+<br>**Geotag:**  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
+<br>**6. item:** description  
 
 ***
 
@@ -100,7 +108,7 @@
 #### 2.2. Security
 * 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
 * 2.2.2. Emails should be verified through a verification email to make automated account creation harder. 
-* 2.2.3. User data shall be kept safe from possible attacks via encryption algorithms such as AES-256.
+* 2.2.3. User data shall be kept safe from possible attacks via encryption algorithms such as AES-256. All of these data should be encrypted in the database.
 * 2.2.4. User passwords shall contain at least one uppercase letter, one lowercase letter, and one number in order to make brute force algorithms harder to succeed.
 * 2.2.5. User passwords shall contain at least eight characters.
 
