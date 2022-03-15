@@ -106,7 +106,7 @@
 * 2.1.5. DoS response plan should be created, so the system can differentiate bots from actual users. Increased request frequency of any content should be investigated by DoS response plan, because the reason may be a tendency to the specific contents.
 
 #### 2.2. Security
-* 2.2.1. Any user input that is designed to attack the site shall be detected and prevented. Input to check includes:
+* 2.2.1. Any user input that is designed to attack the site shall be detected and prevented.
 * 2.2.2. Emails should be verified through a verification email to make automated account creation harder. 
 * 2.2.3. User data shall be kept safe from possible attacks via encryption algorithms such as AES-256. All of these data should be encrypted in the database.
 * 2.2.4. User passwords shall contain at least one uppercase letter, one lowercase letter, and one number in order to make brute force algorithms harder to succeed.
