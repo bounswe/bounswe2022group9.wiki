@@ -40,7 +40,6 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |-|----------------|----|----------|
   |1|Researching about what are user requirements, inspecting some examples|Research|~1.5 hours|
   |2|Creating online document to gather up user requirements from other assignees, [issue](https://github.com/bounswe/bounswe2022group9/issues/30)|Documentation|~15 minutes|
-  |3|Researching online for git repositories|Research|~1 hour|
-  |4|Writing the user requiremets for [requirement analysis page](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis), [issue](https://github.com/bounswe/bounswe2022group9/issues/26)|Wiki|~1 hour|
-  |5|Attending group meeting|Meeting|~1 hour| 
+  |3|Writing the user requiremets for [requirement analysis page](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis), [issue](https://github.com/bounswe/bounswe2022group9/issues/26)|Wiki|~1 hour|
+  |4|Attending group meeting|Meeting|~1 hour| 
 </details>
