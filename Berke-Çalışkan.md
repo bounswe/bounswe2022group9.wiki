@@ -31,7 +31,16 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |4|Writing the description for my [favorite git repository](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories), [issue](https://github.com/bounswe/bounswe2022group9/issues/12)|Research|~15 minutes|
   |5|Attending group meeting|Meeting|~1.5 hour|
   |6|Searching for label ideas and creating custom labels for the issue system, [issue](https://github.com/bounswe/bounswe2022group9/issues/9)|Research&Wiki|~1 hour|
-  |7|Searching for visualization tools and images to better understand git and making additions to documentation, [issue](https://github.com/bounswe/bounswe2022group9/issues/20)|Research&Wiki|~30 mins|
-
+  |7|Searching for visualization tools and images to better understand git and making additions to documentation, [issue](https://github.com/bounswe/bounswe2022group9/issues/20)|Research&Wiki|~30 mins| 
+</details>
+<details>
+  <summary>Week 2 (March 8 2022 - March 12 2022)</summary>
   
+  |#|Task Description|Type|Time Spent|
+  |-|----------------|----|----------|
+  |1|Researching about what are user requirements, inspecting some examples|Research|~1.5 hours|
+  |2|Creating online document to gather up user requirements from other assignees, [issue](https://github.com/bounswe/bounswe2022group9/issues/30)|Documentation|~15 minutes|
+  |3|Researching online for git repositories|Research|~1 hour|
+  |4|Writing the user requiremets for [requirement analysis page](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis), [issue](https://github.com/bounswe/bounswe2022group9/issues/26)|Wiki|~1 hour|
+  |5|Attending group meeting|Meeting|~1 hour| 
 </details>
