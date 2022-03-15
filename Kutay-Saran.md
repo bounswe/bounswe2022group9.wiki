@@ -35,10 +35,31 @@
   |7|Reviewing previous years' projects |Research|~30 minutes|
   
   
-</details>
+
 
 ####  Created Issues by me: 
 -[issue for personal wiki page](https://github.com/bounswe/bounswe2022group9/issues/13) <br> </br>
 [-issue for communication plan template](https://github.com/bounswe/bounswe2022group9/issues/11)
 #### Research Items:
--[Source of Repository Research](https://github.com/react-native-community/hooks)                
+-[Source of Repository Research](https://github.com/react-native-community/hooks)    
+</details>   
+<details>
+  <summary>Week 2 (March 8 2022 - March 15 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Elicitation of system requirements|Research|~1.5 hours|
+  |2|taking notes during the meeting||~45 minutes|
+  |3|documenting meeting notes to [Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232)|Documentation|~1.5 hour|
+  |4|Attending group meeting|Meeting|~1.5 hour|
+
+  Created Issues by me:
+
+  [Issue 1](https://github.com/bounswe/bounswe2022group9/issues/31)
+  [Issue 2](https://github.com/bounswe/bounswe2022group9/issues/33)
+
+ Researches:
+
+* 
+  
+</details>         
