@@ -2,6 +2,7 @@
 📅 Date: 16/03/2022
 
 📍 Location: Discord
+
 🕐 Duration: 
 
 📝 Note Taker: Hüseyin Türker Erdem
