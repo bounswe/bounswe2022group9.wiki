@@ -36,3 +36,19 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 | Creating and editing custom sidebar. | 1h | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
   
 </details>
+
+<details>
+  <summary>Week 2</summary>
+
+| Task | Duration | Type | Link (optional) |
+|:----:|:--------:|:----:|:-----:|
+| Attending to the team meeting. | 1.5h | Meeting | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232) |
+| Elicitation of user requirements. | 1h | Research & Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis) |
+| Finding and writing about an art community platform. | 1h | Research | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Art-Community-Platforms) |
+| Researching repositories of previous years and groups. | 1.5h | Research | - |
+| Orientation of the repository to the new-comers. | 1h | Meeting | - |
+| Looking for and creating a template for the project requirements page. | 1.5h | Research | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis) |
+| Looking for and creating a template for the questions page. | 1h | Research | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Project-Questions) |
+| Creating and editing custom sidebar. | 30m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
+  
+</details>
