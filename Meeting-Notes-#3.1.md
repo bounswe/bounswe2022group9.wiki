@@ -8,16 +8,16 @@
 📝 Note Taker: Hüseyin Türker Erdem
 
 ### Attendies
-- [ ] Berkant Koç
+- [X] Berkant Koç
 - [ ] Cem Sarpkaya
-- [ ] Furkan Özdemir
+- [X] Furkan Özdemir
 - [ ] Ömer Faruk Şişman
-- [ ] Burak Ferit Aktan
+- [X] Burak Ferit Aktan
 - [ ] Kutay Saran
-- [ ] Can Bora Uğur
-- [ ] Berke Çalışkan
-- [ ] Sena Özpınar
-- [ ] Hüseyin Türker Erdem
+- [X] Can Bora Uğur
+- [X] Berke Çalışkan
+- [X] Sena Özpınar
+- [X] Hüseyin Türker Erdem
 
 ## 2. Agenda
 * **2.1** Discussion about changing the requirements table template. Creating sub features such as "user related system requirements" if needed.
@@ -32,8 +32,8 @@
 
 
 ## 3. Discussions
-*  **3.1** 
-*  **3.2** 
+*  **3.1** Agreed on how to determine the scenarios. The scenarios are determined as sharing content, following users, bidding and commenting to the content.
+*  **3.2** Agreed on updating the requirements table
 *  **3.3** 
 *  **3.4** 
 *  **3.5** 
