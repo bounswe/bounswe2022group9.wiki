@@ -1,0 +1,28 @@
+User:
+John Farmer
+Persona:
+* Likes painting arts and loves sharing them.
+
+Object:
+"Blue Circle" art file.
+A circle, painted to blue. Art is designed by using "paint".
+
+Perconditions:
+* The user has already signed up to the system and logged in.
+* The art is ready as a file on the user's device.
+
+Steps:
+1) User clicks share new art button on his profile.
+2) A form is appeared. (Fields: art name, art decription, load the art file button, share button, tags)
+3) User fills "art name", "art description" fields in the
+4) User loads "the art file" clicking "load the art" button and choosing the file from his device.
+5) User writes "geometry, paint drawn" to the tags field.
+6) User clicks the share button.
+7) The user is redirected to his profile page.
+
+Acceptance criteria:
+
+1) A notification telling that "John Farmer" is shared a new art with name "Blue Circle" is reached to all of the followers of him.
+2) When followers click that notification they can see the art.
+3) When "John Farmer" clicks "Shared arts" button in his profile, the system should show this post to him.
+4) When any user see the art, they should see the name of user who shared it ("John Farmer" in this case), the art itself, tags, "make a comment" button and "bid" button.
