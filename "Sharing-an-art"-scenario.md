@@ -1,14 +1,21 @@
 User:
+
 John Farmer
+
 Persona:
+
 * Likes painting arts and loves sharing them.
 
 Object:
+
 "Blue Circle" art file.
+
 A circle, painted to blue. Art is designed by using "paint".
 
 Perconditions:
+
 * The user has already signed up to the system and logged in.
+
 * The art is ready as a file on the user's device.
 
 Steps:
