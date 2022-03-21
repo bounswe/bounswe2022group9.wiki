@@ -36,7 +36,7 @@
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
 :man_dancing: **Scenarios and Mockups**
-* [Scenario 1]()
+* [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22-scenario)
 * [Scenario 2]()
 * [Scenario 3]()
 * [Scenario 4]()
