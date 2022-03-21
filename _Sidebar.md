@@ -37,7 +37,9 @@
 
 :man_dancing: **Scenarios and Mockups**
 * [Scenario 1]()
-* [Scenario 1]()
+* [Scenario 2]()
+* [Scenario 3]()
+* [Scenario 4]()
 
 :pencil: **Research**
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
