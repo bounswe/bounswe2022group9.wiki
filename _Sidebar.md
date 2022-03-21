@@ -35,6 +35,8 @@
 * [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
+:man_dancing: **Scenarios and Mockups**
+
 :pencil: **Research**
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
 * [Git Research](https://github.com/bounswe/bounswe2022group9/wiki/Git-Research)
