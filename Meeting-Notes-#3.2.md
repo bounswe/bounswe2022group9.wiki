@@ -43,6 +43,6 @@
 | 2 | Hüseyin Türker Erdem | Create weekly efforts page | 22.03.22 <br> Tuesday @10.00 |
 | 3 | Hüseyin Türker Erdem <br> Burak Ferit Aktan <br> Ömer Faruk Şişman | Work on "share a content" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
 | 4 | Berkant Koç <br> Kutay Saran| Work on "follow another user" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
-| 5 | Sena Özpınar <br> Berke Çalışkan <br> Cem Sarpkaya | Work on "bid on a work of art" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
+| 5 | Sena Özpınar <br> Berke Çalışkan <br> Cem Sarpkaya | Work on "starting a bid on a work of art" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
 | 6 | Can Bora Uğur <br> Furkan Özdemir | Work on "comment on a content" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
 
