@@ -45,4 +45,4 @@
 | 4 | Berkant Koç <br> Kutay Saran| Work on "follow another user" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
 | 5 | Sena Özpınar <br> Berke Çalışkan <br> Cem Sarpkaya | Work on "bid on a work of art" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
 | 6 | Can Bora Uğur <br> Furkan Özdemir | Work on "comment on a content" scenario&mockup | 23.03.22 <br> Wednesday @23.59 |
-| 7 |  |  | 14.03.22 <br> Monday @17.00 |
+
