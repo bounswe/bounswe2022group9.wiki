@@ -39,7 +39,7 @@
 * [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22-scenario)
 * [Starting a bid on a work of art](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art)
 * [Follow a user](https://github.com/bounswe/bounswe2022group9/wiki/Follow-a-User)
-* [Scenario 4]()
+* [Commenting on artwork](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario)
 
 :pencil: **Research**
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
