@@ -20,3 +20,6 @@ She's come across a drawing she really likes and would like to ask its creator a
 - Everyone who can view the artwork can also see Monette's comment.
 - Everyone who can view the artwork can also reply to Monette's comment.
 - The creator of the artwork is notified of the comment.
+
+# Mockup
+<a href='https://www.linkpicture.com/view.php?img=LPic623a161b9bb1e1196987834'><img src='https://www.linkpicture.com/q/autodraw-3_22_2022_1.png' type='image'></a>
