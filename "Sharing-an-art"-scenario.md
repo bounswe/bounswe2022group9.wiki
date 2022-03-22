@@ -12,7 +12,7 @@ Object:
 
 6 circles, painted to blue. Art is designed by using "paint".
 
-![Blue Circles](https://www.linkpicture.com/q/Blue-Circle.png)
+![Blue Circles](https://www.linkpicture.com/q/Blue-Circle_1.png)
 
 
 Perconditions:
