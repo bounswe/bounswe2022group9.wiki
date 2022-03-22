@@ -22,4 +22,4 @@ She's come across a drawing she really likes and would like to ask its creator a
 - The creator of the artwork is notified of the comment.
 
 # Mockup
-![](https://www.linkpicture.com/q/autodraw-3_22_2022_1.png)
+![](https://www.linkpicture.com/q/autodraw-3_22_2022-1.png)
