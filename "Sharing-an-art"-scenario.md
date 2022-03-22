@@ -10,7 +10,10 @@ Object:
 
 "Blue Circle" art file.
 
-A circle, painted to blue. Art is designed by using "paint".
+6 circles, painted to blue. Art is designed by using "paint".
+
+![Blue Circles](https://www.linkpicture.com/q/Blue-Circle.png)
+
 
 Perconditions:
 
