@@ -22,4 +22,4 @@ She's come across a drawing she really likes and would like to ask its creator a
 - The creator of the artwork is notified of the comment.
 
 # Mockup
-<a href='https://www.linkpicture.com/view.php?img=LPic623a161b9bb1e1196987834'><img src='https://www.linkpicture.com/q/autodraw-3_22_2022_1.png' type='image'></a>
+![](https://www.linkpicture.com/q/autodraw-3_22_2022_1.png)
