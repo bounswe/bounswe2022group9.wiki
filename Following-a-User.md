@@ -20,7 +20,7 @@
 
 # Goals
 * Celal wants to see Ayça's art works on the platform.
-* Celal wants to see when Ayça post an art work on the platform.
+* Celal wants to see when Ayça post an art work in his timeline.
 
 # Acceptance Criteria
 * Ayça shall get notification about Celal followed her.
