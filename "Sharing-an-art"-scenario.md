@@ -8,18 +8,18 @@ John Farmer
 
 ## Object
 
-"Blue Circle" art file.
+"Blue Circle" art file as a PNG file.
 
 6 circles, painted to blue. Art is designed by using "paint".
 
 ![Blue Circles](https://www.linkpicture.com/q/Blue-Circle_1.png)
 
 
-## Perconditions
+## Preconditions
 
 * The user has already signed up to the system and logged in.
 
-* The art is ready as a file on the user's device.
+* The art is ready as a file on the user's device, it's size doesn't exceed 2 MB.
 
 ## Steps
 1) User clicks share new art button on his profile.
