@@ -90,3 +90,20 @@ Hello there, I am Furkan Özdemir. I am a third year Computer Engineering studen
   
 </details>
 
+</details>
+
+<details>
+  <summary>Week 3 (March 15 2022 - March 22 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Creating a mock-up for commenting on an artwork|Research|~1 hours|
+  |2|Attending group meeting|Meeting|~1.5 hour|
+
+  Issues assigned:
+
+  Issue 1:
+
+    https://github.com/bounswe/bounswe2022group9/issues/41
+  
+</details>
