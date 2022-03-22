@@ -1,12 +1,12 @@
-User:
+## User
 
 John Farmer
 
-Persona:
+## Persona
 
 * Likes painting arts and loves sharing them.
 
-Object:
+## Object
 
 "Blue Circle" art file.
 
@@ -15,13 +15,13 @@ Object:
 ![Blue Circles](https://www.linkpicture.com/q/Blue-Circle_1.png)
 
 
-Perconditions:
+## Perconditions
 
 * The user has already signed up to the system and logged in.
 
 * The art is ready as a file on the user's device.
 
-Steps:
+## Steps
 1) User clicks share new art button on his profile.
 2) A form is appeared. (Fields: art name, art decription, load the art file button, share button, tags)
 3) User fills "art name", "art description" fields in the
@@ -30,7 +30,7 @@ Steps:
 6) User clicks the share button.
 7) The user is redirected to his profile page.
 
-Acceptance criteria:
+## Acceptance criteria
 
 1) A notification telling that "John Farmer" is shared a new art with name "Blue Circle" is reached to all of the followers of him.
 2) When followers click that notification they can see the art.
