@@ -23,6 +23,10 @@
 * Celal wants to see when Ayça post an art work on the platform.
 
 # Acceptance Criteria
+* Ayça shall get notification about Celal followed her.
+* Celal shall see Ayça's posts in his timeline.
+* When Ayşe visits Celal's profile, she shall see "following you" text in the profile.
+* Celal shall be able to unfollow Ayça.
 
 # Scenario
 1. Celal logs in to the platform.
