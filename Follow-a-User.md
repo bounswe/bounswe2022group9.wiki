@@ -33,4 +33,5 @@
 
 # Mockup
 [![](https://www.linkpicture.com/q/My-First-Board-Create-account_1.jpg)](https://www.linkpicture.com/view.php?img=LPic623911bbc92dd1432559412)
-
+[![image](https://www.linkpicture.com/q/mockup1.png)](https://www.linkpicture.com/view.php?img=LPic623a095c79bf81909267685)
+[![image](https://www.linkpicture.com/q/mockup3_1.png)](https://www.linkpicture.com/view.php?img=LPic623a0cc601b971990808872)
