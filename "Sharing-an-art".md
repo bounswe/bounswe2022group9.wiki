@@ -25,12 +25,11 @@ John Farmer
 
 ## Steps
 1) User clicks share new art button on his profile.
-2) A form is appeared. (Fields: art name, art decription, load the art file button, share button, tags)
-3) User fills "art name", "art description" fields in the
-4) User loads "the art file" clicking "load the art" button and choosing the file from his device.
-5) User writes "geometry, paint drawn" to the tags field.
-6) User clicks the share button.
-7) The user is redirected to his profile page.
+2) User fills "art name", "art description", "tags" fields in the appearing form.
+3) User loads "the art file" clicking "load the art" button and choosing the file from his device.
+4) User writes "geometry, paint drawn" to the tags field.
+5) User clicks the share button.
+6) The user is redirected to his profile page.
 
 ## Acceptance criteria
 
@@ -41,3 +40,5 @@ John Farmer
 
 # Mockup
 
+## Form
+![Form](https://www.linkpicture.com/q/form.png)
