@@ -45,4 +45,17 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 * Attended the weekly group meeting. (nearly 1.5 hours)
 
 * Elicitation of "recommendation and notification" parts of "System Requirements" (60 minutes)
+
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/29)
+
+### Week 3 (15 March 2022 - 23 March 2022)
+
+* Attended the weekly group meeting. (nearly 2.5 hours)
+
+* Wrote "sharing an art" scenario. (nearly 80 minutes)
+
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/42)
+
+* Created "art sharing form" part of "sharing an art" mockup. (nearly 30 minutes)
+
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/45)
