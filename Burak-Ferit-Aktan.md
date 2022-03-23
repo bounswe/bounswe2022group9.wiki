@@ -20,7 +20,8 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 
 ## 🖊️ My Weekly Personal Efforts
 
-### Week 1 (01 March 2022 - 07 March 2022)
+<details>
+  <summary>Week 1 (01 March 2022 - 07 March 2022)</summary>
 
 * Attended the first group meeting. (1.5 hours)
 
@@ -39,8 +40,10 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/17)
 
 [Burak Ferit Aktan written part of this link](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
+</details>
 
-### Week 2 (08 March 2022 - 14 March 2022)
+<details>
+  <summary>Week 2 (08 March 2022 - 14 March 2022)</summary>
 
 * Attended the weekly group meeting. (nearly 1.5 hours)
 
@@ -48,7 +51,10 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/29)
 
-### Week 3 (15 March 2022 - 23 March 2022)
+</details>
+
+<details>
+     <summary>Week 3 (15 March 2022 - 23 March 2022)</summary>
 
 * Attended the weekly group meeting. (nearly 2.5 hours)
 
@@ -59,3 +65,5 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 * Created "art sharing form" part of "sharing an art" mockup. (nearly 30 minutes)
 
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/45)
+
+</details>
