@@ -45,3 +45,7 @@ John Farmer
 
 ## Art Sharing Form
 ![Form](https://www.linkpicture.com/q/form_4.png)
+
+## Redirecting to profile page
+![download (1)](https://user-images.githubusercontent.com/44743187/159737967-e1a27437-4dde-41a3-8740-7595424da106.png)
+
