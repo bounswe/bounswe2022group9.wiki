@@ -26,7 +26,7 @@ John Farmer
 ## Steps
 1) User clicks share new art button on his profile.
 2) User fills "art name", "art description", "tags" fields in the appearing form.
-3) User loads "the art file" clicking "load the art" button and choosing the file from his device.
+3) User loads "the art file" clicking "upload art file" button and choosing the file from his device.
 4) User writes "geometry, paint drawn" to the tags field.
 5) User clicks the share button.
 6) The user is redirected to his profile page.
