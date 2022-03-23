@@ -40,5 +40,8 @@ John Farmer
 
 # Mockup
 
+## Sharing Art
+![download](https://user-images.githubusercontent.com/44743187/159736946-60a4f0c2-a071-4fa6-9d58-aab1478efadd.png)
+
 ## Art Sharing Form
 ![Form](https://www.linkpicture.com/q/form_4.png)
