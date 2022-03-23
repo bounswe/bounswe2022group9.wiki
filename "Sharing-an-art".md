@@ -35,7 +35,7 @@ John Farmer
 
 1) A notification telling that "John Farmer" is shared a new art with name "Blue Circle" is reached to all of the followers of him.
 2) When followers click that notification they can see the art.
-3) When "John Farmer" clicks "Shared arts" button in his profile, the system should show this post to him.
+3) When "John Farmer" looks at "Previous works" part on his profile, he should see the art he shared.
 4) When any user see the art, they should see the name of user who shared it ("John Farmer" in this case), the art itself, tags, "make a comment" button and "bid" button.
 
 # Mockup
