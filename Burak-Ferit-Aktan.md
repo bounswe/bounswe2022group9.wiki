@@ -20,6 +20,8 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 
 ## 🖊️ My Weekly Personal Efforts
 
+Click the triangles before names of weeks to see my weekly efforts.
+
 <details>
   <summary>Week 1 (01 March 2022 - 07 March 2022)</summary>
 
