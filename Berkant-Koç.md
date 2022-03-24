@@ -23,6 +23,7 @@ Hello there, I am Berkant. This is my personal wiki page for CmpE352/CmpE451 cou
 ### :watch: Weekly Effort Tracking
 
 * [Week 1](https://github.com/bounswe/bounswe2022group9/wiki/Week-1-Effort)
+* [Week 2](https://github.com/bounswe/bounswe2022group9/wiki/Week-2-Effort)
 
 
 
