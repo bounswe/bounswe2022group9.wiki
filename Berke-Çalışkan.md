@@ -43,3 +43,13 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |3|Writing the user requiremets for [requirement analysis page](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis), [issue](https://github.com/bounswe/bounswe2022group9/issues/26)|Wiki|~1 hour|
   |4|Attending group meeting|Meeting|~1 hour| 
 </details>
+<details>
+  <summary>Week 3 (March 15 2022 - March 19 2022)</summary>
+  
+  |#|Task Description|Type|Time Spent|
+  |-|----------------|----|----------|
+  |1|Researching about what are scenarios, inspecting some examples|Research|~1.5 hours|
+  |2|Attending a subgroup meeting of bidding scenario|Meeting|~2 hours|
+  |3|Writing Persona, Goals, Preconditions, Actions and Acceptance List fields and sketching the mock up of our [scenario](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art), [issue](https://github.com/bounswe/bounswe2022group9/issues/43)|Wiki|~2 hours|
+  |4|Attending group meeting|Meeting|~1 hour| 
+</details>
