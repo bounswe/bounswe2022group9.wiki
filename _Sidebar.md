@@ -3,6 +3,7 @@
 ***
 
 * [Home](https://github.com/bounswe/bounswe2022group9/wiki)
+* [Weekly Efforts](https://github.com/bounswe/bounswe2022group9/wiki/Weekly-Efforts)
 
 :house: **Team Members**
 * [Berkant Koç](https://github.com/bounswe/bounswe2022group9/wiki/Berkant-Ko%C3%A7)
