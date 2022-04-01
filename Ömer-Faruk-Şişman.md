@@ -52,3 +52,19 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 | Creating and editing custom sidebar. | 30m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
   
 </details>
+
+
+<details>
+  <summary>Week 3</summary>
+
+| Task | Duration | Type | Link (optional) |
+|:----:|:--------:|:----:|:-----:|
+| Attending to the team meeting. | 1h30m | Meeting | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232) |
+| Researching repositories of previous years and groups. | 1h | Research | - |
+| Editing custom sidebar. | 30m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
+| Studying the basics of mock-ups and scenarios.| 1h30m| Research | [Link]() |
+| Attending customer meeting with Gözde Hoca on 23.03.2022.| 1h15m | Meeting | [Link]() |
+| Studying the lecture slides. | 1h30m | Research | [Link]() |
+| Creating and studying "sharing art" scenerio & mockup page. | 2h | Research & Documentation | [Link]() |
+  
+</details>
