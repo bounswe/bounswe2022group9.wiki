@@ -35,7 +35,7 @@ Final diagram will be added here.
 
 ## Comment
 
-<img src="https://ibb.co/ccDW6TW" width=400>
+<img src="https://www.linkpicture.com/q/Class-Diagram-Page-1.png" width=400>
 
 > **Ömer Faruk Şişman**
 
@@ -43,7 +43,7 @@ Final diagram will be added here.
 
 ## Like
 
----Image will be added
+<img src="https://www.linkpicture.com/q/Class-Diagram-Page-1-1.png" width=400>
 
 > **Ömer Faruk Şişman**
 
