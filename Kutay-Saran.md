@@ -64,7 +64,7 @@
   
 </details>        
 <details>
-<summary>Week 3 (March 1 2022 - March 8 2022)</summary>
+<summary>Week 3 (March 15 2022 - March 22 2022)</summary>
   
   |#|Task Description|Type|Duration|
   |-|----------------|----|----------|
