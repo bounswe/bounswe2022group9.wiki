@@ -122,7 +122,8 @@ Final diagram will be added here.
 
 ## PhysicalExhibition
 
----Image will be added
+
+![Screenshot_22](https://user-images.githubusercontent.com/67781422/161837979-4ea6e92f-0130-4d60-80d5-66a362efd3f0.png)
 
 > **Berke Çalışkan**
 
