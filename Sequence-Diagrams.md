@@ -5,7 +5,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Email
 
----Image will be added
+<img src='https://www.linkpicture.com/q/login-with-email.png' width=400>
 
 > **Ömer Faruk Şişman**
 
@@ -13,7 +13,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Google
 
----Image will be added
+<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=400>
 
 > **Ömer Faruk Şişman**
 
