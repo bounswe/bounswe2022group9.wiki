@@ -98,7 +98,7 @@ Final diagram will be added here.
 
 ## Exhibition
 
----Image will be added
+[![image](https://www.linkpicture.com/q/Blank-diagram.png)](https://www.linkpicture.com/view.php?img=LPic624c954d0ffec1224243413)
 
 > **Furkan Özdemir**
 
