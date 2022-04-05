@@ -35,7 +35,7 @@ Final diagram will be added here.
 
 ## Comment
 
----Image will be added
+<img src="https://ibb.co/ccDW6TW" width=400>
 
 > **Ömer Faruk Şişman**
 
