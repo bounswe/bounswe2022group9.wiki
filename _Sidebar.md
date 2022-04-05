@@ -42,6 +42,11 @@
 * [Following a user](https://github.com/bounswe/bounswe2022group9/wiki/Following-a-User)
 * [Commenting on artwork](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario)
 
+:ballot_box_with_check: **Software Design**
+* [Class Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Class-Diagram)
+* [Use-Case Diagram]()
+* [Sequence Diagram]()
+
 :pencil: **Research**
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories)
 * [Git Research](https://github.com/bounswe/bounswe2022group9/wiki/Git-Research)
