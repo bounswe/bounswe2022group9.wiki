@@ -19,14 +19,6 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Forget Password
-
----Image will be added
-
-> **Ömer Faruk Şişman**
-
-***
-
 ## Diagram name
 
 ---Image will be added
