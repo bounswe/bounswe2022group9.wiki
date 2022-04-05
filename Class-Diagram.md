@@ -4,7 +4,7 @@ In this page, you can find class diagram for our project. For each class, the gr
 
 Final diagram will be added here. 
 
-[LucidChart](https://lucid.app/lucidchart/fad0b6f8-f243-46c9-bfb3-f95e1a690d1f/edit?invitationId=inv_2b44d669-65e6-4165-8ef7-13f4b5215972)
+[LucidChart](https://lucid.app/lucidchart/fad0b6f8-f243-46c9-bfb3-f95e1a690d1f/edit?viewport_loc=-404%2C-687%2C2665%2C1191%2C0_0&invitationId=inv_2b44d669-65e6-4165-8ef7-13f4b5215972)
 
 
 ***
