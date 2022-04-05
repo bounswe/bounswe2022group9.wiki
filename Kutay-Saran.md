@@ -62,4 +62,16 @@
 
 * 
   
-</details>         
+</details>        
+<details>
+<summary>Week 3 (March 1 2022 - March 8 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Researching repositories of previous years and groups.|Research|~1 hour|
+  |2|Attending group meeting|Meeting|~2.5 hours|
+  |3|Studying ["following a user" scenerio & mockup page](https://github.com/bounswe/bounswe2022group9/wiki/Following-a-User).|Documentation|~2.5 hours|
+  |4|Studying the basics of mock-ups and scenarios. |Research|~40 minutes| 
+####  Created Issues by me: 
+[issue about scenairo & mockup for following a user](https://github.com/bounswe/bounswe2022group9/issues/46) <br> </br>
+</details> 
