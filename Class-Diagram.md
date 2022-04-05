@@ -106,7 +106,7 @@ Final diagram will be added here.
 
 ## SoloExhibition
 
----Image will be added
+[![image](https://www.linkpicture.com/q/Blank-diagram-1.png)](https://www.linkpicture.com/view.php?img=LPic624c95ce419451405899849)
 
 > **Furkan Özdemir**
 
