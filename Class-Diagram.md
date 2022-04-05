@@ -98,7 +98,7 @@ Final diagram will be added here.
 
 ## Exhibition
 
-[![image](https://www.linkpicture.com/q/Blank-diagram.png)](https://www.linkpicture.com/view.php?img=LPic624c954d0ffec1224243413)
+<img src="https://www.linkpicture.com/q/Blank-diagram.png" alt="drawing" width="400"/>
 
 > **Furkan Özdemir**
 
@@ -106,7 +106,7 @@ Final diagram will be added here.
 
 ## SoloExhibition
 
-[![image](https://www.linkpicture.com/q/Blank-diagram-1.png)](https://www.linkpicture.com/view.php?img=LPic624c95ce419451405899849)
+<img src="https://www.linkpicture.com/q/Blank-diagram-1.png" alt="drawing" width="400"/>
 
 > **Furkan Özdemir**
 
