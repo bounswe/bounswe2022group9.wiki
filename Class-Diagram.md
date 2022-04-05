@@ -4,7 +4,7 @@ In this page, you can find class diagram for our project. For each class, the gr
 
 Final diagram will be added here. 
 
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/fad0b6f8-f243-46c9-bfb3-f95e1a690d1f" id="KFy8GrnPYL85"></iframe></div>
+[LucidChart](https://lucid.app/lucidchart/fad0b6f8-f243-46c9-bfb3-f95e1a690d1f/edit?invitationId=inv_2b44d669-65e6-4165-8ef7-13f4b5215972)
 
 
 ***
