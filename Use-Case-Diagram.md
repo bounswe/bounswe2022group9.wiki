@@ -1,4 +1,4 @@
-In this page, you can find class diagram for our project. For each class, the group member who prepares it, is written under the class diagram. 
+In this page, you can find use-case diagram for our project. For each use-case, the group member who prepares it, is written under the use-case diagram. 
 
 ## Use-Case Diagram
 
