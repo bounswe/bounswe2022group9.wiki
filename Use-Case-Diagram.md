@@ -1,0 +1,82 @@
+In this page, you can find class diagram for our project. For each class, the group member who prepares it, is written under the class diagram. 
+
+## Use-Case Diagram
+
+Final diagram will be added here. 
+
+[LucidChart]()
+
+
+***
+
+## Register
+
+---Image will be added
+
+> **Burak Ferit Aktan**
+
+***
+
+## Login
+
+---Image will be added
+
+> **Ömer Faruk Şişman**
+
+***
+
+## Share, Comment, Like
+
+---Image will be added
+
+> **Can Bora Uğur**
+
+***
+
+## Bidding
+
+---Image will be added
+
+> **Sena Özpınar**
+
+***
+
+## Exhibition
+
+---Image will be added
+
+> **Furkan Özdemir**
+
+***
+
+## Search
+
+---Image will be added
+
+> **Kutay Saran**
+
+***
+
+## Recommendation
+
+---Image will be added
+
+> **Berkant Koç**
+
+***
+
+## Notification
+
+---Image will be added
+
+> **Hüseyin Türker Erdem**
+
+***
+
+## Follow,Block
+
+---Image will be added
+
+> **Name Surname**
+
+***
