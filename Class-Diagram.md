@@ -19,7 +19,7 @@ Final diagram will be added here.
 
 ## ArtItem
 
----Image will be added
+<img src="https://www.linkpicture.com/q/ArtItem.png" width=400>
 
 > **Burak Ferit Aktan**
 
