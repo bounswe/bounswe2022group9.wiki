@@ -25,7 +25,15 @@ Final diagram will be added here.
 
 ***
 
-## Bid
+## Bid 
+
+<img src="https://imgbb.com/][img]https://i.ibb.co/nmcM2rS/Bid.png" width=400>
+
+> **Berkant Koç**
+
+***
+
+## Offer
 
 ---Image will be added
 
