@@ -2,7 +2,7 @@
 
 📅 Date: 01/04/2022
 
-📍 Location: Zoom 
+📍 Location: Discord
 
 🕐 Duration: 22.00 - 23.30
 
