@@ -67,7 +67,7 @@ Final diagram will be added here.
 
 ## ArtItemDatabase
 
-<img src="https://www.linkpicture.com/q/ArtItemDatabase.png" width=400>
+<img src="https://www.linkpicture.com/q/ArtItemDatabase_1.png" width=400>
 
 > **Burak Ferit Aktan**
 
