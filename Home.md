@@ -22,3 +22,10 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231) - 06.03.2022
 * [Meeting #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232) - 13.03.2022
+* [Meeting #4.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.1)
+* [Meeting #4.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.2)
+* [Meeting #4.3](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.3)
+
+## Weekly Efforts
+
+* [Weekly Efforts Page](https://github.com/bounswe/bounswe2022group9/wiki/Weekly-Efforts)
