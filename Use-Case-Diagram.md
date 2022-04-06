@@ -9,9 +9,9 @@ Final diagram will be added here.
 
 ***
 
-## Register
+## Register (Sign Up)
 
----Image will be added
+<img src= "https://www.linkpicture.com/q/signup-use-case.png">
 
 > **Burak Ferit Aktan**
 
