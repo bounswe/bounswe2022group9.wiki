@@ -43,7 +43,7 @@ Final diagram will be added here.
 
 ## Exhibition
 
----Image will be added
+<img src= "https://www.linkpicture.com/q/Use-Case-Diagram.png">
 
 > **Furkan Özdemir**
 
