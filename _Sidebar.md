@@ -47,7 +47,7 @@
 
 :ballot_box_with_check: **Software Design**
 * [Class Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Class-Diagram)
-* [Use-Case Diagram]()
+* [Use-Case Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Use-Case-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Sequence-Diagrams)
 
 :pencil: **Research**
