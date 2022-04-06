@@ -25,6 +25,9 @@
 * [Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232)
 * [Meeting Notes #3.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%233.1)
 * [Meeting Notes #3.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%233.2)
+* [Meeting Notes #4.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.1)
+* [Meeting Notes #4.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.2)
+* [Meeting Notes #4.3](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.3)
 
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
