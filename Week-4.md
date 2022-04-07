@@ -1,1 +1,1 @@
-* Research about on-functional requirements. (1.5 hours total)
+* Research about non-functional requirements. (1.5 hours total)
