@@ -19,19 +19,19 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Sign up with Google
 
----Image will be added
+<img src='https://www.linkpicture.com/q/Sign-up-with-Google.png'>
 
-> **Group Member**
+> **Burak Ferit Aktan**
 
 ***
 
-## Diagram name
+## Sign up with email
 
----Image will be added
+<img src='https://www.linkpicture.com/q/signup-1_1.png'>
 
-> **Group Member**
+> **Burak Ferit Aktan**
 
 
 ***
