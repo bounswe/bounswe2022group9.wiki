@@ -96,9 +96,9 @@ Final diagram will be added here.
 > **Sena Özpınar**
 
 ***
-## Recommendation
+## Recommendation(s)
 
----Image will be added
+![image](https://user-images.githubusercontent.com/49492959/162632983-3ad571f2-a72a-4345-8263-c1957646d88a.png)
 
 > **Can Bora Uğur**
 
