@@ -31,3 +31,6 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 
 ### Week 5 (March 30 - April 5)
 * Attended a meeting (1.5 hours)
+
+### Week 6 (April 6 - 12)
+* Creating issues related to diagrams (20 minutes)
