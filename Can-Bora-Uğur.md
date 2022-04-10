@@ -12,28 +12,22 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
  * canboraugur@gmail.com
 
 ## Weekly efforts
-### Week 1
-* Task: Weekly meeting
-  * Duration: 1 hour
-  * Type of work: Meeting
+### Week 1 (March 2 - 8)
+* Weekly meeting (1 hour)
+* Writing the meeting notes to Github (30 minutes)
+* Choosing and writing a liked repository (20 minutes)
 
-* Task: Writing the meeting notes to Github
-  * Duration: 30 minutes
-  * Type of work: Documentation
+### Week 2 (March 9 - 15)
+* 2 weekly meetings (2 hours total)
+* Writing the requirement elicitation issue (20 minutes)
+* Elicitation of [non-functional requirements](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis#2-non-functional-requirements) (2 hours)
 
-* Task: Choosing and writing a liked repository
-  * Duration: 20 minutes
-  * Type of work: Extra assignment
+### Week 3 (March 16 - 22)
+* 2 weekly meetings (3 hours total)
+* Creating the [comment scenario](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario) (1.5 hours)
 
-### Week 2
-* Task: 2 weekly meetings
-  * Duration: 1 hour each
-  * Type of work: Meeting
+### Week 4 (March 23 - 29)
+* None.
 
-* Task: Writing the requirement elicitation issue
-  * Duration: 20 minutes
-  * Type of work: Documentation
-
-* Task: Elicitation of non-functional requirements
-  * Duration: 2 hours
-  * Type of work: Documentation
+### Week 5 (March 30 - April 5)
+* None.
