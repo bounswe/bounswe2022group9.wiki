@@ -36,11 +36,12 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Art Item Recommendation 
 
----Image will be added
+<img src='https://www.linkpicture.com/q/Recommendation-sequence.png'>
 
-> **Group Member**
+
+> **Berkkant Koç**
 
 ***
 
