@@ -45,11 +45,12 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Physical Exhibition Event Recommendation
 
----Image will be added
+<img src='https://www.linkpicture.com/q/rec-seq.png'>
 
-> **Group Member**
+
+> **Berkkant Koç**
 
 
 ***
