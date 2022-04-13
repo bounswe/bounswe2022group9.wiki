@@ -27,7 +27,7 @@
 
     2.2. Document Conventions
 
-    2.3. Project Scope
+    2.3. Product Scope
 
     2.4. References
 
@@ -68,7 +68,7 @@ This document will use the following conventions.
 | Software Requirements Specification | SRS |
 | Database | DB |
 
-### 2.3. Project Scope
+### 2.3. Product Scope
 
 In this online art gallery project, users will be able to share, comment, like art items and make exhibitions solo or collaboratively on our platform. The platform will protect the art items by issuing copyrights on demand. The platform will offer bidding system on these protected art items. Users can also gain levels and popularity by sharing or commenting art items on this platform. This online art gallery project  will track users’ activities, and based on these activities, the platform will recommend similar artworks or artists of the users’ interests. In addition to online side of this platform, users will be able to open physical exhibitions, and notify its followers via the platform.
 
@@ -85,40 +85,60 @@ In this online art gallery project, users will be able to share, comment, like a
 
 ### 3.1. User Requirements
 
-##### 1.1.1. Guests and Registration
-* Users shall be able to sign up to the application with their name(first and last name), their email account, a username and password.
-* Users shall be able to sign up with their google accounts or link their account to their google accounts later.
-* Users shall be able to delete their accounts.
-* Guests shall have visual access to user's profiles, art items, comments and discussions but not be able to interact with the application otherwise.
+#### 3.1.1. Registration
+* 3.1.1.1. Guest users shall be able to sign up to the platform with their name, their email account, a username and password.
+* 3.1.1.2. Guest users shall be able to sign up with their google accounts. or link their account to their google accounts later.
+* 3.1.1.3. Users shall be able to link their platform accounts to their google accounts.
+* 3.1.1.4. Users should be able to delete their platform accounts.
+* 3.1.1.5. Guest users should have access only to registration and login pages. 
 
-##### 1.1.2. Login
-* Users shall be able to log in with their email/username and their password.
-* Users shall be able to change their username and passwords later after logging in.
-* Users shall be able to log out.
-* Users shall be able to change their password if they are logged out. In this case, a confirmation mail will go to their email boxes.
+#### 3.1.2. Login
+* 3.1.2.1. Users shall be able to log in with their username and their password.
+* 3.1.2.2. Users shall be able to log out.
+* 3.1.2.3. Users shall be able to change their password if they are logged out. In this case, a confirmation mail will go to their email boxes.
+* 3.1.2.4. Users shall be able to change their username and passwords later after logging in.
 
-##### 1.1.3. User Follow & Rating
-* Users shall be able to follow other accounts and shall be able to be followed themselves.
-* Users will have a popularity metric. They should be able to choose to have this visible on their profile as well.
-* Users shall be able to get verified.
-* Users shall be able to notify their followers about their physical exhibitions.
+#### 3.1.3. Art Items
+* 3.1.3.1. Users shall be able to share art items.
+* 3.1.3.2. Users shall be able to comment on art items.
+* 3.1.3.3. Users shall be able to like art items.
+* 3.1.3.4. Users should be able to download art items.
+* 3.1.3.5. Users shall be able to request and receive a copyright for their art items.
+* 3.1.3.6. Users should be able to have a repository for their favorite art items.
 
-##### 1.1.4. Permissions in Projects
-* Users should be able to comment on other users' art items.
-* Users shall be able to request and receive a copyright for their art items.
-* Users shall be able to have a repository for their favorite art items.
-* Users shall be able to add their or others' art items to their own favorite art items repository.
+#### 3.1.4. Profile
+* 3.1.4.1. Users shall be able to have profiles.
+* 3.1.4.2. Users shall be able to see art items that he/she shared in his/her profile.
+* 3.1.4.3. Users shall be able to add profile picture, description and personal information into their profiles.
+* 3.1.4.4. Users shall be able to change profile picture, description and personal information from their profiles.
+* 3.1.4.5. Users shall have levels on their profile based on number of comments and number of shared art items.  
+* 3.1.4.6. Users shall have popularity on their profile based on number of followers, number of copyrighted items and number of exhibitions.
+* 3.1.4.7. Users shall be able to get verified account. 
+* 3.1.4.8. Users should be able to see whether their account is verified or not, on their profiles. 
 
-##### 1.1.5. Profile Management
-* Users should be able to upload art items.
-* Users shall be able to have profiles.
-* Users shall be able to add information to their profiles such as a profile picture, description, age, location etc. If user has art items, these should be visible on their profiles. Users should be able to choose to omit any of these information.
-* Users shall be able to sell their own art items via a bidding system.
+#### 3.1.5. User Follow
+* 3.1.5.1. Users shall be able to follow other users.
+* 3.1.5.2. Users shall be able to see the art items of followed users.
+* 3.1.5.3. Users shall be able to see the comments of followed users.
+* 3.1.5.4. Users shall be able to see the liked art items of followed users.
 
-##### 1.1.6. Search
-* Users should be able to perform semantic search on the website.
-* Users should be able to pick a category for their search(art item, art exhibit, account or all) and get the results starting from the most relevant.
-* Users should be able to annotate text or images.
+#### 3.1.6. Exhibitions
+* 3.1.6.1. Users shall be able to start online exhibitions solo or collaboratively.
+* 3.1.6.2. Users shall be able to start physical exhibitions solo or collaboratively.
+* 3.1.6.3. Users shall be able to join collaborative exhibitions of followed users.
+* 3.1.6.4. Users shall be able to add art items to online exhibitions.
+* 3.1.6.5. Users shall be able to end exhibitions.
+
+#### 3.1.7 Bid
+* 3.1.7.1. Users shall be able to start auction on their art items with a starting price.
+* 3.1.7.2. Users shall be able to end auction.
+* 3.1.7.3. Users shall be able to offer a bid on an art item.
+* 3.1.7.4. Users should be able to withdraw their offers.
+
+#### 3.1.8. Search
+* 3.1.8.1. Users shall be able to perform semantic search on the website.
+* 3.1.8.2. Users shall be able to pick a category for their search(art item, art exhibit, account or all) and get the results starting from the most relevant.
+* 3.1.8.3. Users should be able to annotate text or images to clarify any point.
 
 ### 3.2. System Requirements
 
@@ -200,6 +220,10 @@ In this online art gallery project, users will be able to share, comment, like a
 ## Appendix
 
 ### Appendix A: Glossary
+
+<br>**1. Platform:** Online art gallery.
+<br>**2. Users:** People who are already signed up to platform and have an account.
+<br>**3. Guest users:** People who haven't signed up to platform yet. 
 
 <br>**1. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
 <br>**2. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
