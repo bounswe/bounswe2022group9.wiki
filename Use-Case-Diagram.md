@@ -11,7 +11,7 @@ Final diagram will be added here.
 
 ## Register (Sign Up)
 
-<img src= "https://www.linkpicture.com/q/Signup-Use-Case-1.png" width=1200>
+<img src= "https://www.linkpicture.com/q/Signup-Use-Case-1.png">
 
 > **Burak Ferit Aktan**
 
@@ -19,7 +19,7 @@ Final diagram will be added here.
 
 ## Login
 
-<img src= "https://www.linkpicture.com/q/login-use-case_1.png" width=1200>
+<img src= "https://www.linkpicture.com/q/login-use-case_1.png">
 
 
 > **Ömer Faruk Şişman**
@@ -44,7 +44,7 @@ Final diagram will be added here.
 
 ## Exhibition
 
-<img src= "https://www.linkpicture.com/q/Use-Case-Diagram.png" width=1200>
+<img src= "https://www.linkpicture.com/q/Use-Case-Diagram.png" >
 
 > **Furkan Özdemir**
 
@@ -60,7 +60,7 @@ Final diagram will be added here.
 
 ## Recommendation
 
-<img src= "https://www.linkpicture.com/q/reec.png" width=1200>
+<img src= "https://www.linkpicture.com/q/reec.png" >
 
 
 > **Berkant Koç**
