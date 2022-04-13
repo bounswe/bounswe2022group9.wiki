@@ -91,7 +91,7 @@ Final diagram will be added here.
 
 ## Tag
 
----Image will be added
+<img src="https://i.ibb.co/drnpF6q/tag.png" width=400>
 
 > **Sena Özpınar**
 
