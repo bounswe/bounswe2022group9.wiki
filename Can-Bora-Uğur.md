@@ -37,3 +37,6 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 * Creating a class diagram for recommendations (1 hour)
 * Creating use case diagrams for sharing, commenting on, liking artwork and replying to comments (30 minutes)
 * Creating sequence diagrams for sharing, commenting on, liking artwork and replying to comments (3 hours 20 minutes)
+
+### Week 7 (April 13 - 19)
+* Fixing sequence diagrams (30 minutes)
