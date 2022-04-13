@@ -5,7 +5,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Email
 
-<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=400>
+<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=1000>
 
 > **Ömer Faruk Şişman**
 
@@ -13,7 +13,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Google
 
-<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=400>
+<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=1000>
 
 > **Ömer Faruk Şişman**
 
@@ -21,7 +21,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with Google
 
-<img src='https://www.linkpicture.com/q/Sign-up-with-Google-1.png'>
+<img src='https://www.linkpicture.com/q/Sign-up-with-Google-1.png' width=1000>
 
 > **Burak Ferit Aktan**
 
@@ -29,7 +29,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with email
 
-<img src='https://www.linkpicture.com/q/signup-2.png'>
+<img src='https://www.linkpicture.com/q/signup-2.png' width=1000>
 
 > **Burak Ferit Aktan**
 
@@ -38,7 +38,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Art Item Recommendation 
 
-<img src='https://www.linkpicture.com/q/Recommendation-sequence.png'>
+<img src='https://www.linkpicture.com/q/Recommendation-sequence.png' width=1000>
 
 
 > **Berkkant Koç**
@@ -47,7 +47,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Physical Exhibition Event Recommendation
 
-<img src='https://www.linkpicture.com/q/rec-seq.png'>
+<img src='https://www.linkpicture.com/q/rec-seq.png' width=1000>
 
 
 > **Berkkant Koç**
