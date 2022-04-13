@@ -77,8 +77,8 @@ Final diagram will be added here.
 
 ## Follow,Block
 
----Image will be added
+![image](https://user-images.githubusercontent.com/67781422/163262213-689010bf-d8b1-40d6-9413-ec05dfcb09b4.png)
 
-> **Name Surname**
+> **Berke Çalışkan**
 
 ***
