@@ -11,7 +11,7 @@ Final diagram will be added here.
 
 ## User
 
----Image will be added
+<img src="https://www.linkpicture.com/q/User_3.png" width=400>
 
 > **Hüseyin Türker Erdem**
 
@@ -67,7 +67,7 @@ Final diagram will be added here.
 
 ## UserDatabase
 
----Image will be added
+<img src="https://www.linkpicture.com/q/UserDatabase.png" width=400>
 
 > **Hüseyin Türker Erdem**
 
