@@ -235,8 +235,8 @@ In this online art gallery project, users will be able to share, comment, like a
 <br>**2. Users:** People who are already signed up to platform and have an account.
 <br>**3. Guest users:** People who haven't signed up to platform yet. 
 <br>**4. Profile:** Information about a person's life, work, interests, etc. on a social networking website.
-<br>**5. Follow:**If you follow a particular person on this platform you choose to see everything that person shares on the platform.
-<br>**6. Block:**If you block a particular person on this platform you choose not to see anything that person shares on the platform.
+<br>**5. Follow:** If you follow a particular person on this platform you choose to see everything that person shares on the platform.
+<br>**6. Block:** If you block a particular person on this platform you choose not to see anything that person shares on the platform.
 <br>**7. Exhibition:** An event at which art items are shown to the public.
 <br>**8. Bid:** An offer of money.
 <br>**9. Auction:** A public sale of art items, where users make higher and higher bids for each thing, until the art item is sold to the user who will pay most.
