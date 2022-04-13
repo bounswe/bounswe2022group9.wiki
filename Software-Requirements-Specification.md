@@ -1,18 +1,89 @@
-## Glossary
-<br>**1. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
-<br>**2. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
-<br>**3. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
-<br>**4. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
-<br>**5. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
+**Software Requirements Specification (SRS) for**
+
+* Art Community Platform Project
+* Version: 0.0.2
+* Date: 13.04.2022
+
+**Prepared by**
+
+* All members of Group 9
+
+**Reviewed by**
+
+* Furkan Özdemir, Kutay Saran, Sena Özpınar
+
+**Prepared for**
  
+* CMPE352 Spring'22
 
 ***
 
-## Project Requirements
+## Table of Contents
 
-### 1. Functional Requirements
+1. Revision History
+2. Introduction
 
-#### 1.1. User Requirements
+    2.1. Purpose
+
+    2.2. Document Conventions
+
+    2.3. Project Scope
+
+    2.4. References
+
+3. Functional Requirements
+
+    3.1. User Requirements
+
+    3.2. System Requirements    
+
+4. Nonfunctional Requirements
+5. Appendix
+
+    Appendix A: Glossary
+
+***
+
+## 1. Revision History
+
+| Name | Date | Reason for Change | Version |
+|:----:|:----:|:-----------------:|:-------:|
+| Software Requirements Specification | 13.04.2022 | Checking conflicts and completeness | 0.0.2 |
+| Requirements Analysis | 15.03.2022 | First version | 0.0.1 |
+
+***
+
+## 2. Introduction
+
+### 2.1. Purpose
+
+Due to corona pandemic, the popularity of art galleries and physical exhibition decreased. Therefore the purpose of this project is to give online opportunity for art galleries and exhibitions. 
+
+### 2.2. Document Conventions
+    
+This document will use the following conventions.
+
+| Name | Convention |
+|:----:|:----:|
+| Software Requirements Specification | SRS |
+| Database | DB |
+
+### 2.3. Project Scope
+
+In this online art gallery project, users will be able to share, comment, like art items and make exhibitions solo or collaboratively on our platform. The platform will protect the art items by issuing copyrights on demand. The platform will offer bidding system on these protected art items. Users can also gain levels and popularity by sharing or commenting art items on this platform. This online art gallery project  will track users’ activities, and based on these activities, the platform will recommend similar artworks or artists of the users’ interests. In addition to online side of this platform, users will be able to open physical exhibitions, and notify its followers via the platform.
+
+### 2.4. References
+
+* Software Requirements Specification Slides of CmpE352 class by Suzan Üsküdarlı
+* "IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984 , vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205.
+* [Krazytech SRS Sample](https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database)    
+
+
+***
+
+## 3. Functional Requirements
+
+### 3.1. User Requirements
 
 ##### 1.1.1. Guests and Registration
 * Users shall be able to sign up to the application with their name(first and last name), their email account, a username and password.
@@ -49,7 +120,7 @@
 * Users should be able to pick a category for their search(art item, art exhibit, account or all) and get the results starting from the most relevant.
 * Users should be able to annotate text or images.
 
-#### 1.2. System Requirements
+### 3.2. System Requirements
 
 ##### 1.2.1. System
 * The system shall enable a payment system which enables users to sell their works or to buy from other users.
@@ -83,7 +154,7 @@
 * 1.2.6.1. The system shall support transactions from customers’ banking account to the sellers’ account.
 * 1.2.6.1. The system shall provide a security conditions for the transaction.
 
-### 2. Non-Functional Requirements
+## 4. Non-Functional Requirements
 
 #### 2.1. Performance & Reliability
 * 2.1.1. Any page should take less than 3 seconds to load, even though the results consist of photos or videos..
@@ -126,5 +197,13 @@
 
 ***
 
-### References
-* "IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984 , vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205.
+## Appendix
+
+### Appendix A: Glossary
+
+<br>**1. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
+<br>**2. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
+<br>**3. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
+<br>**4. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
+<br>**5. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
+ 
