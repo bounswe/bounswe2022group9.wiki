@@ -83,7 +83,7 @@ Final diagram will be added here.
 
 ## Search
 
-<img src="https://i.ibb.co/RvBbZYW/search.png" width=400>
+<img src="https://i.ibb.co/RvBbZYW/search.png" width=600>
 
 > **Sena Özpınar**
 
