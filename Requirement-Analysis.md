@@ -234,10 +234,16 @@ In this online art gallery project, users will be able to share, comment, like a
 <br>**1. Platform:** Online art gallery.
 <br>**2. Users:** People who are already signed up to platform and have an account.
 <br>**3. Guest users:** People who haven't signed up to platform yet. 
-
-<br>**1. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
-<br>**2. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
-<br>**3. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
-<br>**4. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
-<br>**5. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
+<br>**4. Profile:** Information about a person's life, work, interests, etc. on a social networking website.
+<br>**5. Follow:**If you follow a particular person on this platform you choose to see everything that person shares on the platform.
+<br>**6. Block:**If you block a particular person on this platform you choose not to see anything that person shares on the platform.
+<br>**7. Exhibition:** An event at which art items are shown to the public.
+<br>**8. Bid:** An offer of money.
+<br>**9. Auction:** A public sale of art items, where users make higher and higher bids for each thing, until the art item is sold to the user who will pay most.
+<br>**10. Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a user is using for search.
+<br>**11. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
+<br>**12. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
+<br>**13. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
+<br>**14. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
+<br>**15. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
  
