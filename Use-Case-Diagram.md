@@ -28,7 +28,7 @@ Final diagram will be added here.
 
 ## Share, Comment, Like
 
----Image will be added
+![image](https://user-images.githubusercontent.com/49492959/163196889-ab727682-12a9-46d4-894d-bea9252ddfa8.png)
 
 > **Can Bora Uğur**
 
