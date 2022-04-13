@@ -21,7 +21,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with Google
 
-<img src='https://www.linkpicture.com/q/Sign-up-with-Google.png'>
+<img src='https://www.linkpicture.com/q/Sign-up-with-Google-1.png'>
 
 > **Burak Ferit Aktan**
 
@@ -29,7 +29,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with email
 
-<img src='https://www.linkpicture.com/q/signup-1_1.png'>
+<img src='https://www.linkpicture.com/q/signup-2.png'>
 
 > **Burak Ferit Aktan**
 
