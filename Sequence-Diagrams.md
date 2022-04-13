@@ -65,7 +65,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Share an art item
 
-![image](https://user-images.githubusercontent.com/49492959/163217545-25357679-d3b3-4ea1-bd23-b3676cac107c.png)
+![image](https://user-images.githubusercontent.com/49492959/163223423-a14e3453-d097-458a-9dca-875690039a2d.png)
 
 > Can Bora Uğur
 
