@@ -1,7 +1,7 @@
 Welcome to the bounswe2022group9 wiki!
 
 ### :information_source: About
-We are 9 super excited Boğaziçi University students currently taking Cmpe352 course. This is the wiki page of our joint github repository. This page consists of our introductive informations, personal wiki pages, weekly meeting notes, and useful resources. **Okay, let's move on!**
+We are 10 super excited Boğaziçi University students currently taking Cmpe352 course. This is the wiki page of our joint github repository. This page consists of our introductive informations, personal wiki pages, weekly meeting notes, and useful resources. **Okay, let's move on!**
 
 ### :telephone_receiver: Communication Plan
 Cmpe352 is the most collaborative course in computer engineering department of Boğaziçi University. Therefore, we need some communication infrastructures. This page shows the channels that we use to communicate with each other. [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
@@ -22,6 +22,8 @@ Cmpe352 is the most collaborative course in computer engineering department of B
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231) - 06.03.2022
 * [Meeting #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232) - 13.03.2022
+* [Meeting #3.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%233.1)
+* [Meeting #3.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%233.2)
 * [Meeting #4.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.1)
 * [Meeting #4.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.2)
 * [Meeting #4.3](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.3)
