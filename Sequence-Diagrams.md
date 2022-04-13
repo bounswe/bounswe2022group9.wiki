@@ -5,7 +5,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Email
 
-<img src='https://www.linkpicture.com/q/login-with-email.png' width=400>
+<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=400>
 
 > **Ömer Faruk Şişman**
 
