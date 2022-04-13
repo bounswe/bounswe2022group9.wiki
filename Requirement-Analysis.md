@@ -142,6 +142,10 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.1.8.2. Users shall be able to pick a category for their search(art item, art exhibit, account or all) and get the results starting from the most relevant.
 * 3.1.8.3. Users should be able to annotate text or images to clarify any point.
 
+#### 3.1.9 Comments
+* 3.1.9.1 Users shall be able to reply to any comment with a comment.
+* 3.1.9.2 Users should be able to like comments.
+
 ### 3.2. System Requirements
 
 #### 3.2.1 Verification
@@ -158,7 +162,7 @@ In this online art gallery project, users will be able to share, comment, like a
 #### 3.2.3. Recommendation
 * 3.2.3.1. The platform shall include a recommendation system.
 * 3.2.3.2. Art items that has same tags with users' favorite ones, shall be recommended to users.
-* 3.2.3.3. For any user, followed users' followed users should be recommended to him/her.
+* 3.2.3.3. For any user, users' followed users should be recommended to him/her.
 * 3.2.3.4. When a physical event is organized, it should be recommended to all users have an appropriate geotag history.
 
 #### 3.2.4. Notification
