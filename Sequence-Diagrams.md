@@ -63,37 +63,37 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Share an art item
 
----Image will be added
+![image](https://user-images.githubusercontent.com/49492959/163195442-5bd12c11-f81e-4f3a-b060-c71c7a073ae9.png)
 
-> **Group Member**
-
-
-***
-
-## Diagram name
-
----Image will be added
-
-> **Group Member**
+> Can Bora Uğur
 
 
 ***
 
-## Diagram name
+## Comment on art item
 
----Image will be added
+![image](https://user-images.githubusercontent.com/49492959/163194804-093744e8-84bf-4d4a-b50f-fa27d4a9f3d6.png)
 
-> **Group Member**
+> Can Bora Uğur
 
 
 ***
-## Diagram name
 
----Image will be added
+## Reply to comment
 
-> **Group Member**
+![image](https://user-images.githubusercontent.com/49492959/163194956-f5843163-396d-43a5-a327-74cd5165cda9.png)
+
+> Can Bora Uğur
+
+
+***
+## Like art item
+
+![image](https://user-images.githubusercontent.com/49492959/163195190-e29da8ca-ff9e-4e2e-9dd4-60803a789502.png)
+
+> Can Bora Uğur
 
 
 ***
