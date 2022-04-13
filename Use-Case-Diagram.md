@@ -11,7 +11,7 @@ Final diagram will be added here.
 
 ## Register (Sign Up)
 
-<img src= "https://www.linkpicture.com/q/Signup-Use-Case.png">
+<img src= "https://www.linkpicture.com/q/Signup-Use-Case-1.png">
 
 > **Burak Ferit Aktan**
 
