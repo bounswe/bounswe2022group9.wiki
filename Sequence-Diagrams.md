@@ -36,6 +36,14 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
+## Forget Password
+
+<img src='https://i.postimg.cc/02gwm7fX/forget-password-sequence.png' width=1000>
+
+> **Ömer Faruk Şişman**
+
+***
+
 ## Art Item Recommendation 
 
 <img src='https://www.linkpicture.com/q/Recommendation-sequence.png' width=1000>
