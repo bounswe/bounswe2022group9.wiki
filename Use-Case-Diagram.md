@@ -59,7 +59,8 @@ Final diagram will be added here.
 
 ## Recommendation
 
----Image will be added
+<img src= "https://www.linkpicture.com/q/reec.png">
+
 
 > **Berkant Koç**
 
