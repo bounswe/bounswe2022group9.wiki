@@ -3,22 +3,6 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Login With Email
-
-<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=1000>
-
-> **Ömer Faruk Şişman**
-
-***
-
-## Login With Google
-
-<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=1000>
-
-> **Ömer Faruk Şişman**
-
-***
-
 ## Sign up with Google
 
 <img src='https://www.linkpicture.com/q/Sign-up-with-Google-1.png' width=1000>
@@ -33,6 +17,22 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 > **Burak Ferit Aktan**
 
+
+***
+
+## Login With Email
+
+<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=1000>
+
+> **Ömer Faruk Şişman**
+
+***
+
+## Login With Google
+
+<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=1000>
+
+> **Ömer Faruk Şişman**
 
 ***
 
