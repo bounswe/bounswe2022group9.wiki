@@ -98,11 +98,12 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Follow
 
----Image will be added
+![image](https://user-images.githubusercontent.com/67781422/163266694-139e44f0-83f3-4c28-96be-33b0e746cc80.png)
 
-> **Group Member**
+
+> **Berke Çalışkan**
 
 
 ***
