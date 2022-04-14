@@ -112,19 +112,11 @@ Final diagram will be added here.
 
 ***
 
-## SoloExhibition
+## OnlineExhibition
 
-<img src="https://www.linkpicture.com/q/Blank-diagram-1.png" alt="drawing" width="400"/>
+<img src = "https://user-images.githubusercontent.com/74301443/163382762-88a93c24-282c-4be0-b02a-db9292e0bb07.png" width="400"/>
 
 > **Furkan Özdemir**
-
-***
-
-## CollaborativeExhibition
-
----Image will be added
-
-> **Cem Sarpkaya**
 
 ***
 
