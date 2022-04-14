@@ -59,7 +59,7 @@ Final diagram will be added here.
 
 ## Notification
 
-<img src="https://www.linkpicture.com/q/notification2_1.png" width=400>
+<img src="https://www.linkpicture.com/q/notifications2.png" width=400>
 
 > **Kutay Saran**
 
