@@ -52,7 +52,7 @@ Final diagram will be added here.
 
 ## Search
 
----Image will be added
+<img src= "https://www.linkpicture.com/q/usecasesearch2.png" width=1000 >
 
 > **Kutay Saran**
 
