@@ -110,12 +110,18 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Online Exhibition
 
-
-![Sequence Diagram](https://user-images.githubusercontent.com/74301443/163381751-e6d78feb-b6c4-4a09-9777-49b1d4dfca06.png)
-
+![Online Exhibition](https://user-images.githubusercontent.com/74301443/163473816-25202479-064d-4bec-9c4e-f511862335bb.png)
 
 > **Furkan Özdemir**
 
+
+***
+
+## Physical Exhibition
+
+![Physical Exhibition](https://user-images.githubusercontent.com/74301443/163473038-9cdd6f5d-a21c-4922-a2da-bf899f43633b.png)
+
+> **Furkan Özdemir**
 
 ***
 
