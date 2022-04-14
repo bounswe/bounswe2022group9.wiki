@@ -34,7 +34,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |7|Searching for visualization tools and images to better understand git and making additions to documentation, [issue](https://github.com/bounswe/bounswe2022group9/issues/20)|Research&Wiki|~30 mins| 
 </details>
 <details>
-  <summary>Week 2 (March 8 2022 - March 12 2022)</summary>
+  <summary>Week 2 (March 8 2022 - March 15 2022)</summary>
   
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
@@ -44,7 +44,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |4|Attending group meeting|Meeting|~1 hour| 
 </details>
 <details>
-  <summary>Week 3 (March 15 2022 - March 19 2022)</summary>
+  <summary>Week 3 (March 15 2022 - March 22 2022)</summary>
   
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
@@ -52,4 +52,37 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |2|Attending a subgroup meeting of bidding scenario|Meeting|~2 hours|
   |3|Writing Persona, Goals, Preconditions, Actions and Acceptance List fields and sketching the mock up of our [scenario](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art), [issue](https://github.com/bounswe/bounswe2022group9/issues/43)|Wiki|~2 hours|
   |4|Attending group meeting|Meeting|~1 hour| 
+</details>
+<details>
+  <summary>Week 4 (March 23 2022 - March 30 2022)</summary>
+  
+  |#|Task Description|Type|Time Spent|
+  |-|----------------|----|----------|
+  |1|Researching other repositories from previous years|Research|~1.5 hours|
+  |2|Reading meeting notes|Meeting|~30 mins|
+  |3|Finishing up our [scenario](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art)|Wiki|~30 mins|
+</details>
+<details>
+  <summary>Week 5 (March 30 2022 - April 6 2022)</summary>
+  
+  |#|Task Description|Type|Time Spent|
+  |-|----------------|----|----------|
+  |1|Researching other repositories from previous years|Research|~30 mins|
+  |2|Reading meeting notes|Meeting|~1 hour|
+  |3|Researching on UML sequence diagrams|Research|~30 mins|
+  |4|Researching on UML class diagrams|Research|~30 mins|
+  |5|Researching on UML use-case diagrams|Research|~30 mins|
+</details>
+<details>
+  <summary>Week 5 (April 6 2022 - April 13 2022)</summary>
+  
+  |#|Task Description|Type|Time Spent|
+  |-|----------------|----|----------|
+  |1|Researching other repositories from previous years|Research|~1 hour|
+  |2|Attending group meeting|Meeting|~2.30 hours|
+  |3|Preparing Class diagram for "PhysicalExhibition"|Wiki|~1.30 hours|[issue](https://github.com/bounswe/bounswe2022group9/issues/56)
+  |4|Preparing Use-case diagram for "Follow,Block"|Wiki|~1.30 hours|[issue](https://github.com/bounswe/bounswe2022group9/issues/83)
+  |5|Preparing Sequence diagram for "Follow"|Wiki|~1.30 hours|[issue](https://github.com/bounswe/bounswe2022group9/issues/84)
+  |6|Preparing "Evaluation of Tools and Processes" part of Milestone1|Homework|~2.30 hours|[issue](https://github.com/bounswe/bounswe2022group9/issues/94)
+  |7|Preparing "Work done by each member" part of my work for Milestone1|Homework|~1 hour|
 </details>
