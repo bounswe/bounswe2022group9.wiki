@@ -42,7 +42,7 @@
 | 4 | Sena Özpınar | Review Use Case Diagram | 15.04.22 <br> Friday @17.00 |
 | 5 | Hüseyin Türker Erdem, <br> Berkant Koç | Milestone Report #1 Creating Title Page | 15.04.22 <br> Friday @17.00 |
 | 6 | Hüseyin Türker Erdem, <br> Berkant Koç | Milestone Report #1 Creating Table of Contents | 15.04.22 <br> Friday @17.00 |
-| 7 | Hüseyin Türker Erdem | Milestone Report #1 Executive Summary | 15.04.22 <br> Friday @17.00 |
+| 7 | Kutay Saran | Milestone Report #1 Executive Summary | 15.04.22 <br> Friday @17.00 |
 | 8 | Everybody | Milestone Report #1 Merging the Deliverables | 15.04.22 <br> Friday @17.00 |
 | 9 | Hüseyin Türker Erdem | Milestone Report #1 Evaluating the Status of Deliverables | 15.04.22 <br> Friday @17.00 |
 | 10 | Berke Çalışkan | Milestone Report #1 Evaluating Tools and Processes | 15.04.22 <br> Friday @17.00 |
