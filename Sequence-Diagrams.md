@@ -119,11 +119,11 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Search
 
----Image will be added
+![Sequence Diagram](https://www.linkpicture.com/q/sequenceDiagramSearch1.png)
 
-> **Group Member**
+> **Kutay Saran**
 
 ***
 
