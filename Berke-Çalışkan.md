@@ -74,7 +74,7 @@ Hi, I am Berke. I am a junior computer engineering student from Bogazici Univers
   |5|Researching on UML use-case diagrams|Research|~30 mins|
 </details>
 <details>
-  <summary>Week 5 (April 6 2022 - April 13 2022)</summary>
+  <summary>Week 6 (April 6 2022 - April 13 2022)</summary>
   
   |#|Task Description|Type|Time Spent|
   |-|----------------|----|----------|
