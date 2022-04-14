@@ -108,11 +108,13 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Online Exhibition
 
----Image will be added
 
-> **Group Member**
+![Sequence Diagram](https://user-images.githubusercontent.com/74301443/163381751-e6d78feb-b6c4-4a09-9777-49b1d4dfca06.png)
+
+
+> **Furkan Özdemir**
 
 
 ***
