@@ -10,7 +10,7 @@
 
 **Reviewed by**
 
-* Furkan Özdemir, Kutay Saran, Sena Özpınar
+* Furkan Özdemir
 
 **Prepared for**
  
