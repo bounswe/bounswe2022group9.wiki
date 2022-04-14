@@ -5,7 +5,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with Google
 
-<img src='https://www.linkpicture.com/q/Sign-up-with-Google-1.png' width=1000>
+<img src='https://www.linkpicture.com/q/Sign-up-with-Google-2.png' width=1000>
 
 > **Burak Ferit Aktan**
 
