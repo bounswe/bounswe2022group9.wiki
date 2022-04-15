@@ -74,7 +74,8 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ## Follow,Block
 
-![image](https://user-images.githubusercontent.com/67781422/163262213-689010bf-d8b1-40d6-9413-ec05dfcb09b4.png)
+![image](https://user-images.githubusercontent.com/67781422/163606877-c1649b62-64a3-43f8-8507-15bab4bef2f8.png)
+
 
 > **Berke Çalışkan**
 
