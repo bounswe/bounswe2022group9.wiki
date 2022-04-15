@@ -36,7 +36,7 @@ Final diagram will be added here.
 
 ## Bidding
 
-<img src= "https://i.ibb.co/ZSQ8w1T/bid-user-Case.png" >
+![User Case](https://i.ibb.co/CBYLBHQ/bid-user-Case.png)
 
 > **Sena Özpınar**
 
