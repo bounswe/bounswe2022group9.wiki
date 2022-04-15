@@ -162,7 +162,7 @@ In this online art gallery project, users will be able to share, comment, like a
 #### 3.2.3. Recommendation
 * 3.2.3.1. The platform shall include a recommendation system.
 * 3.2.3.2. Art items that has same tags with users' favorite ones, shall be recommended to users.
-* 3.2.3.3. For any user, users' followed users should be recommended to him/her.
+* 3.2.3.3. For any user, followed users' followed users should be recommended to him/her.
 * 3.2.3.4. When a physical event is organized, it should be recommended to all users have an appropriate geotag history.
 
 #### 3.2.4. Notification
