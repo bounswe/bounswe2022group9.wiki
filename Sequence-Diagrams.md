@@ -143,7 +143,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Bid
 
-![Sequence Diagram](https://i.ibb.co/t436SW6/sequence-bidding.png)
+![Sequence Diagram](https://i.ibb.co/Ss0D4CN/sequence-bidding.png)
 
 > **Sena Özpınar**
 
