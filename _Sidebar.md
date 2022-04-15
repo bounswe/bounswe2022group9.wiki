@@ -40,7 +40,7 @@
 * [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
-:film_strip: **Milstones, Plan, and RAM**
+:film_strip: **Deliverables**
 * [Project Plan]()
 * [RAM]()
 * [Milestone 1](https://github.com/bounswe/bounswe2022group9/wiki/Milestone-1)
