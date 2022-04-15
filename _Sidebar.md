@@ -40,6 +40,12 @@
 * [Assignment 0](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Time%20Tracking.pdf)
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
+:film_strip: **Milstones, Plan, and RAM**
+* [Project Plan]()
+* [RAM]()
+* [Milestone 1]()
+
+
 :man_dancing: **Scenarios and Mockups**
 * [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22)
 * [Starting a bid on a work of art](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art)
