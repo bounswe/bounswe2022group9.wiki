@@ -105,5 +105,6 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Watched videos to learn Project Libre. (nearly 1 hour) [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/100)
 * Documented "until first milestone" Part of Project Plan by Using Project Libre. (nearly 3 hours)
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/101)
+* Created project plan (nearly 4 hours) [Issue link](https://github.com/bounswe/bounswe2022group9/issues/111)
 
 </details>
