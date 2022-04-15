@@ -1,7 +1,7 @@
 **Software Requirements Specification (SRS) for**
 
 * Art Community Platform Project
-* Version: 0.0.3
+* Version: 0.0.2
 * Date: 15.04.2022
 
 **Prepared by**
@@ -48,8 +48,7 @@
 
 | Name | Date | Reason for Change | Version |
 |:----:|:----:|:-----------------:|:-------:|
-| Software Requirements Specification | 15.04.2022 | More clarifications | 0.0.3 |
-| Software Requirements Specification | 13.04.2022 | Checking conflicts and completeness | 0.0.2 |
+| Software Requirements Specification | 15.04.2022 | Checking conflicts and completeness | 0.0.2 |
 | Requirements Analysis | 15.03.2022 | First version | 0.0.1 |
 
 ***
