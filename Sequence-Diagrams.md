@@ -108,7 +108,8 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Follow
 
-![image](https://user-images.githubusercontent.com/67781422/163266694-139e44f0-83f3-4c28-96be-33b0e746cc80.png)
+![image](https://user-images.githubusercontent.com/67781422/163606978-eac71aeb-e67e-4f69-9276-f039daddf42b.png)
+
 
 
 > **Berke Çalışkan**
