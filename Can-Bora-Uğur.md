@@ -16,6 +16,7 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 * Weekly meeting (1 hour)
 * Writing the meeting notes to Github (30 minutes)
 * Choosing and writing a liked repository (20 minutes)
+* Creating a personal wiki page (30 minutes)
 
 ### Week 2 (March 9 - 15)
 * 2 weekly meetings (2 hours total)
