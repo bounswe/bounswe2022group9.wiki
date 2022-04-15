@@ -43,7 +43,7 @@
 :film_strip: **Milstones, Plan, and RAM**
 * [Project Plan]()
 * [RAM]()
-* [Milestone 1]()
+* [Milestone 1](https://github.com/bounswe/bounswe2022group9/wiki/Milestone-1)
 
 
 :man_dancing: **Scenarios and Mockups**
