@@ -46,7 +46,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Art Item Recommendation 
 
-<img src='https://www.linkpicture.com/q/Recommendation-sequence.png' width=1000>
+<img src='https://www.linkpicture.com/q/son-art.png' width=1000>
 
 
 > **Berkkant Koç**
@@ -55,7 +55,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Physical Exhibition Event Recommendation
 
-<img src='https://www.linkpicture.com/q/rec-seq.png' width=1000>
+<img src='https://www.linkpicture.com/q/son-event.png' width=1000>
 
 
 > **Berkkant Koç**
