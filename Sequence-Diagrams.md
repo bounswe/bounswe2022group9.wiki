@@ -75,7 +75,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ![image](https://user-images.githubusercontent.com/49492959/163579417-b625b82a-136b-43b8-996c-b86acf36beda.png)
 
-> Can Bora Uğur
+> **Can Bora Uğur**
 
 
 ***
@@ -84,7 +84,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ![image](https://user-images.githubusercontent.com/49492959/163579191-a4807dcf-5dce-46fe-b46a-b74b9ed4dc58.png)
 
-> Can Bora Uğur
+> **Can Bora Uğur**
 
 
 ***
@@ -93,7 +93,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ![image](https://user-images.githubusercontent.com/49492959/163579271-5fcc86d7-8d16-4212-9db4-257430bd3ebf.png)
 
-> Can Bora Uğur
+> **Can Bora Uğur**
 
 
 ***
@@ -101,7 +101,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ![image](https://user-images.githubusercontent.com/49492959/163579351-0d786043-66c9-4d44-8ad7-019a305cc57c.png)
 
-> Can Bora Uğur
+> **Can Bora Uğur**
 
 
 ***
