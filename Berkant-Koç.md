@@ -28,7 +28,7 @@ Hello there, I am Berkant. This is my personal wiki page for CmpE352/CmpE451 cou
 * [Week 4](https://github.com/bounswe/bounswe2022group9/wiki/Week-4)
 * [Week 5](https://github.com/bounswe/bounswe2022group9/wiki/Week-5)
 * [Week 6](https://github.com/bounswe/bounswe2022group9/wiki/Week-6)
-* [Week 6](https://github.com/bounswe/bounswe2022group9/wiki/Week-7)
+* [Week 7](https://github.com/bounswe/bounswe2022group9/wiki/Week-7)
 
 
 
