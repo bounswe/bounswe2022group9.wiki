@@ -69,3 +69,41 @@ Click the triangles before names of weeks to see my weekly efforts.
 [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/45)
 
 </details>
+
+<details>
+     <summary>Week 4 (23 March 2022 - 30 March 2022)</summary>
+
+* Attended the weekly group meeting. (nearly 1 hour)
+
+* Watched videos about Lucid Chart to learn (nearly 1 hour)
+
+</details>
+
+<details>
+     <summary>Week 5 (1 April 2022 - 8 April 2022)</summary>
+
+* Attended weekly group meetings. (nearly 2.5 hours)
+* Created "Art Item" and "Art Item Database" classes parts of UML Class Diagram. (nearly 1 hour)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/62)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/63)
+* Created "Signup With Google" part of UML Sequence Diagram. (nearly 2 hours)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/68)
+* Created "Signup With Email" part of UML Sequence Diagram. (nearly 2 hours)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/69)
+* Created "Sign up(Register)" part of UML Use Case Diagram. (nearly 1 hour)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/79)
+</details>
+
+<details>
+     <summary>Week 6 (9 April 2022 - 15 April 2022)</summary>
+
+* Attended weekly group meetings. (nearly 2.5 hours)
+* Attended a Zoom meeting with TA of the lecture and listened her feedback about "Sign up with Google" and "Sign up With Email" parts of UML Sequence diagram and "Sign up" part of UML use case diagram. (nearly 1.5 hours)
+* Edited "Sign up with Google" and "Sign up With Email" parts of UML Sequence diagram according to feedbacks of the TA given at Zoom meeting. (nearly 1.5 hours)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/78)
+* Edited "Sign up" part of UML use case diagram according to feedbacks of the TA given at Zoom meeting. (nearly 1.5 hours)
+* Watched videos to learn Project Libre. (nearly 1 hour) [Created issue link](https://github.com/bounswe/bounswe2022group9/issues/100)
+* Documented "until first milestone" Part of Project Plan by Using Project Libre. (nearly 3 hours)
+[Created issue link](https://github.com/bounswe/bounswe2022group9/issues/101)
+
+</details>
