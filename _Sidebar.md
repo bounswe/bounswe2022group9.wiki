@@ -41,8 +41,7 @@
 * [Assignment 1](https://github.com/bounswe/bounswe2022group9/blob/master/assignments/Infrastructure%20and%20Initial%20Research.pdf)
 
 :film_strip: **Deliverables**
-* [Project Plan](https://github.com/bounswe/bounswe2022group9/wiki/Project-Plan)
-* [RAM]()
+
 * [Milestone 1](https://github.com/bounswe/bounswe2022group9/wiki/Milestone-1)
 
 
