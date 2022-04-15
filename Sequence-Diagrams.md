@@ -62,6 +62,14 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 
 ***
+## User Recommendation 
+
+<img src='https://www.linkpicture.com/q/son-user.png' width=1000>
+
+
+> **Berkkant Koç**
+
+***
 
 ## Share an art item
 
