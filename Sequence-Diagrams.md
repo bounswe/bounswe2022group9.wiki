@@ -73,7 +73,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Share an art item
 
-![image](https://user-images.githubusercontent.com/49492959/163225497-3d5e5ba4-5971-42fc-a091-571156dc62f2.png)
+![image](https://user-images.githubusercontent.com/49492959/163579417-b625b82a-136b-43b8-996c-b86acf36beda.png)
 
 > Can Bora Uğur
 
@@ -82,7 +82,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Comment on art item
 
-![image](https://user-images.githubusercontent.com/49492959/163224825-9206efa7-9aa0-4e84-95d9-ad50d8a3ea32.png)
+![image](https://user-images.githubusercontent.com/49492959/163579191-a4807dcf-5dce-46fe-b46a-b74b9ed4dc58.png)
 
 > Can Bora Uğur
 
@@ -91,7 +91,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Reply to comment
 
-![image](https://user-images.githubusercontent.com/49492959/163226384-5db99ae0-810f-44e7-be74-6d83fb72d603.png)
+![image](https://user-images.githubusercontent.com/49492959/163579271-5fcc86d7-8d16-4212-9db4-257430bd3ebf.png)
 
 > Can Bora Uğur
 
@@ -99,7 +99,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 ***
 ## Like art item
 
-![image](https://user-images.githubusercontent.com/49492959/163224115-16c9750d-01a1-4bbd-aba2-09eabd94108b.png)
+![image](https://user-images.githubusercontent.com/49492959/163579351-0d786043-66c9-4d44-8ad7-019a305cc57c.png)
 
 > Can Bora Uğur
 
