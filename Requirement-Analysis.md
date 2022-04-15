@@ -1,8 +1,8 @@
 **Software Requirements Specification (SRS) for**
 
 * Art Community Platform Project
-* Version: 0.0.2
-* Date: 13.04.2022
+* Version: 0.0.3
+* Date: 15.04.2022
 
 **Prepared by**
 
@@ -48,6 +48,7 @@
 
 | Name | Date | Reason for Change | Version |
 |:----:|:----:|:-----------------:|:-------:|
+| Software Requirements Specification | 15.04.2022 | Clarifying what counts as user data | 0.0.3 |
 | Software Requirements Specification | 13.04.2022 | Checking conflicts and completeness | 0.0.2 |
 | Requirements Analysis | 15.03.2022 | First version | 0.0.1 |
 
@@ -212,8 +213,10 @@ In this online art gallery project, users will be able to share, comment, like a
   * 4.4.1.2 Billing information that is used during payments
   * 4.4.1.3 User location data obtained from the user's geotag history
 * 4.4.2. User preferences should be taken into account when displaying user data. Data to consider includes:
-  * 4.4.2.1 Any contribution to the forums including artworks, annotations, comments and likes
-  * 4.4.2.2 User activity that is stored to personalize later recommendations
+  * 4.4.2.1 Artworks shared by user
+  * 4.4.2.2 Annotations created by user
+  * 4.4.2.3 Comments posted by user
+  * 4.4.2.4 Likes given by user
 * 4.4.3. User data shall be kept private to others.
 * 4.4.4. The platform shall respect copyright and licenses of included artwork.
 * 4.4.5. The platform shall take action when a breach of copyright or license happens.
