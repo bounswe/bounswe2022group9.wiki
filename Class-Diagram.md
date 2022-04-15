@@ -2,7 +2,7 @@ In this page, you can find class diagram for our project. For each class, the gr
 
 ## Class Diagram
 
-![Class Diagram](https://user-images.githubusercontent.com/74301443/163478859-79597b45-aebc-4e5e-bb41-3a4824d0ef2e.png)
+![Class Diagram](https://user-images.githubusercontent.com/49492959/163568187-d69e2d1d-4502-4abf-9407-6c284ae737bd.png)
 
 You can also view this class diagram from [LucidChart](https://lucid.app/lucidchart/fad0b6f8-f243-46c9-bfb3-f95e1a690d1f/edit?invitationId=inv_2b44d669-65e6-4165-8ef7-13f4b5215972).
 
@@ -98,7 +98,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 ***
 ## Recommendation(s)
 
-![image](https://user-images.githubusercontent.com/49492959/162632983-3ad571f2-a72a-4345-8263-c1957646d88a.png)
+![image](https://user-images.githubusercontent.com/49492959/163568209-c567b7f3-3633-48d6-9905-cd0bd23d7733.png)
 
 > **Can Bora Uğur**
 
