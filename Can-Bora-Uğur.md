@@ -40,3 +40,5 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 
 ### Week 7 (April 13 - 19)
 * Fixing sequence diagrams (30 minutes)
+* Fixing class diagrams (15 minutes)
+* Editing RAM (30 minutes)
