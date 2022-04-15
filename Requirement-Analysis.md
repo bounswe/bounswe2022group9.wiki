@@ -48,7 +48,7 @@
 
 | Name | Date | Reason for Change | Version |
 |:----:|:----:|:-----------------:|:-------:|
-| Software Requirements Specification | 15.04.2022 | Clarifying what counts as user data | 0.0.3 |
+| Software Requirements Specification | 15.04.2022 | More clarifications | 0.0.3 |
 | Software Requirements Specification | 13.04.2022 | Checking conflicts and completeness | 0.0.2 |
 | Requirements Analysis | 15.03.2022 | First version | 0.0.1 |
 
@@ -165,6 +165,8 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.2.3.2. Art items that has same tags with users' favorite ones, shall be recommended to users.
 * 3.2.3.3. For any user, followed users' followed users should be recommended to him/her.
 * 3.2.3.4. When a physical event is organized, it should be recommended to all users have an appropriate geotag history.
+* 3.2.3.5. Art items of followed users shall be recommended to the follower.
+* 3.2.3.6. Exhibitions of followed users shall be recommended to the follower.
 
 #### 3.2.4. Notification
 * 3.2.4.1. When a user is followed by another user, the followed user shall be notified.
