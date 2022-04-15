@@ -133,11 +133,11 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Diagram name
+## Bid
 
----Image will be added
+![Sequence Diagram](https://i.ibb.co/t436SW6/sequence-bidding.png)
 
-> **Group Member**
+> **Sena Özpınar**
 
 ***
 
