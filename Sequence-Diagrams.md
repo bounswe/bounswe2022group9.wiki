@@ -150,6 +150,13 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
+## Send Notification
+
+<img src="https://i.ibb.co/YjLQXvW/sequence.png" alt="sequence" border="0">
+
+> **Hüseyin Türker Erdem**
+
+***
 
 
 
