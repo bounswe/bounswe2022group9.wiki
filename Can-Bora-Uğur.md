@@ -44,3 +44,4 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 * Fixing class diagrams (15 minutes)
 * Editing RAM (30 minutes)
 * Weekly meeting (2.5 hours)
+* General help on Milestone 1 (2 hours)
