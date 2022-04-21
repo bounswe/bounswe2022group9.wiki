@@ -92,15 +92,15 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 |:----:|:--------:|:----:|:-----:|
 | Attending the regular Lecture session on every Tuesdays at 11.00-12.50 | 1h50m | Lecture | [Link]() |
 | Attending the regular PS session that we had discussed our requirements with the customer (Gözde Hoca) and edited our requirements accordingly. | 1h40m | Customer Meeting | [Link]() |
-| Attending weekly meetings with the group members. | 2h30m | Meeting | [Link]() |
+| Attending weekly meetings with the group members. | 2h30m | Meeting | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%234.1) |
 | Studying the course materials that is lecture slides. | 1h30m | Research | [Link]() |
-| Preparing the template wiki page for Use-Case diagrams. | 45m | Documentation | [Link]() |
-| Preparing the template wiki page for Sequence diagrams. | 15m | Documentation | [Link]() |
-| Preparing the Use-Case diagram for "login" to the ACP. | 1h | Design | [Link]() |
-| Preparing the Sequence diagram for "login with email" to the ACP. | 45m | Design | [Link]() |
-| Preparing the Sequence diagram for "login with Google account" to the ACP. | 1h | Design | [Link]() |
-| Preparing the Sequence diagram for "forget password". | 1h | Design | [Link]() |
-| Preparing the Class diagram for Like and Comment classes. | 1h | Design | [Link]() |
+| Preparing the template wiki page for Use-Case diagrams. | 45m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Use-Case-Diagram) |
+| Preparing the template wiki page for Sequence diagrams. | 15m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Sequence-Diagrams) |
+| Preparing the Use-Case diagram for "login" to the ACP. | 1h | Design | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Use-Case-Diagram) |
+| Preparing the Sequence diagram for "login with email" to the ACP. | 45m | Design | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Sequence-Diagrams) |
+| Preparing the Sequence diagram for "login with Google account" to the ACP. | 1h | Design | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Sequence-Diagrams) |
+| Preparing the Sequence diagram for "forget password". | 1h | Design | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Sequence-Diagrams) |
+| Preparing the Class diagram for Like and Comment classes. | 1h | Design | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Class-Diagram) |
   
 </details>
 
