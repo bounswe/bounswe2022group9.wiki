@@ -103,3 +103,18 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 | Preparing the Class diagram for Like and Comment classes. | 1h | Design | [Link]() |
   
 </details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Task | Duration | Type | Link (optional) |
+|:----:|:--------:|:----:|:-----:|
+| Attending the regular Lecture session on every Tuesdays at 11.00-12.50 | 1h50m | Lecture | [Link]() |
+| Attending the regular PS session. | 1h40m | Lecture | [Link]() |
+| Attending weekly meetings with the group members. | 2h30m | Meeting | [Link]() |
+| Reviewing and fixing Class diagrams for the Milestone report 1. | 2h | Reviewing | [Link]() |
+| Reviewing and fixing Sequence diagrams for the Milestone report 1. | 1h | Reviewing | [Link]() |
+| Putting things together on Milestone 1 report end editing report. | 2h | Documentation | [Link]() |  
+| Creating format and template of Summary of Work Page in Milestone 1. | 1h | Documentation | [Link]() |
+| Studying course materials and lecture slides. | 1h | Research | [Link]() |
+</details>
