@@ -76,12 +76,12 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 |:----:|:--------:|:----:|:-----:|
 | Attending the regular Lecture session on every Tuesdays at 11.00-12.50 | 1h50m | Lecture | [Link]() |
 | Attending the regular PS session that we had discussed our requirements with the customer (Gözde Hoca) and edited our requirements accordingly.| 1h40m | Customer Meeting | [Link]() |
-| Attending weekly meetings with the group members.| 1h30m | Meeting | [Link]() |
+| Attending weekly meetings with the group members.| 1h30m | Meeting | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%233.1) |
 | Studying the course materials that is lecture slides.| 1h30m | Research | [Link]() |
-| Watching several videos about UML Use-Case diagrams on youtube.| 30m | Research | [Link]() |
-| Watching several videos about UML Sequence diagrams on youtube.| 30m | Research | [Link]() |
-| Watching several videos about UML Class diagrams on youtube.| 30m | Research | [Link]() |
-| Researching previous years' repositiries to get familiar with Software Design homework.| 3h | Research | [Link]() |
+| Watching several videos about UML Use-Case diagrams on youtube.| 30m | Research | [Link](https://www.youtube.com/watch?v=zid-MVo7M-E) |
+| Watching several videos about UML Sequence diagrams on youtube.| 30m | Research | [Link](https://www.youtube.com/watch?v=_Mzi1rYtI5U) |
+| Watching several videos about UML Class diagrams on youtube.| 30m | Research | [Link](https://www.youtube.com/watch?v=UI6lqHOVHic) |
+| Researching previous years' repositiries to get familiar with Software Design homework.| 3h | Research | [Link](https://github.com/bounswe/bounswe2019group4/wiki) |
   
 </details>
 
