@@ -45,3 +45,9 @@ My name is Can Bora and I am a third year Computer Engineering student in Boğaz
 * Editing RAM (30 minutes)
 * Weekly meeting (2.5 hours)
 * General help on Milestone 1 (2 hours)
+
+### Week 8 (April 20 - 26)
+* None.
+
+### Week 9 (April 27 - May 3)
+* None.
