@@ -75,3 +75,38 @@
 ####  Created Issues by me: 
 [issue about scenairo & mockup for following a user](https://github.com/bounswe/bounswe2022group9/issues/46) <br> </br>
 </details> 
+<details>
+<summary>Week 5 (March 29 2022 - April 5 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Attending group meeting|Meeting|~1.5 hours|
+  |2|Research on Sequence Diagram|Research|~1 hours|
+  |3|Creating Sequence Diagram for Search |Documentation|~2 hours| 
+####  Created Issues by me: 
+[issue about Sequence Diagram for Search](https://github.com/bounswe/bounswe2022group9/issues/85) <br> </br>
+</details> 
+<details>
+<summary>Week 6 (April 5 2022 - April 12 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Attending group meeting|Meeting|~3 hours|
+  |2|Research on Class Diagram|Research|~1 hours|
+  |3|Creating Class Diagram for notifications |Documentation|~2 hours| 
+####  Created Issues by me: 
+[issue about Class Diagram for notifications](https://github.com/bounswe/bounswe2022group9/issues/87) <br> </br>
+</details> 
+<details>
+<summary>Week 7 (April 12 2022 - April 19 2022)</summary>
+  
+  |#|Task Description|Type|Duration|
+  |-|----------------|----|----------|
+  |1|Attending group meeting|Meeting|~3 hours|
+  |2|Research on Use Case Diagram|Research|~1 hours|
+  |3|Creating Use Case Diagram for Search |Documentation|~2 hours| 
+  |4|Preparing Executive Summary part of Milestone 1|Documentation|~2 hours|
+####  Created Issues by me: 
+[issue about Use Case Diagram for search](https://github.com/bounswe/bounswe2022group9/issues/86) <br> </br>
+[issue about Executive Summary part](https://github.com/bounswe/bounswe2022group9/issues/95)
+</details> 
