@@ -122,3 +122,66 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Developed basic web applications with Django to learn it better, this is not a part of practice-app, this is to preparing (20 hours)
 
 </details>
+
+<details>
+     <summary>Week 9 (2 May 2022 - 9 May 2022)</summary>
+
+* Created new branch called "show_universities" (5 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/145)
+
+* Implemented "show universities" functionality of practice-app by using external API (5 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/146)
+
+* Handled the case if university external API doesn't return 200 code (30 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/147)
+
+</details>
+
+<details>
+     <summary>Week 10 (10 May 2022 - 16 May 2022)</summary>
+
+* Open new branch "add_see_universities" (10 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/154)
+
+* Add "Education" table to database by using create_db.py (1 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/156)
+
+* Add stored Procedure to Database to add Education Entries (20 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/157)
+
+* Implemented Form UI Page to add Education History (1 hour)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/158)
+
+</details>
+
+<details>
+     <summary>Week 11 (16 May 2022 - 20 May 2022)</summary>
+
+* Add Unit Test for UniversityForm and AddEducationForm (45 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/161)
+
+* Add Unit Test for URLs which is related to Education history and Showing Universities (45 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/162)
+
+* Add Unit Test for Views to tests_view.py (1 hour)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/163)
+
+* Created University API (3 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/203)
+
+* Created Education API (3 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/204)
+
+* Add Unit Tests to education_api and university_api (2 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/205)
+
+* Review Pull Request for "Berkant's API" (20 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/211)
+
+* Review pull request #159 (20 minutes)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/212)
+
+* Prepare Personal Deliverable for Practice-App and contibute to Group Deliverable (5 hours)
+[Issue link](https://github.com/bounswe/bounswe2022group9/issues/222)
+
+</details>
