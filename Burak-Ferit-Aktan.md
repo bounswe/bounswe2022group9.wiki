@@ -108,3 +108,17 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Created project plan (nearly 4 hours) [Issue link](https://github.com/bounswe/bounswe2022group9/issues/111)
 
 </details>
+
+<details>
+     <summary>Week 7 (16 April 2022 - 23 April 2022)</summary>
+
+* Watched Django Tutorials to learn and use it in Practice-App (3 hours)
+
+</details>
+
+<details>
+     <summary>Week 8 (23 April 2022 - 1 May 2022)</summary>
+
+* Developed basic web applications with Django to learn it better, this is not a part of practice-app, this is to preparing (20 hours)
+
+</details>
