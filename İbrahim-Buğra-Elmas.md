@@ -5,8 +5,7 @@
 
 ***
 ### :computer: Skills
-* Java (Spring Framework, Spring Boot, Hibernate)
-* C/C++
+* 
 
 
 ***
@@ -19,7 +18,7 @@
 ***
 
 ### :watch: Weekly Effort Tracking
-
+*
 
 
 
