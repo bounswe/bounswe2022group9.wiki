@@ -25,22 +25,6 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ***
 
-## Bid 
-
-<img src="https://i.ibb.co/nmcM2rS/Bid.png" width=400>
-
-> **Berkant Koç**
-
-***
-
-## Offer
-
-<img src="https://www.linkpicture.com/q/Offer.png" width=400>
-
-> **Berkant Koç**
-
-***
-
 ## Comment
 
 <img src="https://www.linkpicture.com/q/Class-Diagram-Page-1.png" width=400>
