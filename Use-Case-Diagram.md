@@ -31,14 +31,6 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ***
 
-## Bidding
-
-![User Case](https://i.ibb.co/CBYLBHQ/bid-user-Case.png)
-
-> **Sena Özpınar**
-
-***
-
 ## Exhibition
 
 <img src= "https://www.linkpicture.com/q/Use-Case-Diagram.png" >
