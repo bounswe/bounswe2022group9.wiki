@@ -14,8 +14,8 @@ I am a senior computer engineering student at Boğaziçi University and part-tim
 ***
 
 ### :phone: Contact
-* (Github)[https://github.com/cwtaras]
-* (Linkedin)[https://www.linkedin.com/in/ibrahim-bugra-elmas/]
+* [Github](https://github.com/cwtaras)
+* [Linkedin](https://www.linkedin.com/in/ibrahim-bugra-elmas/)
 
 
 
