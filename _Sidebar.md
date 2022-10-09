@@ -50,7 +50,6 @@
 
 :man_dancing: **Scenarios and Mockups**
 * [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22)
-* [Starting a bid on a work of art](https://github.com/bounswe/bounswe2022group9/wiki/Starting-a-bid-on-a-work-of-art)
 * [Following a user](https://github.com/bounswe/bounswe2022group9/wiki/Following-a-User)
 * [Commenting on artwork](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario)
 
