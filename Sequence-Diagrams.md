@@ -3,14 +3,6 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ***
 
-## Sign up with Google
-
-<img src='https://www.linkpicture.com/q/Sign-up-with-Google-2.png' width=1000>
-
-> **Burak Ferit Aktan**
-
-***
-
 ## Sign up with email
 
 <img src='https://www.linkpicture.com/q/signup-3_1.png' width=1000>
@@ -23,14 +15,6 @@ In this page, you can find sequence diagrams for our project. For each case, the
 ## Login With Email
 
 <img src='https://www.linkpicture.com/q/login-with-email-1.png' width=1000>
-
-> **Ömer Faruk Şişman**
-
-***
-
-## Login With Google
-
-<img src='https://www.linkpicture.com/q/login-with-google-1.png' width=1000>
 
 > **Ömer Faruk Şişman**
 
@@ -139,14 +123,6 @@ In this page, you can find sequence diagrams for our project. For each case, the
 ![Sequence Diagram](https://www.linkpicture.com/q/sequenceDiagramSearch1.png)
 
 > **Kutay Saran**
-
-***
-
-## Bid
-
-![Sequence Diagram](https://i.ibb.co/Ss0D4CN/sequence-bidding.png)
-
-> **Sena Özpınar**
 
 ***
 
