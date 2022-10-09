@@ -25,14 +25,11 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 
 | Task | Duration | Type | Link (optional) |
 |:----:|:--------:|:----:|:-----:|
-| Attending to the team meeting. | 1h | Meeting | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231) |
-| Researching favorite github repository. | 1h | Research | [Link](https://github.com/bounswe/bounswe2022group9/issues/12) |
-| Watching youtube videos to get familiar with git. | 2h 30m | Research | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories) |
-| Researching repositories of previous years and groups. | 1h | Research | - |
-| Looking for and creating a template for home page. | 1h | Research & Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
-| Looking for and creating a template for meeting notes page. | 1h | Research & Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231) |
-| Creating personal wiki page. | 30m | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki/%C3%96mer-Faruk-%C5%9Ei%C5%9Fman) |
-| Creating and editing custom sidebar. | 1h | Documentation | [Link](https://github.com/bounswe/bounswe2022group9/wiki) |
+|  | | | [Link]() |
+|  | | | [Link]() |
+|  | | | [Link]() |
+|  | | | [Link]() |
+|  | | | [Link]() |
   
 </details>
 
