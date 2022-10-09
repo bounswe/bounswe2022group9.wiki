@@ -64,9 +64,9 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ***
 
-## Follow,Block
+## Follow
 
-![image](https://user-images.githubusercontent.com/67781422/163606877-c1649b62-64a3-43f8-8507-15bab4bef2f8.png)
+![image](https://www.linkpicture.com/q/login-use-case-1.png)
 
 
 > **Berke Çalışkan**
