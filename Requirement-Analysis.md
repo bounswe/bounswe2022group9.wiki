@@ -1,8 +1,8 @@
 **Software Requirements Specification (SRS) for**
 
 * Art Community Platform Project
-* Version: 0.0.2
-* Date: 15.04.2022
+* Version: 0.1.0
+* Date: 09.10.2022
 
 **Prepared by**
 
@@ -10,11 +10,11 @@
 
 **Reviewed by**
 
-* Furkan Özdemir
+* All members of Group 9
 
 **Prepared for**
  
-* CMPE352 Spring'22
+* CMPE451 Fall'22
 
 ***
 
@@ -48,6 +48,7 @@
 
 | Name | Date | Reason for Change | Version |
 |:----:|:----:|:-----------------:|:-------:|
+| Revision of Requirements | 09.10.2022 | Revised Version For Initial Product | 0.1.0 |
 | Software Requirements Specification | 15.04.2022 | Checking conflicts and completeness | 0.0.2 |
 | Requirements Analysis | 15.03.2022 | First version | 0.0.1 |
 
@@ -87,10 +88,9 @@ In this online art gallery project, users will be able to share, comment, like a
 
 #### 3.1.1. Registration
 * 3.1.1.1. Guest users shall be able to sign up to the platform with their name, their email account, a username and password.
-* 3.1.1.2. Guest users shall be able to sign up with their google accounts. or link their account to their google accounts later.
-* 3.1.1.3. Users shall be able to link their platform accounts to their google accounts.
-* 3.1.1.4. Users should be able to delete their platform accounts.
-* 3.1.1.5. Guest users should have access only to registration and login pages. 
+* 3.1.1.2. Users should be able to delete their platform accounts.
+* 3.1.1.3. Guest users should have access only to registration and login pages.
+* 3.1.1.4. User password should be at least 8 characters long should contain at least one uppercase, one lowercase and one symbol.
 
 #### 3.1.2. Login
 * 3.1.2.1. Users shall be able to log in with their username and their password.
@@ -102,9 +102,10 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.1.3.1. Users shall be able to share art items.
 * 3.1.3.2. Users shall be able to comment on art items.
 * 3.1.3.3. Users shall be able to like art items.
-* 3.1.3.4. Users should be able to download art items.
+* 3.1.3.4. Users shall be able to save an art item to favorites.
 * 3.1.3.5. Users shall be able to request and receive a copyright for their art items.
 * 3.1.3.6. Users should be able to have a repository for their favorite art items.
+* 3.1.3.7. Users shall be able to add tags to their shared art items.
 
 #### 3.1.4. Profile
 * 3.1.4.1. Users shall be able to have profiles.
@@ -113,15 +114,13 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.1.4.4. Users shall be able to change profile picture, description and personal information from their profiles.
 * 3.1.4.5. Users shall have levels on their profile based on number of comments and number of shared art items.  
 * 3.1.4.6. Users shall have popularity on their profile based on number of followers, number of copyrighted items and number of exhibitions.
-* 3.1.4.7. Users shall be able to get verified account. 
+* 3.1.4.7. Users shall be able to get verified account after a specific level. 
 * 3.1.4.8. Users should be able to see whether their account is verified or not, on their profiles. 
 
 #### 3.1.5. User Follow
 * 3.1.5.1. Users shall be able to follow other users.
 * 3.1.5.2. Users shall be able to unfollow other users.
-* 3.1.5.3. Users should be able to block other users.
-* 3.1.5.2. Users shall be able to see the art items of followed users.
-* 3.1.5.3. Users shall be able to see the comments of followed users.
+* 3.1.5.3. Users shall be able to see the art items of followed users.
 * 3.1.5.4. Users shall be able to see the liked art items of followed users.
 
 #### 3.1.6. Exhibitions
@@ -131,27 +130,20 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.1.6.4. Users shall be able to add art items to online exhibitions.
 * 3.1.6.5. Users shall be able to end exhibitions.
 
-#### 3.1.7 Bid
-* 3.1.7.1. Users shall be able to start auction on their art items with a starting price.
-* 3.1.7.2. Users shall be able to end auction.
-* 3.1.7.3. Users shall be able to offer a bid on an art item.
-* 3.1.7.4. Users should be able to withdraw their offers.
+#### 3.1.7 Comments
+* 3.1.7.1 Users shall be able to reply to any post with a comment.
+* 3.1.7.2 Users should be able to like comments.
 
 #### 3.1.8. Search
 * 3.1.8.1. Users shall be able to perform semantic search on the website.
-* 3.1.8.2. Users shall be able to pick a category for their search(art item, art exhibit, account or all) and get the results starting from the most relevant.
+* 3.1.8.2. Users shall be able to pick a category for their search(art item, art exhibit, tag, account) and get the results starting from the most relevant.
 * 3.1.8.3. Users should be able to annotate text or images to clarify any point.
-
-#### 3.1.9 Comments
-* 3.1.9.1 Users shall be able to reply to any comment with a comment.
-* 3.1.9.2 Users should be able to like comments.
 
 ### 3.2. System Requirements
 
 #### 3.2.1 Verification
 * 3.2.1.1. Verification system shall verify users' accounts based on their contribution on the platform.
 * 3.2.1.2. The platform shall protect the art items by issuing copyrights on users' demand.
-* 3.2.1.3. When an user wants to start auction, verification system shall verify art items as copyrighted artworks.
 
 #### 3.2.2. Search Engine
 * 3.2.2.1. The platform shall include a search engine to find other users, art items or discussion forums.
@@ -177,14 +169,9 @@ In this online art gallery project, users will be able to share, comment, like a
 * 3.2.4.7. Users should be notified when one of their comments is liked.
 * 3.2.4.8. When a physical exhibition is organized, all users have an appropriate geotag history should be notified.
 
-#### 3.2.5. Payment
-* 3.2.5.1. Payment system shall ask all credit card information before any trade if no credit card information is given or no card has already been saved. The information shall contain proper card number with 16 characters, expiration date and CVV.
-* 3.2.5.2. Payment system shall support transactions from customers’ banking account to the sellers’ account.
-
-#### 3.2.6. Database
-* 3.2.6.1. The platform shall include an user DB to keep users' profile informations.
-* 3.2.6.2. The platform shall include an art item DB to keep users' shared art items.
-* 3.2.6.3. The platform shall keep users' payment information. 
+#### 3.2.5. Database
+* 3.2.5.1. The platform shall include a user DB to keep users' profile informations.
+* 3.2.5.2. The platform shall include an art item DB to keep users' shared art items.
 
 ## 4. Non-Functional Requirements
 
@@ -240,14 +227,11 @@ In this online art gallery project, users will be able to share, comment, like a
 <br>**3. Guest users:** People who haven't signed up to platform yet. 
 <br>**4. Profile:** Information about a person's life, work, interests, etc. on a social networking website.
 <br>**5. Follow:** If you follow a particular person on this platform you choose to see everything that person shares on the platform.
-<br>**6. Block:** If you block a particular person on this platform you choose not to see anything that person shares on the platform.
-<br>**7. Exhibition:** An event at which art items are shown to the public.
-<br>**8. Bid:** An offer of money.
-<br>**9. Auction:** A public sale of art items, where users make higher and higher bids for each thing, until the art item is sold to the user who will pay most.
-<br>**10. Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a user is using for search.
-<br>**11. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
-<br>**12. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
-<br>**13. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
-<br>**14. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
-<br>**15. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
+<br>**6. Exhibition:** An event at which art items are shown to the public.
+<br>**7. Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a user is using for search.
+<br>**8. AES-256:** A widely used encryption algorithm which is very fast, reliable and secure compared to the most of other encryption algorithms.
+<br>**9. Brute force algorithm:** An algorithm to check all possible password possibilities, which is mostly used by hackers. The order of the trials of possible passwords vary a little between implementations. In order to check how long does a typical brute force algorithm to find your password, you can check out the tool in [security.org](https://www.security.org/how-secure-is-my-password/), see that "password" is not actually a good password.
+<br>**10. Downtime/Uptime:** Percentage of the time period that the server or the system is not working or working properly, respectively. 10% downtime or 90% uptime means that the service is not working 16.8 hours in a week (168 hours).
+<br>**11. DoS:** Abbreviation for Denial of Service. If the number of requests are higher than normal such that the system cannot work properly, some of the requests get denial of service error, which increases the downtime. One of the most common reasons of DoS error are DoS attacks by hackers via bots.
+<br>**12. Encryption:** A change from a readable data to a masked data. This masked data must be decrypted to get the original readable data.
  
