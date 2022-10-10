@@ -20,8 +20,6 @@
 :telephone_receiver: **Communication Plan**
 * [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
 
-:calendar: **CmpE451 Meetings**
-
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
 
@@ -63,3 +61,5 @@
 * [Meeting Notes #5.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%235.1)
 * [Meeting Notes #6.1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%236.1)
 * [Meeting Notes #6.2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%236.2)
+
+:calendar: **CmpE451 Meetings**
