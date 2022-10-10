@@ -25,11 +25,16 @@ Hello there, I am Omer. This is my personal wiki page for CmpE352/CmpE451 course
 
 | Task | Duration | Type | Link (optional) |
 |:----:|:--------:|:----:|:-----:|
-|  | | | [Link]() |
-|  | | | [Link]() |
-|  | | | [Link]() |
-|  | | | [Link]() |
-|  | | | [Link]() |
+| Attending to the team meeting. | 2h | Meeting | [Meeting Notes]() |
+| Revision of requirements analysis from CmpE352. | 1h | Revision | [Issue]() |
+| Revision of class, use-case and sequence diagrams from CmpE352. | 40m | Revision | [Issue](https://github.com/bounswe/bounswe2022group9/issues/236) |
+| Revision of scenerios and mock-ups from CmpE352. | 20m | Revision | [Issue]() |
+| Updating wiki home page from CmpE352. | 20m | Documentation | [Issue](https://github.com/bounswe/bounswe2022group9/issues/237) |
+| Updating personal wiki page from CmpE352. | 20m | Documentation | [Issue](https://github.com/bounswe/bounswe2022group9/issues/240) |
+| Updating weekly efforts page from CmpE352. | 20m | Documentation | [Issue](https://github.com/bounswe/bounswe2022group9/issues/241) |
+| Updating wiki sidebar from CmpE352. | 20m | Documentation | [Issue](https://github.com/bounswe/bounswe2022group9/issues/242) |
+| Updating "follow and block" use-case from CmpE352. | 25m | Design | [Issue](https://github.com/bounswe/bounswe2022group9/issues/243) |
+| Updating "login" use-case from CmpE352. | 20m | Design | [Issue](https://github.com/bounswe/bounswe2022group9/issues/243) |
   
 </details>
 
