@@ -8,5 +8,5 @@
 * [Hüseyin Türker Erdem](https://github.com/bounswe/bounswe2022group9/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem#weekly-efforts)
 * [İbrahim Buğra Elmas](https://github.com/bounswe/bounswe2022group9/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
 * [Yağmur Göktaş]()
-* [Ufuk Karagöz]()
-* [Oğuzhan Boyacı]()
+* [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Ufuk-Karagoz)
+* [Oğuzhan Boyacı](https://github.com/bounswe/bounswe2022group9/wiki/O%C4%9Fuzhan-%C3%96zboyac%C4%B1)
