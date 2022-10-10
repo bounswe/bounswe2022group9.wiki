@@ -16,7 +16,7 @@ CmpE451 is the most collaborative course in computer engineering department of B
 * [İbrahim Buğra Elmas](https://github.com/bounswe/bounswe2022group9/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
 * [Yağmur Göktaş]()
 * [Ufuk Karagöz]()
-* [Oğuzhan Boyacı]()
+* [Oğuzhan Özboyacı]()
 
 ## CmpE451 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231)
