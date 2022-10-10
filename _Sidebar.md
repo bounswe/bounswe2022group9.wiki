@@ -15,7 +15,7 @@
 * [İbrahim Buğra Elmas](https://github.com/bounswe/bounswe2022group9/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
 * [Yağmur Göktaş]()
 * [Ufuk Karagöz]()
-* [Oğuzhan Boyacı]()
+* [Oğuzhan Özboyacı]()
 
 :telephone_receiver: **Communication Plan**
 * [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
