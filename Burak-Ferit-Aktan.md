@@ -21,7 +21,8 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 ## 🖊️ My Weekly Personal Efforts
 
 Click the triangles before names of weeks to see my weekly efforts.
-
+<details>
+  <summary>CmpE352</summary>
 <details>
   <summary>Week 1 (01 March 2022 - 07 March 2022)</summary>
 
@@ -184,4 +185,5 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Prepare Personal Deliverable for Practice-App and contibute to Group Deliverable (5 hours)
 [Issue link](https://github.com/bounswe/bounswe2022group9/issues/222)
 
+</details>
 </details>
