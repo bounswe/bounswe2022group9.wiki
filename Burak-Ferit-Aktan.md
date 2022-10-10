@@ -16,6 +16,7 @@ I am pursuing my Bachelor's Degree at Boğaziçi University Computer Engineering
 
 ## ☎️ Contact Information
 * [Linkedin](https://tr.linkedin.com/in/burak-ferit-aktan)
+* [GitHub](http://www.github.com/burakaktan)
 * Email address: aktan.burakfa@gmail.com
 
 ## 🖊️ My Weekly Personal Efforts
