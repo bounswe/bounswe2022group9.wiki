@@ -43,7 +43,7 @@ Hi! I am Türker, born in 23 June 1999 in Ordu. I am a senior CMPE student in Bo
 
 ***
 
-### Weekly Efforts
+### Weekly Efforts - CMPE352
 
 <details><summary>Week 1 : 01-07 March 2022</summary><br>
 
@@ -66,6 +66,34 @@ Hi! I am Türker, born in 23 June 1999 in Ordu. I am a senior CMPE student in Bo
 | Add favorite GitHub repo on the favorite repositories wiki page | 20m | Documentation | [Favorite Repositories](https://github.com/bounswe/bounswe2022group9/wiki/Favorite-Repositories) |
 | Update the communication plan | 5m | Documentation | [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan) |
 | Detect the non-functional requirements | 1h 30m | Documentation, Research | [Non-functional requirements](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis#2-non-functional-requirements) |
+
+</details>
+
+### Weekly Efforts - CMPE451
+
+<details><summary>Week 1 : 28 September - 2 October 2022</summary><br>
+
+| Task Description | Duration | Type of Work | Link |
+| ---  | --- | --- | --- |
+
+
+</details>
+
+
+<details><summary>Week 2 : 3 October - 9 October 2022</summary><br>
+
+| Task Description | Duration | Type of Work | Link |
+| ---  | --- | --- | --- |
+
+
+</details>
+
+
+<details><summary>Week 2 : 10 October - 16 October 2022</summary><br>
+
+| Task Description | Duration | Type of Work | Link |
+| ---  | --- | --- | --- |
+
 
 </details>
 
