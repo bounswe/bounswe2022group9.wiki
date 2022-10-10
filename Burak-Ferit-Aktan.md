@@ -187,3 +187,10 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 </details>
 </details>
+
+<details>
+  <summary>CmpE 451</summary>
+  <details>
+  <summary>Week 1 (04 October 2022 - 11 October 2022)</summary>
+ </details>
+</details>
