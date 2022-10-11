@@ -56,14 +56,6 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ***
 
-## Notification
-
----Image will be added
-
-> **Hüseyin Türker Erdem**
-
-***
-
 ## Follow
 
 ![image](https://www.linkpicture.com/q/login-use-case-1.png)
