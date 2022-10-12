@@ -35,7 +35,7 @@ I am a senior computer engineering student at Boğaziçi University and part-tim
 
 ####  Created Issues by me: 
 -[issue for personal wiki page](https://github.com/bounswe/bounswe2022group9/issues/247) <br> </br>
-[-issue for revising requirements of the project](https://github.com/bounswe/bounswe2022group9/issues/248)
+-[issue for revising requirements of the project](https://github.com/bounswe/bounswe2022group9/issues/248)
 
 
 
