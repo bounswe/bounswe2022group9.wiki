@@ -43,6 +43,9 @@
 * [Following a user](https://github.com/bounswe/bounswe2022group9/wiki/Following-a-User)
 * [Commenting on artwork](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario)
 
+:date: **Project Plan**
+* [Project Plan](https://github.com/bounswe/bounswe2022group9/wiki/project-plan)
+
 :ballot_box_with_check: **Software Design**
 * [Class Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Class-Diagram)
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Use-Case-Diagram)
