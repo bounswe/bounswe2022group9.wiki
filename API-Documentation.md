@@ -45,4 +45,19 @@ These fields should be added into **request BODY** in **JSON** format
 * Else (success case)
     * **Status Code:** 201 Created 
 #### Example Request
+##### With POSTMAN
 ![download](https://www.linkpicture.com/q/request-response.png)
+##### With CURL
+> curl --location --request POST 'http://ec2-44-202-130-117.compute-1.amazonaws.com/user/signup' \
+> 
+> --header 'Content-Type: text/plain' \
+> 
+> --data-raw '{
+> 
+>     "username" : "burakferit",
+> 
+>     "password": "12345678aA",
+> 
+>     "email": "aktan.burak@hotmail.com"
+> 
+> }'
