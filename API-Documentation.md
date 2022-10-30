@@ -11,7 +11,7 @@ http://ec2-44-202-130-117.compute-1.amazonaws.com/user/signup
 #### Required Fields: 
 * username (at least 5 characters)
 * password (at least 8 characters,contains at least one upper case, one lower case letter, one digit)
-* email address (should contain '@' sign and finish with ".com")
+* email (should contain '@' sign and finish with ".com")
 These fields should be added into **request BODY** in **JSON** format
 
 #### Response Status Codes and Messages
@@ -27,5 +27,18 @@ These fields should be added into **request BODY** in **JSON** format
 * When a user having the same email address is already present
     * **Status Code:** 400 Bad Request 
     * **Message:** user with this email already exists
-
+* When username is shorter than 5 characters
+    * **Status Code:** 400 Bad Request 
+    * **Message:** username can't be shorter than 5 characters
+* When password is shorter than 8 characters
+    * **Status Code:** 400 Bad Request 
+    * **Message:** password can't be shorter than 8 characters
+* When password doesn't contain at least one upper case, one lower case letter and one digit
+    * **Status Code:** 400 Bad Request 
+    * **Message:** says what is missing in password
+* When email format is invalid (i.e., doesn't and with .com or doesn't contain @ sign)
+    * **Status Code:** 400 Bad Request 
+    * **Message:** email is invalid
+* Else (success case)
+    * **Status Code:** 201 Created 
 #### Example Request-Responses
