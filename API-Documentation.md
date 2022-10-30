@@ -5,6 +5,8 @@
 #### Request Type: 
 **POST** request
 
+#### Response Status Code:
+201 Created (when success) or 400 Bad Request ( [see this part](https://github.com/bounswe/bounswe2022group9/wiki/API-Documentation#response-status-codes-and-messages) of the page )
 #### Deployed address:
 http://ec2-44-202-130-117.compute-1.amazonaws.com/user/signup
 
