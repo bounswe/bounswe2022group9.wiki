@@ -45,3 +45,4 @@ These fields should be added into **request BODY** in **JSON** format
 * Else (success case)
     * **Status Code:** 201 Created 
 #### Example Request
+![download](https://www.linkpicture.com/q/request-response.png)
