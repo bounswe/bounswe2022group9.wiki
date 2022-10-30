@@ -44,4 +44,4 @@ These fields should be added into **request BODY** in **JSON** format
     * **Message:** email is invalid
 * Else (success case)
     * **Status Code:** 201 Created 
-#### Example Request-Responses
+#### Example Request
