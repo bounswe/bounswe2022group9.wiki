@@ -12,6 +12,7 @@ http://ec2-44-202-130-117.compute-1.amazonaws.com/user/signup
 * username (at least 5 characters)
 * password (at least 8 characters,contains at least one upper case, one lower case letter, one digit)
 * email (should contain '@' sign and finish with ".com")
+
 These fields should be added into **request BODY** in **JSON** format
 
 #### Response Status Codes and Messages
