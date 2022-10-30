@@ -26,6 +26,10 @@
 :desktop_computer: **CmpE451 Frontend Meetings**
 * [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Frontend-Meeting-Notes-1)
 
+:calendar: **CmpE451 Backend Meetings**
+* [Backend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%231)
+
+
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
 
