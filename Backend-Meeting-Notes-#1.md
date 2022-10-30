@@ -18,10 +18,9 @@
 * **2.3** Responsibility assignment
 
 ## 3. Discussions
-*  **3.1** The weekly meetings for the backend group will be held on Tuesday (while waiting assistant in PS)
+*  **3.1** The weekly meetings for the backend group will be held on Tuesday (while waiting for assistant in PS)
 *  **3.2** Python language, Django framework, and PostgreSQL will be used (determined by election)
-*  **3.3** An empty backend app with an empty database should be dockerized and deployed at first week. In CmpE352 (previous course), dockerize and deploy were left to last days and some unexpected errors occurred. In CmpE451, backend team should do their bests to prevent such possibility, backend team should dockerize and deploy an API at the beginning.
-* **3.4** Sign up functionality should be coded.
+*  **3.3** An empty backend app with an empty database should be dockerized and deployed at the first week. In CmpE352 (previous course), dockerize and deploy were left to last days and some unexpected errors occurred. In CmpE451, the backend team should do their bests to prevent such a possibility, backend team should dockerize and deploy an API at the beginning.
 
 ## 4. Actions
 
