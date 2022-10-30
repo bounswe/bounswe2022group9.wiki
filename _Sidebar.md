@@ -59,6 +59,9 @@
 * [Git Research](https://github.com/bounswe/bounswe2022group9/wiki/Git-Research)
 * [Art Community Platforms](https://github.com/bounswe/bounswe2022group9/wiki/Art-Community-Platforms)
 
+:pencil: **API Documentation** 
+* [API Documentation](https://github.com/bounswe/bounswe2022group9/wiki/API-Documentation)
+
 :calendar: **CmpE352 Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%231)
 * [Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-%232)
