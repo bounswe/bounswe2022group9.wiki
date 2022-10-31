@@ -6,6 +6,7 @@ John Farmer
 
 ## Persona
 
+* 37 year old. Maths teacher.
 * Likes painting arts and loves sharing them.
 
 ## Object
