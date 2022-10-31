@@ -61,3 +61,52 @@ These fields should be added into **request BODY** in **JSON** format
 >     "email": "aktan.burak@hotmail.com"
 > 
 > }'
+
+***
+
+## Login
+
+#### Request Type: 
+POST request
+
+#### Response Status Code:
+200 OK with access token (when success) or 400 Bad Request
+#### Deployed address:
+http://ec2-44-202-130-117.compute-1.amazonaws.com/user/login
+
+#### Required Fields: 
+* username
+* password
+
+These fields should be added into request BODY in JSON format
+
+#### Response Status Codes and Messages
+
+* When at least one of the required fields (username or password) is missing
+    * Status Code: 400 Bad Request 
+    * Message: username or password is missing
+
+* When the username does not exist
+    * Status Code: 400 Bad Request 
+    * Message: no user found with this username
+
+* When password is wrong
+    * Status Code: 400 Bad Request 
+    * Message: wrong password
+
+* Else (success case)
+    * Status Code: 200 OK
+    * Response: access token in JSON format
+
+
+#### Example Request
+##### With POSTMAN
+![download](https://www.linkpicture.com/q/Screen-Shot-2022-10-31-at-19.47.00.png)
+##### With CURL
+curl --location --request POST 'http://ec2-44-202-130-117.compute-1.amazonaws.com/user/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "username" : "omersismann",
+    "password": "Password123!"
+}'
+Image
