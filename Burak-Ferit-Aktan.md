@@ -225,5 +225,7 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Open a wiki page for API Documentation, add it to wiki side bar (5 minutes)
 
 * Document signup endpoint on API Documentation Wiki page (1 hour)
+
+* Creating frontend scenario for signup (40 minutes)
  </details>
 </details>
