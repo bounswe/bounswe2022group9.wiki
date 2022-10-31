@@ -192,6 +192,24 @@ Click the triangles before names of weeks to see my weekly efforts.
 <details>
   <summary>CmpE 451</summary>
   <details>
-  <summary>Week 1 (04 October 2022 - 11 October 2022)</summary>
+  <summary>Week 1 (04 October 2022 - 10 October 2022)</summary>
+* Attend first group meeting (90 minutes)
+* Revise use case diagrams (75 minutes)
+ </details>
+<details>
+  <summary>Week 2 (11 October 2022 - 17 October 2022)</summary>
+* Research backend technologies to decide which technologies will be used for backend
+* Develop a simple signup endpoint working on my local (2 hours)
+ </details>
+<details>
+  <summary>Week 3 (18 October 2022 - 25 October 2022)</summary>
+* Develop sign up endpoint (6 hours)
+ </details>
+<details>
+  <summary>Week 4 (25 October 2022 - 31 October 2022)</summary>
+* Change sign up code according to PR review (2 hours)
+* Write tests for signup endpoint (2 hours)
+* Open a wiki page for API Documentation, add it to wiki side bar (5 minutes)
+* Document signup endpoint on API Documentation Wiki page (1 hour)
  </details>
 </details>
