@@ -17,7 +17,7 @@ As I mentioned above, I mainly developed backend features and contributed to dep
 #### Management related significant issues
 * [Updating "Login" and "Follow" Use-Case Diagrams](https://github.com/bounswe/bounswe2022group9/issues/243)
 * [[Backend] Creating AWS free-tier account and ECR for docker images.](https://github.com/bounswe/bounswe2022group9/issues/268)
-* [dadadadasdada]()
+* [[Milestone] Creating Pre-Release version of project](https://github.com/bounswe/bounswe2022group9/issues/288)
 
 ### Pull Requests
 * [[Backend] Login](https://github.com/bounswe/bounswe2022group9/pull/280)
