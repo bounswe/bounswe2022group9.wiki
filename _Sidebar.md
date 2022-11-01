@@ -22,7 +22,7 @@
 
 :books: **Individual Reports**
 * [Burak Ferit Aktan](https://github.com/bounswe/bounswe2022group9/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/individual_contributions_reports/Burak_Ferit_Aktan.md)
-* [Yağmur Göktaş](https://github.com/bounswe/bounswe2022group9/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/individual_contributions_reports/Yagmur_Goktas.md)
+* [Yağmur Göktaş](https://github.com/bounswe/bounswe2022group9/wiki/Yagmur_individual_report)
 * [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
 * [Berkkant Koç](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-of-Berkkant-Ko%C3%A7)
 
