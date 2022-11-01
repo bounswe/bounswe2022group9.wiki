@@ -23,6 +23,7 @@
 :books: **Individual Reports**
 
 * [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
+* [Berkkant Koç](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-of-Berkkant-Ko%C3%A7)
 
 :calendar: **CmpE451 Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-1)
