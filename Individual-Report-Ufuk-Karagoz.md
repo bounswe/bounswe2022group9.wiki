@@ -4,6 +4,7 @@
 
 ## Responsibilities
 * I am one of the members of the frontend group. I primarily code about the connection and architecture part of the front-end project. Because of last-minute changes, I also implement the Login and Sign up pages. 
+* The link for the deployed fronted app: http://react-app-group-9.s3-website.eu-central-1.amazonaws.com
 
 ## Main Contribution
 ### Code-related significant issues
