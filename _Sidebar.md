@@ -44,6 +44,8 @@
 
 * [Milestone 1](https://github.com/bounswe/bounswe2022group9/wiki/Milestone-1)
 
+:books: **Individual Reports**
+* [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
 
 :man_dancing: **Scenarios and Mockups**
 * [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22)
