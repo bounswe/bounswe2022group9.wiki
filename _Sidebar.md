@@ -20,6 +20,10 @@
 :telephone_receiver: **Communication Plan**
 * [Communication Plan](https://github.com/bounswe/bounswe2022group9/wiki/Communication-Plan)
 
+:books: **Individual Reports**
+
+* [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
+
 :calendar: **CmpE451 Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-1)
 
@@ -28,7 +32,6 @@
 
 :calendar: **CmpE451 Backend Meetings**
 * [Backend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%231)
-
 
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
@@ -43,9 +46,6 @@
 :film_strip: **Deliverables**
 
 * [Milestone 1](https://github.com/bounswe/bounswe2022group9/wiki/Milestone-1)
-
-:books: **Individual Reports**
-* [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
 
 :man_dancing: **Scenarios and Mockups**
 * [Sharing an art](https://github.com/bounswe/bounswe2022group9/wiki/%22Sharing-an-art%22)
