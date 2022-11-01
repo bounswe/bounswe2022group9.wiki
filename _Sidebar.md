@@ -55,7 +55,7 @@
 * [Commenting on artwork](https://github.com/bounswe/bounswe2022group9/wiki/%22Commenting-on-content%22-scenario)
 
 :date: **Project Plan**
-* [Project Plan](https://github.com/bounswe/bounswe2022group9/wiki/project-plan)
+* [Project Plan](https://github.com/bounswe/bounswe2022group9/tree/master/resources)
 
 :ballot_box_with_check: **Software Design**
 * [Class Diagram](https://github.com/bounswe/bounswe2022group9/wiki/Class-Diagram)
