@@ -1,9 +1,10 @@
 ## Member
-* Name: Ufuk Karagöz
-* Group: Group 9
+* Name: [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Ufuk-Karagoz)
+* Group: [Group 9](https://github.com/bounswe/bounswe2022group9)
+* Subgroup: Frontend
 
 ## Responsibilities
-* I am one of the members of the frontend group. I primarily code about the connection and architecture part of the front-end project. Because of last-minute changes, I also implement the Login and Sign up pages. 
+* Firstly, I created my personal pages as a new group member. Then, I updated the Readme file and project plan. The updated project plan file and Screen Shots were added to the wiki page. After that, I was assigned to the frontend subgroup and the coding part was implemented. I primarily code about the connection and architecture part of the front-end project. We chose to React for the frontend implementation. I used the Axios library for the backend API requests. The project manages the user states and tokens with Redux implementation. The last but not least, URL routing architecture was implemented. There are two different types of URLs such as public and authorized. Users cannot access authorized URLs without the login step and the information checked by using Redux's states. Because of last-minute changes, I also implement the Login and Sign up pages. 
 * The link for the deployed fronted app: http://react-app-group-9.s3-website.eu-central-1.amazonaws.com
 
 ## Main Contribution
@@ -19,4 +20,4 @@
 * https://github.com/bounswe/bounswe2022group9/pull/292
 
 ## Additional Information
-For page implementations, they will be changes. Also still some bugs on the frontend part and also those parts will be fixed.
+For page UI implementations, they will be upgraded. Also still some bugs on the frontend part and also those parts will be fixed.
