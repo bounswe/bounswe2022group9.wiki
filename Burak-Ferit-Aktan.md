@@ -194,9 +194,12 @@ Click the triangles before names of weeks to see my weekly efforts.
   <details>
   <summary>Week 1 (04 October 2022 - 10 October 2022)</summary>
 
-* Attend first group meeting (90 minutes)
+* Attend first group meeting (90 minutes) 
 
-* Revise use case diagrams (75 minutes)
+* Revise use case diagrams (75 minutes) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/236)
+
+* Open a Discord server for our team and open voice and text channels for each sub-group (i.e., backend, frontend, mobile) (10 minutes)[link to issue here](https://github.com/bounswe/bounswe2022group9/issues/233)
+ 
  </details>
 <details>
   <summary>Week 2 (11 October 2022 - 17 October 2022)</summary>
@@ -210,7 +213,9 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Download backend code docker image and learn how to run/change it (30 minutes)
 
-* Develop sign up endpoint, handle edge-cases like short password (6 hours)
+* Develop sign up endpoint, handle edge-cases like short password (6 hours) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/251)
+
+* Document backend weekly meeting (1 hour) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/282)
 
  </details>
 <details>
@@ -220,12 +225,12 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Change sign up code according to PR review (2 hours)
 
-* Write tests for signup endpoint (2 hours)
+* Write tests for signup endpoint (2 hours) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/277)
 
 * Open a wiki page for API Documentation, add it to wiki side bar (5 minutes)
 
-* Document signup endpoint on API Documentation Wiki page (1 hour)
+* Document signup endpoint on API Documentation Wiki page (1 hour) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/279)
 
-* Creating frontend scenario for signup (40 minutes)
+* Creating frontend scenario for signup (40 minutes) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/290)
  </details>
 </details>
