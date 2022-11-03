@@ -25,6 +25,7 @@
 * [Yağmur Göktaş](https://github.com/bounswe/bounswe2022group9/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/individual_contributions_reports/Yagmur_Goktas.md)
 * [Ufuk Karagöz](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Ufuk-Karagoz)
 * [Berkkant Koç](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-of-Berkkant-Ko%C3%A7)
+* [Huseyin Turker Erdem](https://github.com/bounswe/bounswe2022group9/wiki/Individual-Report-Huseyin-Turker-Erdem)
 
 :calendar: **CmpE451 Meetings**
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-1)
