@@ -14,6 +14,7 @@
 ### Management-related significant issues 
 * https://github.com/bounswe/bounswe2022group9/issues/239
 * https://github.com/bounswe/bounswe2022group9/issues/249
+* https://github.com/bounswe/bounswe2022group9/wiki/Frontend-Meeting-Notes-1
 
 ## Pull Requests
 * https://github.com/bounswe/bounswe2022group9/pull/258
