@@ -11,7 +11,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## User
 
-<img src="https://www.linkpicture.com/q/User_3.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202549697-0df843d7-0b30-4860-9fdc-55dfadddcbb2.png)
 
 > **Hüseyin Türker Erdem**
 
@@ -19,7 +19,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## ArtItem
 
-<img src="https://www.linkpicture.com/q/ArtItem.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202549882-0f40b215-fca1-4adb-8bd2-0caa361406b3.png)
 
 > **Burak Ferit Aktan**
 
@@ -27,7 +27,8 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## Comment
 
-<img src="https://www.linkpicture.com/q/Class-Diagram-Page-1.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202549974-c72efec5-0151-409b-aca3-5694c8f425ff.png)
+
 
 > **Ömer Faruk Şişman**
 
@@ -35,7 +36,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## Like
 
-<img src="https://www.linkpicture.com/q/Class-Diagram-Page-1-1.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202550113-f8c4230a-ee70-4981-b031-83d83167a1a9.png)
 
 > **Ömer Faruk Şişman**
 
@@ -43,7 +44,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## Notification
 
-<img src="https://www.linkpicture.com/q/notifications2.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202550210-798328f5-6f27-4a21-a3b1-ebcdca7063e8.png)
 
 > **Kutay Saran**
 
@@ -51,7 +52,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## UserDatabase
 
-<img src="https://www.linkpicture.com/q/UserDatabase.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202550334-a94d2176-ef70-4ef2-8ad4-85a78a01403b.png)
 
 > **Hüseyin Türker Erdem**
 
@@ -59,7 +60,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## ArtItemDatabase
 
-<img src="https://www.linkpicture.com/q/ArtItemDatabase_1.png" width=400>
+![image](https://user-images.githubusercontent.com/74301443/202550419-56bb9b26-1916-4a61-b683-b9d2147ac13e.png)
 
 > **Burak Ferit Aktan**
 
@@ -90,7 +91,7 @@ You can also view this class diagram from [LucidChart](https://lucid.app/lucidch
 
 ## Exhibition
 
-<img src="https://www.linkpicture.com/q/Blank-diagram.png" alt="drawing" width="400"/>
+![image](https://user-images.githubusercontent.com/74301443/202550979-c020ce96-3c67-4f55-967d-36fc2fa3a3f7.png)
 
 > **Furkan Özdemir**
 
