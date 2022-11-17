@@ -15,7 +15,8 @@ John Farmer
 
 6 circles, painted to blue. Art is designed by using "paint".
 
-![Blue Circles](https://www.linkpicture.com/q/Blue-Circle_1.png)
+![circles](https://user-images.githubusercontent.com/61063293/202496247-09c931fe-26ad-4af9-ae64-a767653b80c0.png)
+
 
 
 ## Preconditions
