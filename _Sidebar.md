@@ -42,6 +42,7 @@
 :calendar: **CmpE451 Mobile Meetings**
 * [Mobile Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes)
 * [Mobile Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes-2)
+* [Mobile Meeting Notes #3](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes-3)
 
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
