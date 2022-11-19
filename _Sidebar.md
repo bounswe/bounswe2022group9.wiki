@@ -39,6 +39,10 @@
 * [Backend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%231)
 * [Backend Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%232)
 
+:calendar: **CmpE451 Mobile Meetings**
+* [Mobile Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes)
+* [Mobile Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes-2)
+
 :ballot_box_with_check: **Requirements**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2022group9/wiki/Requirement-Analysis)
 
