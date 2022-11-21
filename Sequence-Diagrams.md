@@ -5,7 +5,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Sign up with email
 
-<img src='https://www.linkpicture.com/q/signup-3_1.png' width=1000>
+![68747470733a2f2f7777772e6c696e6b706963747572652e636f6d2f712f7369676e75702d335f312e706e67](https://user-images.githubusercontent.com/44743187/203037175-c7f3cb1b-03e6-4b0e-8902-f43ad59a377b.png)
 
 > **Burak Ferit Aktan**
 
@@ -14,7 +14,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Login With Email
 
-<img src='https://www.linkpicture.com/q/login-with-email-1.png' width=1000>
+![68747470733a2f2f7777772e6c696e6b706963747572652e636f6d2f712f6c6f67696e2d776974682d656d61696c2d312e706e67](https://user-images.githubusercontent.com/44743187/203036754-baf5b63b-0a77-49a6-b842-77d70da2734b.png)
 
 > **Ömer Faruk Şişman**
 
@@ -22,7 +22,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Forget Password
 
-<img src='https://i.postimg.cc/02gwm7fX/forget-password-sequence.png' width=1000>
+![68747470733a2f2f692e706f7374696d672e63632f303267776d3766582f666f726765742d70617373776f72642d73657175656e63652e706e67](https://user-images.githubusercontent.com/44743187/203036998-d696f374-52bf-47b9-96ec-dd1cff20bef5.png)
 
 > **Ömer Faruk Şişman**
 
