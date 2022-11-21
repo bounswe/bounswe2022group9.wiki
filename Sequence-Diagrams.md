@@ -39,7 +39,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Physical Exhibition Event Recommendation
 
-<img src='https://www.linkpicture.com/q/son-event.png' width=1000>
+<img src='https://i.ibb.co/GpbhQ3X/physical.jpg' width=1000>
 
 
 > **Berkkant Koç**
@@ -48,7 +48,8 @@ In this page, you can find sequence diagrams for our project. For each case, the
 ***
 ## User Recommendation 
 
-<img src='https://www.linkpicture.com/q/son-user.png' width=1000>
+<img src='https://i.ibb.co/c2jCN9m/user-rec.jpg' width=1000>
+
 
 
 > **Berkkant Koç**
