@@ -49,7 +49,7 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ## Recommendation
 
-<img src= "https://www.linkpicture.com/q/reec.png" >
+<img src= "https://i.ibb.co/Pm23Yy7/reec.png" >
 
 
 > **Berkant Koç**
