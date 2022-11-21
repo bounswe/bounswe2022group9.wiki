@@ -30,7 +30,7 @@ In this page, you can find sequence diagrams for our project. For each case, the
 
 ## Art Item Recommendation 
 
-<img src='https://www.linkpicture.com/q/son-art.png' width=1000>
+<img src='https://i.ibb.co/q55YyM2/recommendation.jpg' width=1000>
 
 
 > **Berkkant Koç**
