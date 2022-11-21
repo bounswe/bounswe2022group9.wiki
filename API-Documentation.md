@@ -139,3 +139,17 @@ hasn't deployed yet
     * **Message:** user with given id doesn't exist
 * Else (success case)
     * **Status Code:** 200 OK
+#### Example Request
+
+##### With CURL
+curl --location --request POST 'http://127.0.0.1/api/v1/users/1/update-profile-info' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: csrftoken=oghkEx99VD87EOnBho9a3yPRt5tnsxFPVPePYFQklqR7aVy50TVQm06z0J969XIa' \
+--data-raw '{
+    "username" : "burakferit",
+    "password": "12345678aA",
+    "birthdate": "2001-06-06",
+    "location" : "istanbul",
+    "name":"burak ferit aktan",
+    "email":"aktan.burak@hotmail.com"
+}'
