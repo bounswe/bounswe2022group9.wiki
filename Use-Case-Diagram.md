@@ -41,7 +41,7 @@ In this page, you can find use-case diagram for our project. For each use-case, 
 
 ## Search
 
-<img src= "https://www.linkpicture.com/q/usecasesearch2.png" width=1000 >
+<img width="611" alt="Screen Shot 2022-11-21 at 14 22 37" src="https://user-images.githubusercontent.com/44743187/203038347-4b053739-51f4-47f1-9c8d-abc7b555e190.png">
 
 > **Kutay Saran**
 
