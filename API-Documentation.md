@@ -153,3 +153,6 @@ curl --location --request POST 'http://127.0.0.1/api/v1/users/1/update-profile-i
     "name":"burak ferit aktan",
     "email":"aktan.burak@hotmail.com"
 }'
+
+##### With POSTMAN
+![update_profile_info](https://user-images.githubusercontent.com/61063293/203059368-c376ba15-d05b-478f-b3d2-2f2c2720cd4d.png)
