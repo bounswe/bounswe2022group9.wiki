@@ -110,3 +110,32 @@ curl --location --request POST 'http://ec2-44-202-130-117.compute-1.amazonaws.co
     "password": "Password123!"
 }'
 Image
+
+# Update Profile Info
+
+#### Request Type
+POST request
+
+#### Response Status Code:
+200 OK (when success) or 400 Bad Request
+
+#### Deployed address:
+hasn't deployed yet
+
+#### Required Fields: 
+* email
+* birthdate
+* location
+* name
+
+#### Response Status Codes and Messages
+
+* When at least one of the four required fields (name, birthdate, location, email address) is missing
+    * **Status Code:** 400 Bad Request 
+    * **Message:** missing fields
+
+* A user with given ID (given as path variable)
+    * **Status Code:** 400 Bad Request 
+    * **Message:** user with given id doesn't exist
+* Else (success case)
+    * **Status Code:** 200 OK
