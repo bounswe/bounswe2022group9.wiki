@@ -26,9 +26,9 @@
 
 |Act.No|Person|Action|Deadline|
 |:----:|:----:|:----:|:------:|
-| 1 | Furkan Özdemir| POST Delete Favourite endpoint |  14.11.2022 <br> @23.59 |
-| 2 | Berkkant Koç | Create Search Engine |  14.11.2022 <br> @23.59 |
-| 3 | Berkkant Koç| Adding number of followers, followings and art items to GET user  endpoint| 21.11.2022 <br> @23.59 |
-| 4 | Burak Ferit Aktan| POST Unfollow endpoint |  21.11.2022 <br> @23.59 |
-| 5 | Burak Ferit Aktan | Create a new empty project for annotations, connect it to the database, and Dockerize it |  21.11.2022 <br>@23.59 |
-| 6 | Ömer Faruk Şişman | POST Delete Comment |  21.11.2022 <br> @23.59 |
+| 1 | Furkan Özdemir| POST Delete Favourite endpoint |  12.12.2022 <br> @23.59 |
+| 2 | Berkkant Koç | Create Search Engine |  05.12.2022 <br> @23.59 |
+| 3 | Berkkant Koç| Adding number of followers, followings and art items to GET user  endpoint| 05.12.2022 <br> @23.59 |
+| 4 | Burak Ferit Aktan| POST Unfollow endpoint |  12.12.2022 <br> @23.59 |
+| 5 | Burak Ferit Aktan | Create a new empty project for annotations, connect it to the database, and Dockerize it |  12.12.2022 <br>@23.59 |
+| 6 | Ömer Faruk Şişman | POST Delete Comment |  12.12.2022 <br> @23.59 |
