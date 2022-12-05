@@ -39,6 +39,7 @@
 :calendar: **CmpE451 Backend Meetings**
 * [Backend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%231)
 * [Backend Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%232)
+* [Backend Meeting Notes #3](https://github.com/bounswe/bounswe2022group9/wiki/Backend-Meeting-Notes-%233)
 
 :calendar: **CmpE451 Mobile Meetings**
 * [Mobile Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/%5BMobile%5D-Meeting-Notes)
