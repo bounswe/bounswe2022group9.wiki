@@ -166,9 +166,6 @@ POST request
 #### Response Status Code:
 200 OK (when success) or 400 Bad Request
 
-#### Deployed address:
-http://ec2-44-202-130-117.compute-1.amazonaws.com/api/v1/unfollow
-
 #### Required Fields:
 * token (as header)
 * followed_id (in the request body)
