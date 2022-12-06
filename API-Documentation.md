@@ -120,7 +120,7 @@ POST request
 200 OK (when success) or 400 Bad Request
 
 #### Deployed address:
-hasn't deployed yet
+http://ec2-44-202-130-117.compute-1.amazonaws.com/api/v1/update_profile_info
 
 #### Required Fields: 
 * email
@@ -156,3 +156,45 @@ curl --location --request POST 'http://127.0.0.1/api/v1/users/1/update-profile-i
 
 ##### With POSTMAN
 ![update_profile_info](https://user-images.githubusercontent.com/61063293/203059368-c376ba15-d05b-478f-b3d2-2f2c2720cd4d.png)
+
+
+# Unfollow
+
+#### Request Type
+POST request
+
+#### Response Status Code:
+200 OK (when success) or 400 Bad Request
+
+#### Deployed address:
+http://ec2-44-202-130-117.compute-1.amazonaws.com/api/v1/unfollow
+
+#### Required Fields:
+* token (as header)
+* followed_id (in the request body)
+
+#### Response Status Codes and Messages
+
+* When at least one of the two required fields (token, followed_user_id) is missing
+    * **Status Code:** 400 Bad Request 
+    * **Message:** missing fields
+
+* Users don't exist
+    * **Status Code:** 400 Bad Request 
+    * **Message:** no user found with this token
+
+* There is no following relationship between users
+    * **Status Code:** 400 Bad Request 
+    * **Message:** follower not exist
+* Else (success case)
+    * **Status Code:** 200 OK
+#### Example Request
+
+##### With CURL
+curl --location --request POST 'http://127.0.0.1/api/v1/unfollow' \
+--header 'Authorization: 123' \
+--header 'Content-Type: text/plain' \
+--header 'Cookie: csrftoken=oghkEx99VD87EOnBho9a3yPRt5tnsxFPVPePYFQklqR7aVy50TVQm06z0J969XIa' \
+--data-raw '{
+    '\''followed_id'\'' : '\''3'\''
+}'
