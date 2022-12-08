@@ -89,7 +89,7 @@ Response.
   ]
 }`
 
-## 3. POST /api/v1/follow
+## 3. POST /api/v1/follow. 
 
 This endpoint takes user id and date from request body and makes follower/following relations between the user who sent the request and the user who are followed.
 
