@@ -276,4 +276,13 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Document unfollow endpoint (30 minutes)
  </details>
 
+<details>
+  <summary>Week 10 (5 December 2022 - 11 December 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Feed production database (3 hours)
+* Fill milestone group review's annotations and standards parts (1 hour)
+
+ </details>
+
 </details>
