@@ -239,7 +239,7 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Attend weekly meetings (2 hours)
 
-* Write update_profile_info endpoint (4 hours) 
+* Write unit tests for sign up (since changes in the code base) (1.5 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/471)
  </details>
 
 <details>
@@ -247,17 +247,17 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Attend weekly meetings (2 hour)
 
-* Write update_profile_info endpoint (4 hours)
-* Write unit tests for update_profile_info endpoint (1 hour)
-* Document update_profile_info endpoint (1 hour)
+* Write update_profile_info endpoint (4 hours) [Issue link](https://github.com/bounswe/bounswe2022group9/issues/333)
+* Write unit tests for update_profile_info endpoint (1 hour) [Issue link](https://github.com/bounswe/bounswe2022group9/issues/470)
+* Document update_profile_info endpoint (1 hour) [Issue link](https://github.com/bounswe/bounswe2022group9/issues/343)
 </details>
 
 <details>
   <summary>Week 7 (15 November 2022 - 21 November 2022)</summary>
 
 * Attend weekly meetings (2 hour)
-* Write get_profile_info endpoint (4 hours) 
-* Write unit test for get_profile_info (1 hour)
+* Write get_profile_info endpoint (4 hours)  [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/339)
+* Write unit test for get_profile_info (1 hour) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/469)
  </details>
 
 <details>
@@ -265,24 +265,33 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Attend weekly meetings (2 hour)
 * Create an empty project and app for annotations, connect it with PostgreSQL database, add wait for db command, dockerize it (9 hours)
+
+
+[Issue Link 1](https://github.com/bounswe/bounswe2022group9/issues/370)
+
+[Issue Link 2](https://github.com/bounswe/bounswe2022group9/issues/371)
+
+[Issue Link 3](https://github.com/bounswe/bounswe2022group9/issues/373)
  </details>
 
 <details>
   <summary>Week 9 (29 November 2022 - 4 December 2022)</summary>
 
 * Attend weekly meetings (2 hour)
-* Write unfollow endpoint (4 hours)
-* Write unit tests for unfollow endpoint (3 hours)
-* Document unfollow endpoint (30 minutes)
+* Implement Helper functions for unfollow endpoint (2 hours) [Issue Link 1](https://github.com/bounswe/bounswe2022group9/issues/379) [Issue Link 2](https://github.com/bounswe/bounswe2022group9/issues/387)
+* Write unfollow endpoint (3 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/417)
+* Write unit tests for unfollow endpoint (3 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/460)
+* Document unfollow endpoint (30 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/437)
  </details>
 
 <details>
   <summary>Week 10 (5 December 2022 - 11 December 2022)</summary>
 
-* Attend weekly meetings (2 hour)
-* Feed production database (3 hours)
-* Fill milestone group review's annotations and standards parts (1 hour)
-
+* Attend weekly meetings (2 hour) 
+* Document backend meeting notes (1 hour) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/419)
+* Feed production database (2.5 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/432)
+* Fill milestone group review's annotations and standards parts (40 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/457)
+* Fill Individual contributions report (1 hour) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/446)
  </details>
 
 </details>
