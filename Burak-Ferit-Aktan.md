@@ -209,7 +209,7 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Develop a simple signup endpoint (2 hours)
  </details>
 <details>
-  <summary>Week 3 (18 October 2022 - 25 October 2022)</summary>
+  <summary>Week 3 (18 October 2022 - 24 October 2022)</summary>
 
 * Download backend code docker image and learn how to run/change it (30 minutes)
 
@@ -233,4 +233,46 @@ Click the triangles before names of weeks to see my weekly efforts.
 
 * Creating frontend scenario for signup (40 minutes) [link to issue here](https://github.com/bounswe/bounswe2022group9/issues/290)
  </details>
+
+<details>
+  <summary>Week 5 (1 November 2022 - 7 November 2022)</summary>
+
+* Attend weekly meetings (2 hours)
+
+* Write update_profile_info endpoint (4 hours) 
+ </details>
+
+<details>
+  <summary>Week 6 (8 November 2022 - 14 November 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+
+* Write update_profile_info endpoint (4 hours)
+* Write unit tests for update_profile_info endpoint (1 hour)
+* Document update_profile_info endpoint (1 hour)
+
+<details>
+  <summary>Week 7 (15 November 2022 - 21 November 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Write get_profile_info endpoint (4 hours) 
+* Write unit test for get_profile_info (1 hour)
+ </details>
+
+<details>
+  <summary>Week 8 (22 November 2022 - 28 November 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Create an empty project and app for annotations, connect it with PostgreSQL database, add wait for db command, dockerize it (9 hours)
+ </details>
+
+<details>
+  <summary>Week 8 (29 November 2022 - 4 December 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Write unfollow endpoint (4 hours)
+* Write unit tests for unfollow endpoint (3 hours)
+* Document unfollow endpoint (30 minutes)
+ </details>
+
 </details>
