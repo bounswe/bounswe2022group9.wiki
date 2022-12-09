@@ -250,6 +250,7 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Write update_profile_info endpoint (4 hours)
 * Write unit tests for update_profile_info endpoint (1 hour)
 * Document update_profile_info endpoint (1 hour)
+</details>
 
 <details>
   <summary>Week 7 (15 November 2022 - 21 November 2022)</summary>
@@ -267,7 +268,7 @@ Click the triangles before names of weeks to see my weekly efforts.
  </details>
 
 <details>
-  <summary>Week 8 (29 November 2022 - 4 December 2022)</summary>
+  <summary>Week 9 (29 November 2022 - 4 December 2022)</summary>
 
 * Attend weekly meetings (2 hour)
 * Write unfollow endpoint (4 hours)
