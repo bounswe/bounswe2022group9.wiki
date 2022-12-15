@@ -20,7 +20,7 @@ CmpE451 is the most collaborative course in computer engineering department of B
 
 ## CmpE451 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-1)  09/10/2022
-* [Meeting #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-2)
+* [Meeting #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-2)  03/11/2022
 
 ## Weekly Efforts
 
