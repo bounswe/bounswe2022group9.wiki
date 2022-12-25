@@ -195,3 +195,41 @@ curl --location --request POST 'http://127.0.0.1/api/v1/unfollow' \
 --data-raw '{
     '\''followed_id'\'' : '\''3'\''
 }'
+
+
+
+# Recommend Art Items
+
+#### Request Type
+GET request
+
+#### Response Status Code:
+200 OK (when success) or 400 Bad Request
+
+#### Required Fields:
+* followed_id (as a path variable)
+
+
+Nothing is needed as header or in request body.
+
+#### Relative Path
+base address + "/api/v1/recommend/art-items/<user-id>"
+#### Response Status Codes and Messages
+
+* There is no user with given ID
+    * **Status Code:** 400 Bad Request 
+    * **Message:** no user found with given id
+
+* Else (success case)
+    * **Status Code:** 200 OK
+    * **Returned:** Recommendations coming to the user in JSON format
+#### Example Request
+
+##### With CURL
+> curl --location --request GET 'http://127.0.0.1/api/v1/recommend/art-items/3' \
+> --header 'Cookie: csrftoken=oghkEx99VD87EOnBho9a3yPRt5tnsxFPVPePYFQklqR7aVy50TVQm06z0J969XIa'
+
+##### With POSTMAN
+![image](https://user-images.githubusercontent.com/61063293/209465945-d5d32a51-f445-49c4-a343-625b11152390.png)
+
+
