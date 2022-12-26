@@ -35,9 +35,8 @@
 | 3 | Mobile team | Update profile page |  29.11.2022 <br> @21.00 |
 | 4 | Mobile team | Search bar configuration |  29.11.2022 <br> @21.00 |
 | 5 | Mobile team | Adding tags for post |  29.11.2022 <br> @21.00 |
-| 6 | Backend team | Preparation of backend endpoint of uploading post |  29.11.2022 <br> @21.00 |
-| 7 | Backend team | Preparation of backend endpoint of creating exhibition |  29.11.2022 <br> @21.00 |
-| 8 | Frontend team | Updating the sing-up page |  29.11.2022 <br> @21.00 |
-| 9 | Frontend team | Update profile page |  29.11.2022 <br> @21.00 |
-| 10 | Frontend team | Creating component for images |  29.11.2022 <br> @21.00 |
+| 6 | Backend team | Preparation of backend endpoint of creating exhibition |  29.11.2022 <br> @21.00 |
+| 7 | Frontend team | Updating the sing-up page |  29.11.2022 <br> @21.00 |
+| 8 | Frontend team | Update profile page |  29.11.2022 <br> @21.00 |
+| 9 | Frontend team | Creating component for images |  29.11.2022 <br> @21.00 |
 
