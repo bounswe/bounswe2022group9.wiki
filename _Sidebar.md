@@ -32,6 +32,7 @@
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-1)
 * [Meeting Notes #2](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-2)
 * [Meeting Notes #3](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-3)
+* [Meeting Notes #4](https://github.com/bounswe/bounswe2022group9/wiki/Meeting-Notes-4)
 
 :desktop_computer: **CmpE451 Frontend Meetings**
 * [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2022group9/wiki/Frontend-Meeting-Notes-1)
