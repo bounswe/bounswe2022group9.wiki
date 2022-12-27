@@ -294,4 +294,32 @@ Click the triangles before names of weeks to see my weekly efforts.
 * Fill Individual contributions report (1 hour) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/446)
  </details>
 
+<details>
+  <summary>Week 11 (12 December 2022 - 18 December 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Implement Art Item Recommendation for new users (5 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/484)
+* Implement Art Item Recommendation for non-new users (2.5 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/485)
+* Unit Tests for recommending Art Items (1.5 hours) [Issue Link] (https://github.com/bounswe/bounswe2022group9/issues/502)
+ </details>
+
+<details>
+  <summary>Week 12 (19 December 2022 - 27 December 2022)</summary>
+
+* Attend weekly meetings (2 hour)
+* Organize an extra meeting with Berkkant Koç (2 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/518)
+* Document backend meeting notes 4 (1 hour) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/521)
+* Implement notifications feature (3 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/493)
+* Docuemnt Art Item Recommendation Endpoint (30 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/514)
+* Review PR #511 (30 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/513)
+* Review PR unit test recommend (30 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/541)
+* Bugfix Caused By Typecasting (25 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/542)
+* Bugfix caused by Worng Parameter (20 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/526)
+ </details>
+
+<details>
+  <summary>Week 13 (28 December 2022 - 2 January 2023)</summary>
+
+ </details>
+
 </details>
