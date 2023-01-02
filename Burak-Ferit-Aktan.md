@@ -320,6 +320,10 @@ Click the triangles before names of weeks to see my weekly efforts.
 <details>
   <summary>Week 13 (28 December 2022 - 2 January 2023)</summary>
 
+* Document Summary of Work Performed by Burak Ferit Aktan (90 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/549)
+* Prepare Individual Contributions Report for Burak Ferit Aktan (2 hours) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/550)
+* Prepare Executive Summary For the Final Milestone (100 minutes) [Issue Link](https://github.com/bounswe/bounswe2022group9/issues/546)
+
  </details>
 
 </details>
